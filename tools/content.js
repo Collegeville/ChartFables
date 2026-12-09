@@ -1,7 +1,7 @@
 // Reads and checks a Fables game's written content: content/types.yml, styles.yml, sources.yml,
 // and every file in content/questions/. The build stops on any problem, listing them all.
 //
-// Shared by ResearchFables and ChartFables: keep both copies the same. A game's own checks come in
+// Shared by ResearchFables, ChartFables and EthicsFables: keep their copies the same. A game's own checks come in
 // through loadContent's `checkQuestion` option (ChartFables: its charts, in tools/chart.js).
 //
 // Checks, for every question:
@@ -10,7 +10,8 @@
 //   - at least one source, every source id known
 //   - a review field, draft or reviewed; a reviewed question names who reviewed it and cites no
 //     source marked verified: no
-//   - in AI in Research, no percentages and no AI tool names (rates vary and go stale)
+//   - in AI in Research, and any type marked ai_claims: true, no percentages and no AI tool names
+//     (rates vary and go stale)
 //   - in a passage type (`passages: true` in types.yml; ResearchFables' Reading Papers): a kind; the choices are the passage's own sentences (or "Nothing...");
 //     a passage of three to five sentences, each choice 25 words or fewer; a sound passage's best
 //     answer is "Nothing...", and only a sound passage's; a table question has a full table and
@@ -171,11 +172,11 @@ function loadContent(root = ROOT, { checkQuestion } = {}) {
       if (tool) errors.push(`${where}: no AI tool names in Reading Papers questions ("${tool[0]}")`);
     }
     if (checkQuestion) for (const e of checkQuestion(q, { passageTypes, sourceById })) errors.push(`${where}: ${e}`);
-    if (q.type === 'ai-in-research') {
+    if (q.type === 'ai-in-research' || types.find((t) => t.id === q.type)?.ai_claims === true) {
       const text = [q.prompt, q.ask, q.research_shows, q.note, ...choices.map((c) => c?.text)].filter(Boolean).join(' ');
-      if (/\d\s*%|\bpercent\b/i.test(text)) errors.push(`${where}: no percentages in AI in Research questions`);
+      if (/\d\s*%|\bpercent\b/i.test(text)) errors.push(`${where}: no percentages in AI questions`);
       const tool = TOOL_NAMES.exec(text);
-      if (tool) errors.push(`${where}: no AI tool names in AI in Research questions ("${tool[0]}")`);
+      if (tool) errors.push(`${where}: no AI tool names in AI questions ("${tool[0]}")`);
     }
   }
   return { types, styles, sources, questions, sourceById, passageTypes, errors };

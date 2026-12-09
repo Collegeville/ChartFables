@@ -861,3 +861,298 @@
   moral: The middle can't lie outside the range.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 4 (2026-12-08): drafts for Mike's review.
+
+- id: rt-023
+  type: read-the-table
+  kind: table
+  style: spot-the-flaw
+  prompt: >
+    Table 10 shows the salaries of a team of five, in thousands of dollars. The mean salary is 60
+    thousand. The median salary is 45 thousand. Most of the team earns more than the mean.
+  table:
+    caption: "Table 10. Salaries (thousands of dollars)"
+    columns: [Team member, Salary]
+    rows:
+      - [A, 40]
+      - [B, 42]
+      - [C, 45]
+      - [D, 48]
+      - [E, 125]
+    words: "The five salaries are 40, 42, 45, 48 and 125 thousand dollars."
+  ask: Which sentence does the table not support?
+  choices:
+    - text: "Most of the team earns more than the mean."
+      best: true
+    - text: "The mean salary is 60 thousand."
+    - text: "The median salary is 45 thousand."
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    The mean is 60 and the median, the middle salary, is 45. But one salary of 125 pulls the mean
+    up, so only one person earns more than 60; the other four earn 48 or less. The Corpus guide to
+    abstracts asks for numbers a reader can check, and every number here can be checked.
+  arithmetic:
+    - mean: [40, 42, 45, 48, 125]
+      equals: 60
+    - greater: [60, 48]
+      is: true
+  sources: [corpus-abstracts]
+  moral: One large value can leave most people below the mean.
+  review: draft
+  reviewed_by: ""
+
+- id: rt-024
+  type: read-the-table
+  kind: table
+  style: spot-the-flaw
+  prompt: >
+    Table 11 shows a yearly survey's returns. The response rate rose from 20 to 30 percent. That is
+    a 10 percent increase in the response rate. Returned surveys rose by 50.
+  table:
+    caption: "Table 11. Surveys sent and returned"
+    columns: [Year, Sent, Returned]
+    rows:
+      - [2024, 500, 100]
+      - [2025, 500, 150]
+    words: "In 2024, 500 surveys were sent and 100 returned; in 2025, 500 were sent and 150 returned."
+  ask: Which sentence does the table not support?
+  choices:
+    - text: "That is a 10 percent increase in the response rate."
+      best: true
+    - text: "The response rate rose from 20 to 30 percent."
+    - text: "Returned surveys rose by 50."
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    The rate rose from 20 to 30 percent: a rise of 10 percentage points, but a 50 percent increase
+    in the rate itself, since 10 is half of 20. Calling it a 10 percent increase confuses the two.
+    The Corpus guide to abstracts asks for numbers a reader can check, which is how this one is
+    caught.
+  arithmetic:
+    - percent: [100, 500]
+      equals: 20
+    - percent: [150, 500]
+      equals: 30
+    - difference: [30, 20]
+      equals: 10
+    - percent_change: [20, 30]
+      equals: 50
+    - difference: [150, 100]
+      equals: 50
+  sources: [corpus-abstracts]
+  moral: Points and percent are different rises.
+  review: draft
+  reviewed_by: ""
+
+- id: rt-025
+  type: read-the-table
+  kind: sound
+  style: spot-the-flaw
+  prompt: >
+    Table 12 shows museum visitors by quarter. Visitors peaked in the fourth quarter. The third
+    quarter dipped below the second. The year's total was 5,850.
+  table:
+    caption: "Table 12. Museum visitors by quarter"
+    columns: [Quarter, Visitors]
+    rows:
+      - [First, "1,200"]
+      - [Second, "1,500"]
+      - [Third, "1,350"]
+      - [Fourth, "1,800"]
+    words: "Visitors numbered 1,200 in the first quarter, 1,500 in the second, 1,350 in the third and 1,800 in the fourth."
+  ask: Which sentence does the table not support?
+  choices:
+    - text: "Nothing here goes beyond the evidence."
+      best: true
+    - text: "Visitors peaked in the fourth quarter."
+    - text: "The third quarter dipped below the second."
+    - text: "The year's total was 5,850."
+  research_shows: >
+    Every sentence holds: 1,800 is the highest quarter, 1,350 is below 1,500, and the four quarters
+    add up to 5,850. Checking each sentence against the table, as the Corpus guide to abstracts
+    asks, sometimes finds nothing wrong.
+  arithmetic:
+    - sum: [1200, 1500, 1350, 1800]
+      equals: 5850
+    - greater: [1500, 1350]
+      is: true
+    - greater: [1800, 1500]
+      is: true
+  sources: [corpus-abstracts]
+  moral: Check every sentence; sometimes all of them hold.
+  review: draft
+  reviewed_by: ""
+
+- id: rt-026
+  type: read-the-table
+  kind: overclaiming
+  style: spot-the-flaw
+  prompt: >
+    Table 13 compares three cities' parks and adult obesity rates. Cities with more parks had lower
+    obesity rates. Building parks reduces obesity. City C had the fewest parks.
+  table:
+    caption: "Table 13. Parks and adult obesity"
+    columns: [City, Parks per 10000 residents, Adults with obesity (percent)]
+    rows:
+      - [A, 8, 22]
+      - [B, 5, 27]
+      - [C, 2, 31]
+    words: "City A has 8 parks per 10,000 residents and 22 percent of adults with obesity; City B, 5 parks and 27 percent; City C, 2 parks and 31 percent."
+  ask: Which sentence goes beyond the evidence?
+  choices:
+    - text: "Building parks reduces obesity."
+      best: true
+    - text: "Cities with more parks had lower obesity rates."
+    - text: "City C had the fewest parks."
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    The table shows that the three cities with more parks had lower obesity rates. It can't show
+    why: cities with more parks may differ in income, age, jobs or much else. Chiu and colleagues
+    list claiming a cause from a design that can't show one as a common form of spin.
+  arithmetic:
+    - increasing: [22, 27, 31]
+      is: true
+    - greater: [5, 2]
+      is: true
+  sources: [chiu-2017-spin]
+  moral: Three cities can't show what parks do.
+  review: draft
+  reviewed_by: ""
+
+- id: rt-027
+  type: read-the-table
+  kind: too-smooth
+  style: spot-the-flaw
+  prompt: >
+    We asked 80 customers one yes-or-no question. Of them, 60 percent said yes. Another 45 percent
+    said no. Every customer answered.
+  ask: One detail cannot be right. Which sentence holds it?
+  choices:
+    - text: "Another 45 percent said no."
+      best: true
+    - text: "Of them, 60 percent said yes."
+    - text: "Every customer answered."
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    With one yes-or-no answer from every customer, yes and no must add up to 100 percent. Here they
+    add up to 105. If 60 percent said yes, only 40 percent can have said no. The Corpus guide to
+    abstracts asks for numbers a reader can check against each other.
+  arithmetic:
+    - sum: [60, 45]
+      equals: 105
+    - greater: [105, 100]
+      is: true
+      flaw: true
+    - difference: [100, 60]
+      equals: 40
+  sources: [corpus-abstracts]
+  moral: Shares of one whole add up to 100.
+  review: draft
+  reviewed_by: ""
+
+- id: rt-028
+  type: read-the-table
+  kind: table
+  style: spot-the-flaw
+  prompt: >
+    Table 14 shows app downloads, in thousands. Downloads more than doubled from 2024 to 2025. 2025
+    had 33 thousand more downloads. Both years had over 30 thousand downloads.
+  table:
+    caption: "Table 14. App downloads (thousands)"
+    columns: [Year, Downloads]
+    rows:
+      - [2024, 35]
+      - [2025, 68]
+    words: "There were 35 thousand downloads in 2024 and 68 thousand in 2025."
+  ask: Which sentence does the table not support?
+  choices:
+    - text: "Downloads more than doubled from 2024 to 2025."
+      best: true
+    - text: "2025 had 33 thousand more downloads."
+    - text: "Both years had over 30 thousand downloads."
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    Doubling 35 would take 70 (35 times 2), so 68 is 1.94 times 2024, just short of double. The other sentences
+    hold: 68 minus 35 is 33, and both 35 and 68 are over 30. The Corpus guide to abstracts asks for
+    numbers a reader can check, and a summary word like "doubled" can be checked too.
+  arithmetic:
+    - ratio: [68, 35]
+      equals: 1.94
+    - product: [35, 2]
+      equals: 70
+    - difference: [68, 35]
+      equals: 33
+    - greater: [35, 30]
+      is: true
+  sources: [corpus-abstracts]
+  moral: "\"Doubled\" is a number too."
+  review: draft
+  reviewed_by: ""
+
+- id: rt-029
+  type: read-the-table
+  kind: too-smooth
+  style: spot-the-flaw
+  prompt: >
+    We tested a new reminder app with 120 patients. The study ran for 6 months in total. Patients
+    were followed for a median of 9 months. Most patients finished the study.
+  ask: One detail cannot be right. Which sentence holds it?
+  choices:
+    - text: "Patients were followed for a median of 9 months."
+      best: true
+    - text: "The study ran for 6 months in total."
+    - text: "Most patients finished the study."
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    No patient can be followed longer than the study ran: in a study of 6 months, a median
+    follow-up of 9 months is impossible. The Corpus guide to abstracts asks for numbers a reader can
+    check, and here two of them contradict each other.
+  arithmetic:
+    - greater: [9, 6]
+      is: true
+      flaw: true
+  sources: [corpus-abstracts]
+  moral: Follow-up can't outlast the study.
+  review: draft
+  reviewed_by: ""
+
+- id: rt-030
+  type: read-the-table
+  kind: sound
+  style: spot-the-flaw
+  prompt: >
+    Table 15 shows patient falls at two hospitals over one year. North had twice as many falls as
+    South. South's fall rate was twice North's. North treated four times as many patients.
+  table:
+    caption: "Table 15. Patients and falls, one year"
+    columns: [Hospital, Patients, Falls]
+    rows:
+      - [North, "2,000", 12]
+      - [South, 500, 6]
+    words: "North treated 2,000 patients and had 12 falls; South treated 500 and had 6."
+  ask: Which sentence does the table not support?
+  choices:
+    - text: "Nothing here goes beyond the evidence."
+      best: true
+    - text: "North had twice as many falls as South."
+    - text: "South's fall rate was twice North's."
+    - text: "North treated four times as many patients."
+  research_shows: >
+    All three hold at once. North's 12 falls are 2 times South's 6; North's 2,000 patients are 4
+    times South's 500. Per 1,000 patients, North's rate is 6 and South's is 12, so South's rate is
+    twice North's. Counts and rates can point in opposite directions and both be true.
+  arithmetic:
+    - ratio: [12, 6]
+      equals: 2
+    - ratio: [2000, 500]
+      equals: 4
+    - ratio: [12, 2000]
+      scale: 1000
+      equals: 6
+    - ratio: [6, 500]
+      scale: 1000
+      equals: 12
+  sources: [corpus-abstracts]
+  moral: More events and a lower rate can both be true.
+  review: draft
+  reviewed_by: ""

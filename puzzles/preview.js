@@ -4093,6 +4093,1181 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "puzzleVersion": 2
+  },
+  {
+   "id": "cf-d-0032",
+   "serial": 32,
+   "date": "2027-01-14",
+   "difficulty": 4,
+   "capstone": false,
+   "level": 4,
+   "parts": [
+    {
+     "id": "cf-d-0032a",
+     "qid": "hs-017",
+     "kind": "choice",
+     "type": "honest-scales",
+     "style": "spot-the-flaw",
+     "label": "Honest Scales",
+     "lead": "The figure",
+     "prompt": "Weekly sign-ups for a new app are plotted on a log axis, and the points fall on a straight line.",
+     "ask": "What does the straight line on this axis mean?",
+     "choices": [
+      "Nothing; a log axis hides the trend.",
+      "Growth that is slowing down.",
+      "Growth by the same factor each week: sign-ups double every week.",
+      "Growth by the same number of sign-ups each week."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "On a log axis, equal steps are equal ratios, so a straight line means growth by the same factor each step: here each week is 2 times the last. Week 5 is drawn only 2 times as high as Week 3 above the axis at 10, though it has 4 times the sign-ups. Wilke notes that exponential growth shows as a straight line on a log axis, which makes the pattern easy to spot and the sizes easy to misread.",
+     "chart": {
+      "title": "Sign-ups per week (log scale)",
+      "words": "Sign-ups were 10, 20, 40, 80 and 160 in weeks 1 to 5, on a log axis from 10 to 1,000.",
+      "svg": "<svg class=\"cf-chart\" viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Sign-ups per week (log scale)\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><text class=\"cf-tick\" x=\"38\" y=\"174\" text-anchor=\"end\">10</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"91\" y2=\"91\"/><text class=\"cf-tick\" x=\"38\" y=\"95\" text-anchor=\"end\">100</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"12\" y2=\"12\"/><text class=\"cf-tick\" x=\"38\" y=\"16\" text-anchor=\"end\">1,000</text><line class=\"cf-axis\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><text class=\"cf-label\" x=\"58\" y=\"186\" text-anchor=\"middle\">Week 1</text><text class=\"cf-label\" x=\"117\" y=\"186\" text-anchor=\"middle\">Week 2</text><text class=\"cf-label\" x=\"176\" y=\"186\" text-anchor=\"middle\">Week 3</text><text class=\"cf-label\" x=\"235\" y=\"186\" text-anchor=\"middle\">Week 4</text><text class=\"cf-label\" x=\"294\" y=\"186\" text-anchor=\"middle\">Week 5</text><polyline class=\"cf-line cf-s0\" points=\"58,170 117,146.2 176,122.4 235,98.7 294,74.9\"/><circle class=\"cf-pt cf-s0\" cx=\"58\" cy=\"170\" r=\"3\"/><circle class=\"cf-pt cf-s0\" cx=\"117\" cy=\"146.2\" r=\"3\"/><circle class=\"cf-pt cf-s0\" cx=\"176\" cy=\"122.4\" r=\"3\"/><circle class=\"cf-pt cf-s0\" cx=\"235\" cy=\"98.7\" r=\"3\"/><circle class=\"cf-pt cf-s0\" cx=\"294\" cy=\"74.9\" r=\"3\"/></svg>"
+     },
+     "sources": [
+      {
+       "id": "wilke-trends",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 14, \"Visualizing trends.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/visualizing-trends.html"
+      },
+      {
+       "id": "wilke-coordinates",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 3, \"Coordinate systems and axes.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/coordinate-systems-axes.html"
+      }
+     ],
+     "moral": "On a log axis, a straight line means steady multiplying.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0032b",
+     "qid": "un-014",
+     "kind": "choice",
+     "type": "uncertainty",
+     "style": "spot-the-flaw",
+     "label": "Uncertainty",
+     "lead": "The figure",
+     "prompt": "A dashboard plots each 7-day average of daily cases at the last day of its week. When cases start falling, the average line keeps rising for several more days, and a reader concludes the fall hasn't begun.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "Use a 30-day average instead, which turns sooner.",
+      "An average plotted at the end of its window lags behind the data; center it on its window, or remember that it trails the daily numbers.",
+      "The reader is right; the daily numbers are just noise.",
+      "Nothing; a moving average always shows turning points first."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Wilke shows that a moving average drawn at the end of its window lags behind the data, while one drawn at the center of its window lines up with it. A 7-day average plotted at day 7 still includes the high days before the turn. Longer windows smooth more and lag more.",
+     "sources": [
+      {
+       "id": "wilke-trends",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 14, \"Visualizing trends.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/visualizing-trends.html"
+      }
+     ],
+     "moral": "A trailing average turns late.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0032c",
+     "qid": "hs-018",
+     "kind": "choice",
+     "type": "honest-scales",
+     "style": "assumption-check",
+     "label": "Honest Scales",
+     "lead": "Common belief",
+     "prompt": "A log axis should start at zero, so readers see the whole scale.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes, but only for bar charts.",
+      "No. A log axis should start at 1 for every kind of data.",
+      "No. Zero can't appear on a log scale; if the data include zeros, a different scale, such as a square-root scale, may suit them better.",
+      "Yes. Every axis should start at zero."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "On a log scale, each step multiplies by the same factor, so the axis goes toward zero forever without reaching it. Wilke notes that zero can't be shown on a log scale, and suggests a square-root scale for data that include zeros, while pointing out that it has drawbacks of its own.",
+     "sources": [
+      {
+       "id": "wilke-coordinates",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 3, \"Coordinate systems and axes.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/coordinate-systems-axes.html"
+      }
+     ],
+     "moral": "A log axis never reaches zero.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-d-0033",
+   "serial": 33,
+   "date": "2027-01-15",
+   "difficulty": 5,
+   "capstone": false,
+   "level": 5,
+   "parts": [
+    {
+     "id": "cf-d-0033a",
+     "qid": "un-015",
+     "kind": "choice",
+     "type": "uncertainty",
+     "style": "assumption-check",
+     "label": "Uncertainty",
+     "lead": "Common belief",
+     "prompt": "If a 100-day moving average shows no dip, the data had no sharp drop.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No. Moving averages make drops look larger than they were.",
+      "Yes, if the window is longer than 30 days.",
+      "Yes. A moving average shows every important change.",
+      "No. A long window smooths away short drops, even large ones; check the raw data or a shorter window."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Wilke shows that the longer a moving average's window, the more it removes, and that a 100-day average can hide a short but large drop that is plain in the daily data. A smoothed line answers a question about the long run, not about what happened in a given week.",
+     "sources": [
+      {
+       "id": "wilke-trends",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 14, \"Visualizing trends.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/visualizing-trends.html"
+      }
+     ],
+     "moral": "Smoothing can erase a crash.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0033b",
+     "qid": "hs-019",
+     "kind": "choice",
+     "type": "honest-scales",
+     "style": "spot-the-flaw",
+     "label": "Honest Scales",
+     "lead": "The figure",
+     "prompt": "A chart plots household income on a log axis. The axis is titled \"log of income\", and its tick labels read 4, 4.5 and 5.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "Name the variable, income in dollars, label the ticks with the actual amounts, and say the scale is logarithmic and in which base.",
+      "Remove the tick labels, since readers can't read logs.",
+      "Nothing; that is how log axes are always labeled.",
+      "Switch to a linear axis and keep the same title."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "Wilke prefers log axes labeled with the original values, such as 10,000, 30,000 and 100,000 dollars, and an axis title that names the variable itself, not its logarithm. He also advises stating the base. Readers think in dollars, not in powers of ten.",
+     "sources": [
+      {
+       "id": "wilke-coordinates",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 3, \"Coordinate systems and axes.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/coordinate-systems-axes.html"
+      }
+     ],
+     "moral": "Label a log axis in the reader's units.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0033c",
+     "qid": "un-016",
+     "kind": "choice",
+     "type": "uncertainty",
+     "style": "scene",
+     "label": "Uncertainty",
+     "lead": "The situation",
+     "prompt": "Your data look like exponential growth, and you want a fitted curve. Your software offers to fit an exponential curve directly to the raw values.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Fit the exponential directly; it is always the most accurate.",
+      "Fit a straight line to the logarithm of the values instead; a direct fit lets the largest values dominate and can miss the small ones.",
+      "Skip the fit and connect the points with a smooth curve.",
+      "Fit a straight line to the raw values."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Wilke advises against fitting exponential curves to raw data by least squares, because the largest values dominate the squared errors, so the curve can overshoot or undershoot the small ones. Taking logs turns exponential growth into a straight line, and fitting a line to the transformed data is usually better.",
+     "sources": [
+      {
+       "id": "wilke-trends",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 14, \"Visualizing trends.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/visualizing-trends.html"
+      }
+     ],
+     "moral": "Straighten the data, then fit the line.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-d-0034",
+   "serial": 34,
+   "date": "2027-01-16",
+   "difficulty": 6,
+   "capstone": false,
+   "level": 6,
+   "parts": [
+    {
+     "id": "cf-d-0034a",
+     "qid": "hs-020",
+     "kind": "choice",
+     "type": "honest-scales",
+     "style": "scene",
+     "label": "Honest Scales",
+     "lead": "The situation",
+     "prompt": "You are plotting countries by income and life expectancy, and you want to add population. A colleague suggests drawing each country as a bubble sized by population.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Size is the most accurate way to show a number.",
+      "Bubbles can work, but readers judge size far less accurately than position, so keep the comparison that matters most on the axes.",
+      "Scale each bubble's width, not its area, by population.",
+      "Put population on the axes and drop income."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Wilke notes that bubble charts are hard to read precisely because size is harder to judge than position along an axis, and that people judge areas less accurately than lengths. Scaling a bubble's width by the value would make its area grow with the square of the value.",
+     "sources": [
+      {
+       "id": "wilke-associations",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 12, \"Visualizing associations among two or more quantitative variables.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/visualizing-associations.html"
+      },
+      {
+       "id": "wilke-proportional-ink",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 17, \"The principle of proportional ink.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/proportional-ink.html"
+      }
+     ],
+     "moral": "Position first; size for what matters less.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0034b",
+     "qid": "un-017",
+     "kind": "choice",
+     "type": "uncertainty",
+     "style": "spot-the-flaw",
+     "label": "Uncertainty",
+     "lead": "The figure",
+     "prompt": "A figure shows four groups' means with standard-error bars, but neither the figure nor its caption says how many measurements are behind each mean.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "Replace the standard errors with the sample sizes.",
+      "Only that the bars should be in color.",
+      "Nothing; standard-error bars carry all the needed information.",
+      "A standard error depends on the sample size, so readers can't tell the spread of the data from these bars; give each group's size, or better, show the points."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "The standard error is the standard deviation divided by the square root of the sample size, so the same bar can come from tightly packed data in a small group or widely spread data in a large one. Weissgerber and colleagues recommend showing every data point for small samples, which shows the sample size and the spread at once.",
+     "sources": [
+      {
+       "id": "weissgerber-2015-graphs",
+       "citation": "Weissgerber, T. L., Milic, N. M., Winham, S. J., and Garovic, V. D. \"Beyond Bar and Line Graphs: Time for a New Data Presentation Paradigm.\" PLoS Biology 13(4): e1002128, 2015.",
+       "url": "https://doi.org/10.1371/journal.pbio.1002128"
+      },
+      {
+       "id": "wilke-uncertainty",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 16, \"Visualizing uncertainty.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/visualizing-uncertainty.html"
+      }
+     ],
+     "moral": "An error bar without its n is half a story.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0034c",
+     "qid": "hs-021",
+     "kind": "choice",
+     "type": "honest-scales",
+     "style": "assumption-check",
+     "label": "Honest Scales",
+     "lead": "Common belief",
+     "prompt": "A 3D chart is always the wrong choice.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No. 3D is fine for pie charts and bar charts.",
+      "No. Decorative 3D is the problem; 3D can help with data that are truly three-dimensional, such as terrain, or in a display readers can rotate.",
+      "Yes, unless the chart is printed in color.",
+      "Yes. No data should ever be shown in 3D."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Wilke calls 3D added to pies, bars or lines for decoration \"unequivocally bad\", but he names cases where 3D is appropriate: data that are genuinely three-dimensional, such as a landscape or a molecule, and interactive displays that readers can turn. Even then, flat views from several sides are often clearer.",
+     "sources": [
+      {
+       "id": "wilke-no-3d",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 26, \"Don't go 3D.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/no-3d.html"
+      }
+     ],
+     "moral": "3D for 3D things, not for decoration.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-d-0035",
+   "serial": 35,
+   "date": "2027-01-17",
+   "difficulty": 7,
+   "capstone": true,
+   "level": "capstone",
+   "parts": [
+    {
+     "id": "cf-d-0035a",
+     "qid": "rc-018",
+     "kind": "choice",
+     "type": "right-chart",
+     "style": "assumption-check",
+     "label": "Right Chart",
+     "lead": "Common belief",
+     "prompt": "Converting heights from inches to centimeters changes their correlation with weight.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes. Larger numbers give a stronger correlation.",
+      "Yes, it multiplies the correlation by 2.54.",
+      "No, but it changes its sign.",
+      "No. The correlation coefficient is unchanged when the data are shifted or rescaled, so changing units leaves it the same."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Wilke notes that the correlation coefficient, which runs from -1 to 1, doesn't change when the data are shifted or rescaled. Inches times 2.54 are centimeters, a rescaling, so the scatter plot keeps its shape and the correlation keeps its value; only the axis labels change.",
+     "sources": [
+      {
+       "id": "wilke-associations",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 12, \"Visualizing associations among two or more quantitative variables.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/visualizing-associations.html"
+      }
+     ],
+     "moral": "Units change the labels, not the correlation.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0035b",
+     "qid": "mr-014",
+     "kind": "choice",
+     "type": "maps-and-rates",
+     "style": "assumption-check",
+     "label": "Maps and Rates",
+     "lead": "Common belief",
+     "prompt": "Of 200 staff, 50 cycle to work. One report says 25 percent of staff cycle; another says the ratio of cyclists to other staff is 1 to 3. One of them must be wrong.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes. A ratio and a proportion must always be the same number.",
+      "No. Both are right: 50 of 200 is a proportion of 25 percent, and 50 cyclists to 150 others is a ratio of 1 to 3.",
+      "Yes. The ratio should be 1 to 4.",
+      "Yes. The proportion should be 33 percent."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The CDC's guide to epidemiology distinguishes a proportion, a part divided by the whole it belongs to, often given per 100 as a percentage, from a ratio, one quantity divided by another. The proportion is 50 out of 200, 25 percent. The ratio compares 50 cyclists with the 150 who don't cycle: 1 to 3.",
+     "sources": [
+      {
+       "id": "cdc-epi-rates",
+       "citation": "Centers for Disease Control and Prevention. Principles of Epidemiology in Public Health Practice, 3rd ed., Lesson 3, \"Measures of Risk,\" Section 1, \"Frequency Measures.\" 2012.",
+       "url": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section1.html"
+      }
+     ],
+     "moral": "Know whether the bottom is the whole or the rest.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0035c",
+     "qid": "rc-019",
+     "kind": "choice",
+     "type": "right-chart",
+     "style": "spot-the-flaw",
+     "label": "Right Chart",
+     "lead": "The figure",
+     "prompt": "A slide shows only a grid of colored squares, one for each pair of ten variables, shaded by their correlation, and asks the audience to draw conclusions from it.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "Correlations are summaries that can hide curves, clusters and outliers; for the pairs that matter, show the scatter plots of the raw data.",
+      "Add more variables so the grid is complete.",
+      "Use a rainbow color scale so small correlations stand out.",
+      "Nothing; a correlation grid shows everything about each pair."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "Wilke calls such correlograms abstract and warns they can mislead: a single number can't show whether a relationship is curved, driven by a few points, or split into groups. His general advice is that showing raw data is better than showing derived quantities.",
+     "sources": [
+      {
+       "id": "wilke-associations",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 12, \"Visualizing associations among two or more quantitative variables.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/visualizing-associations.html"
+      }
+     ],
+     "moral": "A correlation is a summary; look at the scatter.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0035d",
+     "qid": "mr-015",
+     "kind": "choice",
+     "type": "maps-and-rates",
+     "style": "assumption-check",
+     "label": "Maps and Rates",
+     "lead": "Common belief",
+     "prompt": "Town A reports a rate of 0.5 percent; Town B reports 4 per 1,000. Town B's rate is higher, because 4 is bigger than 0.5.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No. A percent is per 100; multiply by 10 to get per 1,000. Town A's 0.5 percent is 5 per 1,000, higher than Town B's 4.",
+      "Yes. 4 is bigger than 0.5.",
+      "No. They are equal.",
+      "Rates in different forms can never be compared."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The CDC's guide writes rates and proportions as a count over a population, times a power of 10: per 100 for a percentage, or per 1,000 or 100,000. To compare, put both on one base. Since 1,000 is 10 times 100, 0.5 per 100 is 5 per 1,000, which is more than 4.",
+     "sources": [
+      {
+       "id": "cdc-epi-rates",
+       "citation": "Centers for Disease Control and Prevention. Principles of Epidemiology in Public Health Practice, 3rd ed., Lesson 3, \"Measures of Risk,\" Section 1, \"Frequency Measures.\" 2012.",
+       "url": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section1.html"
+      }
+     ],
+     "moral": "Same base before you compare.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-d-0036",
+   "serial": 36,
+   "date": "2027-01-18",
+   "difficulty": 1,
+   "capstone": false,
+   "level": 1,
+   "parts": [
+    {
+     "id": "cf-d-0036a",
+     "qid": "rc-020",
+     "kind": "choice",
+     "type": "right-chart",
+     "style": "assumption-check",
+     "label": "Right Chart",
+     "lead": "Common belief",
+     "prompt": "In a scatter plot of each patient's blood pressure before treatment (across) and after treatment (up), with both axes on the same scale, the points above the diagonal line are the patients whose pressure went up.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No. The diagonal shows the average patient, not no change.",
+      "No. Points above the diagonal fell.",
+      "No. A scatter plot can't show change for paired data.",
+      "Yes. On the diagonal, after equals before, so points above it rose and points below it fell."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "For paired data, Wilke recommends a scatter plot with an x = y diagonal: a point on the line didn't change, a point above it went up, and a point below it went down. The diagonal does the work a grid would otherwise do, and both axes must use the same scale.",
+     "sources": [
+      {
+       "id": "wilke-associations",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 12, \"Visualizing associations among two or more quantitative variables.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/visualizing-associations.html"
+      },
+      {
+       "id": "wilke-balance",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 23, \"Balance the data and the context.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/balance-data-context.html"
+      }
+     ],
+     "moral": "For before and after, draw the line of no change.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0036b",
+     "qid": "mr-016",
+     "kind": "choice",
+     "type": "maps-and-rates",
+     "style": "spot-the-flaw",
+     "label": "Maps and Rates",
+     "lead": "The figure",
+     "prompt": "A news story says road crashes in a growing town rose from 400 to 480 over five years, a sign the roads got more dangerous. The town grew from 50,000 to 80,000 people.",
+     "ask": "What does the story leave out?",
+     "choices": [
+      "That the bars should start at 400.",
+      "That crashes should be shown as a pie chart.",
+      "Nothing; more crashes means more danger.",
+      "The growth in population: per 1,000 residents, crashes fell from 8 to 6."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "The counts are right, but the CDC's guide explains that rates put counts in the perspective of the population's size. In 2020, 400 crashes among 50,000 people was 8 per 1,000; in 2025, 480 among 80,000 was 6 per 1,000. More crashes happened because more people lived there, and each resident's risk fell.",
+     "chart": {
+      "title": "Road crashes per year",
+      "words": "There were 400 crashes in 2020 and 480 in 2025, on an axis from 0 to 600.",
+      "svg": "<svg class=\"cf-chart\" viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Road crashes per year\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><text class=\"cf-tick\" x=\"38\" y=\"174\" text-anchor=\"end\">0</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"117.3\" y2=\"117.3\"/><text class=\"cf-tick\" x=\"38\" y=\"121.3\" text-anchor=\"end\">200</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"64.7\" y2=\"64.7\"/><text class=\"cf-tick\" x=\"38\" y=\"68.7\" text-anchor=\"end\">400</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"12\" y2=\"12\"/><text class=\"cf-tick\" x=\"38\" y=\"16\" text-anchor=\"end\">600</text><line class=\"cf-axis\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><rect class=\"cf-bar\" x=\"82\" y=\"64.7\" width=\"56\" height=\"105.3\"/><text class=\"cf-label\" x=\"110\" y=\"186\" text-anchor=\"middle\">2020</text><rect class=\"cf-bar\" x=\"214\" y=\"43.6\" width=\"56\" height=\"126.4\"/><text class=\"cf-label\" x=\"242\" y=\"186\" text-anchor=\"middle\">2025</text></svg>"
+     },
+     "sources": [
+      {
+       "id": "cdc-epi-rates",
+       "citation": "Centers for Disease Control and Prevention. Principles of Epidemiology in Public Health Practice, 3rd ed., Lesson 3, \"Measures of Risk,\" Section 1, \"Frequency Measures.\" 2012.",
+       "url": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section1.html"
+      }
+     ],
+     "moral": "A growing count can hide a falling rate.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0036c",
+     "qid": "rc-021",
+     "kind": "choice",
+     "type": "right-chart",
+     "style": "spot-the-flaw",
+     "label": "Right Chart",
+     "lead": "The figure",
+     "prompt": "A heatmap shows sales of twenty products over twelve months. The products are listed alphabetically, and the colors look scattered at random.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "Reorder the months alphabetically too.",
+      "Reorder the rows, for example by when each product sells most, so that products with similar patterns sit together and the pattern shows.",
+      "Use twenty different colors, one per product.",
+      "Nothing; alphabetical order is the only fair order."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Wilke shows that the order of a heatmap's rows and columns matters: the same data, ordered in two different ways, can tell two different stories. Alphabetical order rarely tells any story at all.",
+     "sources": [
+      {
+       "id": "wilke-amounts",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 6, \"Visualizing amounts.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/visualizing-amounts.html"
+      }
+     ],
+     "moral": "A heatmap's order is part of its message.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0036d",
+     "qid": "rc-022",
+     "kind": "choice",
+     "type": "right-chart",
+     "style": "scene",
+     "label": "Right Chart",
+     "lead": "The situation",
+     "prompt": "You want to show how six schools' pass rates changed from last year to this year, so that readers can follow each school.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "One bar per year showing the average of the six schools.",
+      "A slopegraph: two columns of points, one per year, with a line joining each school's two values.",
+      "A pie chart for each year.",
+      "Two bars per school, sorted alphabetically, with no lines."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "For paired values on a few cases, Wilke suggests a slopegraph: each case's two values joined by a line, so a rising school slopes up and a falling one slopes down. With six schools, every line can be labeled. The average alone would hide which schools changed.",
+     "sources": [
+      {
+       "id": "wilke-associations",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 12, \"Visualizing associations among two or more quantitative variables.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/visualizing-associations.html"
+      }
+     ],
+     "moral": "Join each case's before and after.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-d-0037",
+   "serial": 37,
+   "date": "2027-01-19",
+   "difficulty": 2,
+   "capstone": false,
+   "level": 2,
+   "parts": [
+    {
+     "id": "cf-d-0037a",
+     "qid": "rt-023",
+     "kind": "choice",
+     "type": "read-the-table",
+     "style": "spot-the-flaw",
+     "label": "Read the Table",
+     "lead": "The paper",
+     "prompt": "Table 10 shows the salaries of a team of five, in thousands of dollars. The mean salary is 60 thousand. The median salary is 45 thousand. Most of the team earns more than the mean.",
+     "ask": "Which sentence does the table not support?",
+     "choices": [
+      "Nothing here goes beyond the evidence.",
+      "Most of the team earns more than the mean.",
+      "The mean salary is 60 thousand.",
+      "The median salary is 45 thousand."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The mean is 60 and the median, the middle salary, is 45. But one salary of 125 pulls the mean up, so only one person earns more than 60; the other four earn 48 or less. The Corpus guide to abstracts asks for numbers a reader can check, and every number here can be checked.",
+     "table": {
+      "caption": "Table 10. Salaries (thousands of dollars)",
+      "columns": [
+       "Team member",
+       "Salary"
+      ],
+      "rows": [
+       [
+        "A",
+        "40"
+       ],
+       [
+        "B",
+        "42"
+       ],
+       [
+        "C",
+        "45"
+       ],
+       [
+        "D",
+        "48"
+       ],
+       [
+        "E",
+        "125"
+       ]
+      ],
+      "words": "The five salaries are 40, 42, 45, 48 and 125 thousand dollars."
+     },
+     "sources": [
+      {
+       "id": "corpus-abstracts",
+       "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+      }
+     ],
+     "moral": "One large value can leave most people below the mean.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0037b",
+     "qid": "rt-024",
+     "kind": "choice",
+     "type": "read-the-table",
+     "style": "spot-the-flaw",
+     "label": "Read the Table",
+     "lead": "The paper",
+     "prompt": "Table 11 shows a yearly survey's returns. The response rate rose from 20 to 30 percent. That is a 10 percent increase in the response rate. Returned surveys rose by 50.",
+     "ask": "Which sentence does the table not support?",
+     "choices": [
+      "The response rate rose from 20 to 30 percent.",
+      "Returned surveys rose by 50.",
+      "That is a 10 percent increase in the response rate.",
+      "Nothing here goes beyond the evidence."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "The rate rose from 20 to 30 percent: a rise of 10 percentage points, but a 50 percent increase in the rate itself, since 10 is half of 20. Calling it a 10 percent increase confuses the two. The Corpus guide to abstracts asks for numbers a reader can check, which is how this one is caught.",
+     "table": {
+      "caption": "Table 11. Surveys sent and returned",
+      "columns": [
+       "Year",
+       "Sent",
+       "Returned"
+      ],
+      "rows": [
+       [
+        "2024",
+        "500",
+        "100"
+       ],
+       [
+        "2025",
+        "500",
+        "150"
+       ]
+      ],
+      "words": "In 2024, 500 surveys were sent and 100 returned; in 2025, 500 were sent and 150 returned."
+     },
+     "sources": [
+      {
+       "id": "corpus-abstracts",
+       "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+      }
+     ],
+     "moral": "Points and percent are different rises.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0037c",
+     "qid": "rt-025",
+     "kind": "choice",
+     "type": "read-the-table",
+     "style": "spot-the-flaw",
+     "label": "Read the Table",
+     "lead": "The paper",
+     "prompt": "Table 12 shows museum visitors by quarter. Visitors peaked in the fourth quarter. The third quarter dipped below the second. The year's total was 5,850.",
+     "ask": "Which sentence does the table not support?",
+     "choices": [
+      "The third quarter dipped below the second.",
+      "The year's total was 5,850.",
+      "Nothing here goes beyond the evidence.",
+      "Visitors peaked in the fourth quarter."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Every sentence holds: 1,800 is the highest quarter, 1,350 is below 1,500, and the four quarters add up to 5,850. Checking each sentence against the table, as the Corpus guide to abstracts asks, sometimes finds nothing wrong.",
+     "table": {
+      "caption": "Table 12. Museum visitors by quarter",
+      "columns": [
+       "Quarter",
+       "Visitors"
+      ],
+      "rows": [
+       [
+        "First",
+        "1,200"
+       ],
+       [
+        "Second",
+        "1,500"
+       ],
+       [
+        "Third",
+        "1,350"
+       ],
+       [
+        "Fourth",
+        "1,800"
+       ]
+      ],
+      "words": "Visitors numbered 1,200 in the first quarter, 1,500 in the second, 1,350 in the third and 1,800 in the fourth."
+     },
+     "sources": [
+      {
+       "id": "corpus-abstracts",
+       "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+      }
+     ],
+     "moral": "Check every sentence; sometimes all of them hold.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0037d",
+     "qid": "rt-026",
+     "kind": "choice",
+     "type": "read-the-table",
+     "style": "spot-the-flaw",
+     "label": "Read the Table",
+     "lead": "The paper",
+     "prompt": "Table 13 compares three cities' parks and adult obesity rates. Cities with more parks had lower obesity rates. Building parks reduces obesity. City C had the fewest parks.",
+     "ask": "Which sentence goes beyond the evidence?",
+     "choices": [
+      "Building parks reduces obesity.",
+      "City C had the fewest parks.",
+      "Nothing here goes beyond the evidence.",
+      "Cities with more parks had lower obesity rates."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The table shows that the three cities with more parks had lower obesity rates. It can't show why: cities with more parks may differ in income, age, jobs or much else. Chiu and colleagues list claiming a cause from a design that can't show one as a common form of spin.",
+     "table": {
+      "caption": "Table 13. Parks and adult obesity",
+      "columns": [
+       "City",
+       "Parks per 10000 residents",
+       "Adults with obesity (percent)"
+      ],
+      "rows": [
+       [
+        "A",
+        "8",
+        "22"
+       ],
+       [
+        "B",
+        "5",
+        "27"
+       ],
+       [
+        "C",
+        "2",
+        "31"
+       ]
+      ],
+      "words": "City A has 8 parks per 10,000 residents and 22 percent of adults with obesity; City B, 5 parks and 27 percent; City C, 2 parks and 31 percent."
+     },
+     "sources": [
+      {
+       "id": "chiu-2017-spin",
+       "citation": "Chiu, K., Grundy, Q., and Bero, L. \"'Spin' in published biomedical literature: A methodological systematic review.\" PLoS Biology 15(9): e2002173, 2017.",
+       "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173"
+      }
+     ],
+     "moral": "Three cities can't show what parks do.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-d-0038",
+   "serial": 38,
+   "date": "2027-01-20",
+   "difficulty": 3,
+   "capstone": false,
+   "level": 3,
+   "parts": [
+    {
+     "id": "cf-d-0038a",
+     "qid": "rt-027",
+     "kind": "choice",
+     "type": "read-the-table",
+     "style": "spot-the-flaw",
+     "label": "Read the Table",
+     "lead": "The paper",
+     "prompt": "We asked 80 customers one yes-or-no question. Of them, 60 percent said yes. Another 45 percent said no. Every customer answered.",
+     "ask": "One detail cannot be right. Which sentence holds it?",
+     "choices": [
+      "Every customer answered.",
+      "Another 45 percent said no.",
+      "Nothing here goes beyond the evidence.",
+      "Of them, 60 percent said yes."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "With one yes-or-no answer from every customer, yes and no must add up to 100 percent. Here they add up to 105. If 60 percent said yes, only 40 percent can have said no. The Corpus guide to abstracts asks for numbers a reader can check against each other.",
+     "sources": [
+      {
+       "id": "corpus-abstracts",
+       "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+      }
+     ],
+     "moral": "Shares of one whole add up to 100.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0038b",
+     "qid": "rt-028",
+     "kind": "choice",
+     "type": "read-the-table",
+     "style": "spot-the-flaw",
+     "label": "Read the Table",
+     "lead": "The paper",
+     "prompt": "Table 14 shows app downloads, in thousands. Downloads more than doubled from 2024 to 2025. 2025 had 33 thousand more downloads. Both years had over 30 thousand downloads.",
+     "ask": "Which sentence does the table not support?",
+     "choices": [
+      "Both years had over 30 thousand downloads.",
+      "2025 had 33 thousand more downloads.",
+      "Downloads more than doubled from 2024 to 2025.",
+      "Nothing here goes beyond the evidence."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Doubling 35 would take 70 (35 times 2), so 68 is 1.94 times 2024, just short of double. The other sentences hold: 68 minus 35 is 33, and both 35 and 68 are over 30. The Corpus guide to abstracts asks for numbers a reader can check, and a summary word like \"doubled\" can be checked too.",
+     "table": {
+      "caption": "Table 14. App downloads (thousands)",
+      "columns": [
+       "Year",
+       "Downloads"
+      ],
+      "rows": [
+       [
+        "2024",
+        "35"
+       ],
+       [
+        "2025",
+        "68"
+       ]
+      ],
+      "words": "There were 35 thousand downloads in 2024 and 68 thousand in 2025."
+     },
+     "sources": [
+      {
+       "id": "corpus-abstracts",
+       "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+      }
+     ],
+     "moral": "\"Doubled\" is a number too.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0038c",
+     "qid": "rt-029",
+     "kind": "choice",
+     "type": "read-the-table",
+     "style": "spot-the-flaw",
+     "label": "Read the Table",
+     "lead": "The paper",
+     "prompt": "We tested a new reminder app with 120 patients. The study ran for 6 months in total. Patients were followed for a median of 9 months. Most patients finished the study.",
+     "ask": "One detail cannot be right. Which sentence holds it?",
+     "choices": [
+      "Patients were followed for a median of 9 months.",
+      "Most patients finished the study.",
+      "Nothing here goes beyond the evidence.",
+      "The study ran for 6 months in total."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "No patient can be followed longer than the study ran: in a study of 6 months, a median follow-up of 9 months is impossible. The Corpus guide to abstracts asks for numbers a reader can check, and here two of them contradict each other.",
+     "sources": [
+      {
+       "id": "corpus-abstracts",
+       "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+      }
+     ],
+     "moral": "Follow-up can't outlast the study.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0038d",
+     "qid": "rt-030",
+     "kind": "choice",
+     "type": "read-the-table",
+     "style": "spot-the-flaw",
+     "label": "Read the Table",
+     "lead": "The paper",
+     "prompt": "Table 15 shows patient falls at two hospitals over one year. North had twice as many falls as South. South's fall rate was twice North's. North treated four times as many patients.",
+     "ask": "Which sentence does the table not support?",
+     "choices": [
+      "North treated four times as many patients.",
+      "North had twice as many falls as South.",
+      "Nothing here goes beyond the evidence.",
+      "South's fall rate was twice North's."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "All three hold at once. North's 12 falls are 2 times South's 6; North's 2,000 patients are 4 times South's 500. Per 1,000 patients, North's rate is 6 and South's is 12, so South's rate is twice North's. Counts and rates can point in opposite directions and both be true.",
+     "table": {
+      "caption": "Table 15. Patients and falls, one year",
+      "columns": [
+       "Hospital",
+       "Patients",
+       "Falls"
+      ],
+      "rows": [
+       [
+        "North",
+        "2,000",
+        "12"
+       ],
+       [
+        "South",
+        "500",
+        "6"
+       ]
+      ],
+      "words": "North treated 2,000 patients and had 12 falls; South treated 500 and had 6."
+     },
+     "sources": [
+      {
+       "id": "corpus-abstracts",
+       "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+      }
+     ],
+     "moral": "More events and a lower rate can both be true.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-d-0039",
+   "serial": 39,
+   "date": "2027-01-21",
+   "difficulty": 4,
+   "capstone": false,
+   "level": 4,
+   "parts": [
+    {
+     "id": "cf-d-0039a",
+     "qid": "dr-022",
+     "kind": "choice",
+     "type": "design-for-reader",
+     "style": "assumption-check",
+     "label": "Design for the Reader",
+     "lead": "Common belief",
+     "prompt": "Captions go in the same place for tables and for figures: underneath.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No. Tables and figures don't need captions.",
+      "No. By convention a table's caption goes above the table, and a figure's caption goes below the figure.",
+      "No. Every caption goes above.",
+      "Yes. Every caption goes underneath."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Wilke's chapter on titles, captions and tables notes the convention: table captions are placed above the table, and figure captions below the figure. Readers scan a table from the top, so they meet its caption before its numbers.",
+     "sources": [
+      {
+       "id": "wilke-titles",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 22, \"Titles, captions, and tables.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/figure-titles-captions.html"
+      }
+     ],
+     "moral": "Tables are captioned above, figures below.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0039b",
+     "qid": "dr-023",
+     "kind": "choice",
+     "type": "design-for-reader",
+     "style": "scene",
+     "label": "Design for the Reader",
+     "lead": "The situation",
+     "prompt": "You chose a color scale for a map of temperatures and want to check that it runs steadily from light to dark.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Check that it uses as many different hues as possible.",
+      "View the figure in grayscale: a good sequential scale turns into a smooth run from light to dark, with no bands that jump or flatten.",
+      "Make sure it includes red and green.",
+      "Ask whether the colors look attractive together."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "Wilke shows that converting a figure to grayscale reveals whether a color scale's brightness changes steadily. The rainbow scale fails this test: its brightness rises and falls, creating false boundaries. A scale that stays smooth in gray also tends to work for readers with color-vision deficiency.",
+     "sources": [
+      {
+       "id": "wilke-color",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 19, \"Common pitfalls of color use.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/color-pitfalls.html"
+      }
+     ],
+     "moral": "Check a color scale in gray.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0039c",
+     "qid": "dr-024",
+     "kind": "choice",
+     "type": "design-for-reader",
+     "style": "spot-the-flaw",
+     "label": "Design for the Reader",
+     "lead": "The figure",
+     "prompt": "A map fills large areas with bright, fully saturated red and blue to show which of two groups is larger in each region.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "Nothing; bright colors make the map easy to read.",
+      "Add a third bright color for regions that are tied.",
+      "Use even brighter colors so the regions stand out more.",
+      "Large areas of saturated color overwhelm the eye; use lighter, softer colors for big areas, and keep strong colors for small marks."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Among Wilke's pitfalls of color use is filling large areas with saturated color: it is tiring to look at and drowns out detail. Lighter, less saturated shades suit large areas, while small elements such as points and lines need stronger color to be seen at all.",
+     "sources": [
+      {
+       "id": "wilke-color",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 19, \"Common pitfalls of color use.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/color-pitfalls.html"
+      }
+     ],
+     "moral": "Big areas, soft colors.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-d-0040",
+   "serial": 40,
+   "date": "2027-01-22",
+   "difficulty": 5,
+   "capstone": false,
+   "level": 5,
+   "parts": [
+    {
+     "id": "cf-d-0040a",
+     "qid": "dr-025",
+     "kind": "choice",
+     "type": "design-for-reader",
+     "style": "spot-the-flaw",
+     "label": "Design for the Reader",
+     "lead": "The figure",
+     "prompt": "To make a figure readable, its author doubled every label's size. Now the tick labels crowd together and the text looks bigger than the data.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "Labels need to be readable but in balance with the data; size them for the figure's final size, so they neither shrink to nothing nor crowd out the data.",
+      "Remove every label so the data stand alone.",
+      "Nothing; bigger labels are always better.",
+      "Shrink the data so the labels fit."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "Wilke warns that default labels are usually too small, but he also shows labels too large for their figure: both extremes are problems. His advice is to check the figure at the size it will be seen and adjust the text to fit with the rest.",
+     "sources": [
+      {
+       "id": "wilke-axis-labels",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 24, \"Use larger axis labels.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/small-axis-labels.html"
+      }
+     ],
+     "moral": "Labels serve the data; they don't compete with it.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0040b",
+     "qid": "dr-026",
+     "kind": "choice",
+     "type": "design-for-reader",
+     "style": "spot-the-flaw",
+     "label": "Design for the Reader",
+     "lead": "The figure",
+     "prompt": "A scatter plot draws its many points partly transparent, so overlapping points show darker. Readers ask why some points are darker than others.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "The darker shade isn't self-explanatory; say in the caption that darker areas mean overlapping points, or show the counts directly.",
+      "Nothing; every reader knows what transparency means.",
+      "Make all points fully solid again.",
+      "Color the darker points red to stand out."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "Wilke recommends partial transparency for overlapping points, but notes that the darker shade it creates is not self-explanatory. Readers need to be told what it means, or shown the density another way, such as a 2D histogram that counts the points in each small area.",
+     "sources": [
+      {
+       "id": "wilke-overlap",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 18, \"Handling overlapping points.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/overlapping-points.html"
+      }
+     ],
+     "moral": "Explain what the shading means.",
+     "review": "draft"
+    },
+    {
+     "id": "cf-d-0040c",
+     "qid": "dr-027",
+     "kind": "choice",
+     "type": "design-for-reader",
+     "style": "spot-the-flaw",
+     "label": "Design for the Reader",
+     "lead": "The figure",
+     "prompt": "A scatter plot compares predicted and actual temperatures, both in degrees Celsius. The chart is stretched twice as wide as it is tall.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "Stretch it even wider so more points fit.",
+      "Put actual temperature on both axes.",
+      "Nothing; the shape of a chart never matters.",
+      "When both axes share a unit, one degree should be the same length on each, with a diagonal line where predicted equals actual."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Wilke notes that when both axes measure the same thing in the same units, the grid squares must be equal: otherwise the plot distorts how predicted compares with actual. For paired values like these, he suggests an x = y diagonal, so readers see at once which points fall above or below it.",
+     "sources": [
+      {
+       "id": "wilke-coordinates",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 3, \"Coordinate systems and axes.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/coordinate-systems-axes.html"
+      },
+      {
+       "id": "wilke-balance",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 23, \"Balance the data and the context.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/balance-data-context.html"
+      }
+     ],
+     "moral": "Same units, same scale.",
+     "review": "draft"
+    }
+   ],
+   "puzzleVersion": 1
   }
  ],
  "unlimited": [
@@ -8312,6 +9487,1237 @@ window.CHARTFABLES_PREVIEW = {
    "moral": "The middle can't lie outside the range.",
    "review": "reviewed",
    "puzzleVersion": 2
+  },
+  {
+   "id": "cf-u-hs-017",
+   "serial": 103,
+   "concept": "honest-scales",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "hs-017",
+   "kind": "choice",
+   "type": "honest-scales",
+   "style": "spot-the-flaw",
+   "label": "Honest Scales",
+   "lead": "The figure",
+   "prompt": "Weekly sign-ups for a new app are plotted on a log axis, and the points fall on a straight line.",
+   "ask": "What does the straight line on this axis mean?",
+   "choices": [
+    "Nothing; a log axis hides the trend.",
+    "Growth that is slowing down.",
+    "Growth by the same factor each week: sign-ups double every week.",
+    "Growth by the same number of sign-ups each week."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "On a log axis, equal steps are equal ratios, so a straight line means growth by the same factor each step: here each week is 2 times the last. Week 5 is drawn only 2 times as high as Week 3 above the axis at 10, though it has 4 times the sign-ups. Wilke notes that exponential growth shows as a straight line on a log axis, which makes the pattern easy to spot and the sizes easy to misread.",
+   "chart": {
+    "title": "Sign-ups per week (log scale)",
+    "words": "Sign-ups were 10, 20, 40, 80 and 160 in weeks 1 to 5, on a log axis from 10 to 1,000.",
+    "svg": "<svg class=\"cf-chart\" viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Sign-ups per week (log scale)\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><text class=\"cf-tick\" x=\"38\" y=\"174\" text-anchor=\"end\">10</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"91\" y2=\"91\"/><text class=\"cf-tick\" x=\"38\" y=\"95\" text-anchor=\"end\">100</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"12\" y2=\"12\"/><text class=\"cf-tick\" x=\"38\" y=\"16\" text-anchor=\"end\">1,000</text><line class=\"cf-axis\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><text class=\"cf-label\" x=\"58\" y=\"186\" text-anchor=\"middle\">Week 1</text><text class=\"cf-label\" x=\"117\" y=\"186\" text-anchor=\"middle\">Week 2</text><text class=\"cf-label\" x=\"176\" y=\"186\" text-anchor=\"middle\">Week 3</text><text class=\"cf-label\" x=\"235\" y=\"186\" text-anchor=\"middle\">Week 4</text><text class=\"cf-label\" x=\"294\" y=\"186\" text-anchor=\"middle\">Week 5</text><polyline class=\"cf-line cf-s0\" points=\"58,170 117,146.2 176,122.4 235,98.7 294,74.9\"/><circle class=\"cf-pt cf-s0\" cx=\"58\" cy=\"170\" r=\"3\"/><circle class=\"cf-pt cf-s0\" cx=\"117\" cy=\"146.2\" r=\"3\"/><circle class=\"cf-pt cf-s0\" cx=\"176\" cy=\"122.4\" r=\"3\"/><circle class=\"cf-pt cf-s0\" cx=\"235\" cy=\"98.7\" r=\"3\"/><circle class=\"cf-pt cf-s0\" cx=\"294\" cy=\"74.9\" r=\"3\"/></svg>"
+   },
+   "sources": [
+    {
+     "id": "wilke-trends",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 14, \"Visualizing trends.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/visualizing-trends.html"
+    },
+    {
+     "id": "wilke-coordinates",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 3, \"Coordinate systems and axes.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/coordinate-systems-axes.html"
+    }
+   ],
+   "moral": "On a log axis, a straight line means steady multiplying.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-hs-018",
+   "serial": 104,
+   "concept": "honest-scales",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "hs-018",
+   "kind": "choice",
+   "type": "honest-scales",
+   "style": "assumption-check",
+   "label": "Honest Scales",
+   "lead": "Common belief",
+   "prompt": "A log axis should start at zero, so readers see the whole scale.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes, but only for bar charts.",
+    "No. A log axis should start at 1 for every kind of data.",
+    "No. Zero can't appear on a log scale; if the data include zeros, a different scale, such as a square-root scale, may suit them better.",
+    "Yes. Every axis should start at zero."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "On a log scale, each step multiplies by the same factor, so the axis goes toward zero forever without reaching it. Wilke notes that zero can't be shown on a log scale, and suggests a square-root scale for data that include zeros, while pointing out that it has drawbacks of its own.",
+   "sources": [
+    {
+     "id": "wilke-coordinates",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 3, \"Coordinate systems and axes.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/coordinate-systems-axes.html"
+    }
+   ],
+   "moral": "A log axis never reaches zero.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-hs-019",
+   "serial": 105,
+   "concept": "honest-scales",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "hs-019",
+   "kind": "choice",
+   "type": "honest-scales",
+   "style": "spot-the-flaw",
+   "label": "Honest Scales",
+   "lead": "The figure",
+   "prompt": "A chart plots household income on a log axis. The axis is titled \"log of income\", and its tick labels read 4, 4.5 and 5.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "Name the variable, income in dollars, label the ticks with the actual amounts, and say the scale is logarithmic and in which base.",
+    "Remove the tick labels, since readers can't read logs.",
+    "Nothing; that is how log axes are always labeled.",
+    "Switch to a linear axis and keep the same title."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "Wilke prefers log axes labeled with the original values, such as 10,000, 30,000 and 100,000 dollars, and an axis title that names the variable itself, not its logarithm. He also advises stating the base. Readers think in dollars, not in powers of ten.",
+   "sources": [
+    {
+     "id": "wilke-coordinates",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 3, \"Coordinate systems and axes.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/coordinate-systems-axes.html"
+    }
+   ],
+   "moral": "Label a log axis in the reader's units.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-hs-020",
+   "serial": 106,
+   "concept": "honest-scales",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "hs-020",
+   "kind": "choice",
+   "type": "honest-scales",
+   "style": "scene",
+   "label": "Honest Scales",
+   "lead": "The situation",
+   "prompt": "You are plotting countries by income and life expectancy, and you want to add population. A colleague suggests drawing each country as a bubble sized by population.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Size is the most accurate way to show a number.",
+    "Bubbles can work, but readers judge size far less accurately than position, so keep the comparison that matters most on the axes.",
+    "Scale each bubble's width, not its area, by population.",
+    "Put population on the axes and drop income."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Wilke notes that bubble charts are hard to read precisely because size is harder to judge than position along an axis, and that people judge areas less accurately than lengths. Scaling a bubble's width by the value would make its area grow with the square of the value.",
+   "sources": [
+    {
+     "id": "wilke-associations",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 12, \"Visualizing associations among two or more quantitative variables.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/visualizing-associations.html"
+    },
+    {
+     "id": "wilke-proportional-ink",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 17, \"The principle of proportional ink.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/proportional-ink.html"
+    }
+   ],
+   "moral": "Position first; size for what matters less.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-hs-021",
+   "serial": 107,
+   "concept": "honest-scales",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "hs-021",
+   "kind": "choice",
+   "type": "honest-scales",
+   "style": "assumption-check",
+   "label": "Honest Scales",
+   "lead": "Common belief",
+   "prompt": "A 3D chart is always the wrong choice.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No. 3D is fine for pie charts and bar charts.",
+    "No. Decorative 3D is the problem; 3D can help with data that are truly three-dimensional, such as terrain, or in a display readers can rotate.",
+    "Yes, unless the chart is printed in color.",
+    "Yes. No data should ever be shown in 3D."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Wilke calls 3D added to pies, bars or lines for decoration \"unequivocally bad\", but he names cases where 3D is appropriate: data that are genuinely three-dimensional, such as a landscape or a molecule, and interactive displays that readers can turn. Even then, flat views from several sides are often clearer.",
+   "sources": [
+    {
+     "id": "wilke-no-3d",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 26, \"Don't go 3D.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/no-3d.html"
+    }
+   ],
+   "moral": "3D for 3D things, not for decoration.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-un-014",
+   "serial": 108,
+   "concept": "uncertainty",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "un-014",
+   "kind": "choice",
+   "type": "uncertainty",
+   "style": "spot-the-flaw",
+   "label": "Uncertainty",
+   "lead": "The figure",
+   "prompt": "A dashboard plots each 7-day average of daily cases at the last day of its week. When cases start falling, the average line keeps rising for several more days, and a reader concludes the fall hasn't begun.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "Use a 30-day average instead, which turns sooner.",
+    "An average plotted at the end of its window lags behind the data; center it on its window, or remember that it trails the daily numbers.",
+    "The reader is right; the daily numbers are just noise.",
+    "Nothing; a moving average always shows turning points first."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Wilke shows that a moving average drawn at the end of its window lags behind the data, while one drawn at the center of its window lines up with it. A 7-day average plotted at day 7 still includes the high days before the turn. Longer windows smooth more and lag more.",
+   "sources": [
+    {
+     "id": "wilke-trends",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 14, \"Visualizing trends.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/visualizing-trends.html"
+    }
+   ],
+   "moral": "A trailing average turns late.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-un-015",
+   "serial": 109,
+   "concept": "uncertainty",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "un-015",
+   "kind": "choice",
+   "type": "uncertainty",
+   "style": "assumption-check",
+   "label": "Uncertainty",
+   "lead": "Common belief",
+   "prompt": "If a 100-day moving average shows no dip, the data had no sharp drop.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No. Moving averages make drops look larger than they were.",
+    "Yes, if the window is longer than 30 days.",
+    "Yes. A moving average shows every important change.",
+    "No. A long window smooths away short drops, even large ones; check the raw data or a shorter window."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "Wilke shows that the longer a moving average's window, the more it removes, and that a 100-day average can hide a short but large drop that is plain in the daily data. A smoothed line answers a question about the long run, not about what happened in a given week.",
+   "sources": [
+    {
+     "id": "wilke-trends",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 14, \"Visualizing trends.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/visualizing-trends.html"
+    }
+   ],
+   "moral": "Smoothing can erase a crash.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-un-016",
+   "serial": 110,
+   "concept": "uncertainty",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "un-016",
+   "kind": "choice",
+   "type": "uncertainty",
+   "style": "scene",
+   "label": "Uncertainty",
+   "lead": "The situation",
+   "prompt": "Your data look like exponential growth, and you want a fitted curve. Your software offers to fit an exponential curve directly to the raw values.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Fit the exponential directly; it is always the most accurate.",
+    "Fit a straight line to the logarithm of the values instead; a direct fit lets the largest values dominate and can miss the small ones.",
+    "Skip the fit and connect the points with a smooth curve.",
+    "Fit a straight line to the raw values."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Wilke advises against fitting exponential curves to raw data by least squares, because the largest values dominate the squared errors, so the curve can overshoot or undershoot the small ones. Taking logs turns exponential growth into a straight line, and fitting a line to the transformed data is usually better.",
+   "sources": [
+    {
+     "id": "wilke-trends",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 14, \"Visualizing trends.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/visualizing-trends.html"
+    }
+   ],
+   "moral": "Straighten the data, then fit the line.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-un-017",
+   "serial": 111,
+   "concept": "uncertainty",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "un-017",
+   "kind": "choice",
+   "type": "uncertainty",
+   "style": "spot-the-flaw",
+   "label": "Uncertainty",
+   "lead": "The figure",
+   "prompt": "A figure shows four groups' means with standard-error bars, but neither the figure nor its caption says how many measurements are behind each mean.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "Replace the standard errors with the sample sizes.",
+    "Only that the bars should be in color.",
+    "Nothing; standard-error bars carry all the needed information.",
+    "A standard error depends on the sample size, so readers can't tell the spread of the data from these bars; give each group's size, or better, show the points."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "The standard error is the standard deviation divided by the square root of the sample size, so the same bar can come from tightly packed data in a small group or widely spread data in a large one. Weissgerber and colleagues recommend showing every data point for small samples, which shows the sample size and the spread at once.",
+   "sources": [
+    {
+     "id": "weissgerber-2015-graphs",
+     "citation": "Weissgerber, T. L., Milic, N. M., Winham, S. J., and Garovic, V. D. \"Beyond Bar and Line Graphs: Time for a New Data Presentation Paradigm.\" PLoS Biology 13(4): e1002128, 2015.",
+     "url": "https://doi.org/10.1371/journal.pbio.1002128"
+    },
+    {
+     "id": "wilke-uncertainty",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 16, \"Visualizing uncertainty.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/visualizing-uncertainty.html"
+    }
+   ],
+   "moral": "An error bar without its n is half a story.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-mr-014",
+   "serial": 112,
+   "concept": "maps-and-rates",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "mr-014",
+   "kind": "choice",
+   "type": "maps-and-rates",
+   "style": "assumption-check",
+   "label": "Maps and Rates",
+   "lead": "Common belief",
+   "prompt": "Of 200 staff, 50 cycle to work. One report says 25 percent of staff cycle; another says the ratio of cyclists to other staff is 1 to 3. One of them must be wrong.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes. A ratio and a proportion must always be the same number.",
+    "No. Both are right: 50 of 200 is a proportion of 25 percent, and 50 cyclists to 150 others is a ratio of 1 to 3.",
+    "Yes. The ratio should be 1 to 4.",
+    "Yes. The proportion should be 33 percent."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The CDC's guide to epidemiology distinguishes a proportion, a part divided by the whole it belongs to, often given per 100 as a percentage, from a ratio, one quantity divided by another. The proportion is 50 out of 200, 25 percent. The ratio compares 50 cyclists with the 150 who don't cycle: 1 to 3.",
+   "sources": [
+    {
+     "id": "cdc-epi-rates",
+     "citation": "Centers for Disease Control and Prevention. Principles of Epidemiology in Public Health Practice, 3rd ed., Lesson 3, \"Measures of Risk,\" Section 1, \"Frequency Measures.\" 2012.",
+     "url": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section1.html"
+    }
+   ],
+   "moral": "Know whether the bottom is the whole or the rest.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-mr-015",
+   "serial": 113,
+   "concept": "maps-and-rates",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "mr-015",
+   "kind": "choice",
+   "type": "maps-and-rates",
+   "style": "assumption-check",
+   "label": "Maps and Rates",
+   "lead": "Common belief",
+   "prompt": "Town A reports a rate of 0.5 percent; Town B reports 4 per 1,000. Town B's rate is higher, because 4 is bigger than 0.5.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No. A percent is per 100; multiply by 10 to get per 1,000. Town A's 0.5 percent is 5 per 1,000, higher than Town B's 4.",
+    "Yes. 4 is bigger than 0.5.",
+    "No. They are equal.",
+    "Rates in different forms can never be compared."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "The CDC's guide writes rates and proportions as a count over a population, times a power of 10: per 100 for a percentage, or per 1,000 or 100,000. To compare, put both on one base. Since 1,000 is 10 times 100, 0.5 per 100 is 5 per 1,000, which is more than 4.",
+   "sources": [
+    {
+     "id": "cdc-epi-rates",
+     "citation": "Centers for Disease Control and Prevention. Principles of Epidemiology in Public Health Practice, 3rd ed., Lesson 3, \"Measures of Risk,\" Section 1, \"Frequency Measures.\" 2012.",
+     "url": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section1.html"
+    }
+   ],
+   "moral": "Same base before you compare.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-mr-016",
+   "serial": 114,
+   "concept": "maps-and-rates",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "mr-016",
+   "kind": "choice",
+   "type": "maps-and-rates",
+   "style": "spot-the-flaw",
+   "label": "Maps and Rates",
+   "lead": "The figure",
+   "prompt": "A news story says road crashes in a growing town rose from 400 to 480 over five years, a sign the roads got more dangerous. The town grew from 50,000 to 80,000 people.",
+   "ask": "What does the story leave out?",
+   "choices": [
+    "That the bars should start at 400.",
+    "That crashes should be shown as a pie chart.",
+    "Nothing; more crashes means more danger.",
+    "The growth in population: per 1,000 residents, crashes fell from 8 to 6."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "The counts are right, but the CDC's guide explains that rates put counts in the perspective of the population's size. In 2020, 400 crashes among 50,000 people was 8 per 1,000; in 2025, 480 among 80,000 was 6 per 1,000. More crashes happened because more people lived there, and each resident's risk fell.",
+   "chart": {
+    "title": "Road crashes per year",
+    "words": "There were 400 crashes in 2020 and 480 in 2025, on an axis from 0 to 600.",
+    "svg": "<svg class=\"cf-chart\" viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Road crashes per year\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><text class=\"cf-tick\" x=\"38\" y=\"174\" text-anchor=\"end\">0</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"117.3\" y2=\"117.3\"/><text class=\"cf-tick\" x=\"38\" y=\"121.3\" text-anchor=\"end\">200</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"64.7\" y2=\"64.7\"/><text class=\"cf-tick\" x=\"38\" y=\"68.7\" text-anchor=\"end\">400</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"12\" y2=\"12\"/><text class=\"cf-tick\" x=\"38\" y=\"16\" text-anchor=\"end\">600</text><line class=\"cf-axis\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><rect class=\"cf-bar\" x=\"82\" y=\"64.7\" width=\"56\" height=\"105.3\"/><text class=\"cf-label\" x=\"110\" y=\"186\" text-anchor=\"middle\">2020</text><rect class=\"cf-bar\" x=\"214\" y=\"43.6\" width=\"56\" height=\"126.4\"/><text class=\"cf-label\" x=\"242\" y=\"186\" text-anchor=\"middle\">2025</text></svg>"
+   },
+   "sources": [
+    {
+     "id": "cdc-epi-rates",
+     "citation": "Centers for Disease Control and Prevention. Principles of Epidemiology in Public Health Practice, 3rd ed., Lesson 3, \"Measures of Risk,\" Section 1, \"Frequency Measures.\" 2012.",
+     "url": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section1.html"
+    }
+   ],
+   "moral": "A growing count can hide a falling rate.",
+   "review": "draft",
+   "puzzleVersion": 2
+  },
+  {
+   "id": "cf-u-rc-018",
+   "serial": 115,
+   "concept": "right-chart",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "rc-018",
+   "kind": "choice",
+   "type": "right-chart",
+   "style": "assumption-check",
+   "label": "Right Chart",
+   "lead": "Common belief",
+   "prompt": "Converting heights from inches to centimeters changes their correlation with weight.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes. Larger numbers give a stronger correlation.",
+    "Yes, it multiplies the correlation by 2.54.",
+    "No, but it changes its sign.",
+    "No. The correlation coefficient is unchanged when the data are shifted or rescaled, so changing units leaves it the same."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "Wilke notes that the correlation coefficient, which runs from -1 to 1, doesn't change when the data are shifted or rescaled. Inches times 2.54 are centimeters, a rescaling, so the scatter plot keeps its shape and the correlation keeps its value; only the axis labels change.",
+   "sources": [
+    {
+     "id": "wilke-associations",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 12, \"Visualizing associations among two or more quantitative variables.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/visualizing-associations.html"
+    }
+   ],
+   "moral": "Units change the labels, not the correlation.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-rc-019",
+   "serial": 116,
+   "concept": "right-chart",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "rc-019",
+   "kind": "choice",
+   "type": "right-chart",
+   "style": "spot-the-flaw",
+   "label": "Right Chart",
+   "lead": "The figure",
+   "prompt": "A slide shows only a grid of colored squares, one for each pair of ten variables, shaded by their correlation, and asks the audience to draw conclusions from it.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "Correlations are summaries that can hide curves, clusters and outliers; for the pairs that matter, show the scatter plots of the raw data.",
+    "Add more variables so the grid is complete.",
+    "Use a rainbow color scale so small correlations stand out.",
+    "Nothing; a correlation grid shows everything about each pair."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "Wilke calls such correlograms abstract and warns they can mislead: a single number can't show whether a relationship is curved, driven by a few points, or split into groups. His general advice is that showing raw data is better than showing derived quantities.",
+   "sources": [
+    {
+     "id": "wilke-associations",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 12, \"Visualizing associations among two or more quantitative variables.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/visualizing-associations.html"
+    }
+   ],
+   "moral": "A correlation is a summary; look at the scatter.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-rc-020",
+   "serial": 117,
+   "concept": "right-chart",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "rc-020",
+   "kind": "choice",
+   "type": "right-chart",
+   "style": "assumption-check",
+   "label": "Right Chart",
+   "lead": "Common belief",
+   "prompt": "In a scatter plot of each patient's blood pressure before treatment (across) and after treatment (up), with both axes on the same scale, the points above the diagonal line are the patients whose pressure went up.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No. The diagonal shows the average patient, not no change.",
+    "No. Points above the diagonal fell.",
+    "No. A scatter plot can't show change for paired data.",
+    "Yes. On the diagonal, after equals before, so points above it rose and points below it fell."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "For paired data, Wilke recommends a scatter plot with an x = y diagonal: a point on the line didn't change, a point above it went up, and a point below it went down. The diagonal does the work a grid would otherwise do, and both axes must use the same scale.",
+   "sources": [
+    {
+     "id": "wilke-associations",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 12, \"Visualizing associations among two or more quantitative variables.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/visualizing-associations.html"
+    },
+    {
+     "id": "wilke-balance",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 23, \"Balance the data and the context.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/balance-data-context.html"
+    }
+   ],
+   "moral": "For before and after, draw the line of no change.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-rc-021",
+   "serial": 118,
+   "concept": "right-chart",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "rc-021",
+   "kind": "choice",
+   "type": "right-chart",
+   "style": "spot-the-flaw",
+   "label": "Right Chart",
+   "lead": "The figure",
+   "prompt": "A heatmap shows sales of twenty products over twelve months. The products are listed alphabetically, and the colors look scattered at random.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "Reorder the months alphabetically too.",
+    "Reorder the rows, for example by when each product sells most, so that products with similar patterns sit together and the pattern shows.",
+    "Use twenty different colors, one per product.",
+    "Nothing; alphabetical order is the only fair order."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Wilke shows that the order of a heatmap's rows and columns matters: the same data, ordered in two different ways, can tell two different stories. Alphabetical order rarely tells any story at all.",
+   "sources": [
+    {
+     "id": "wilke-amounts",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 6, \"Visualizing amounts.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/visualizing-amounts.html"
+    }
+   ],
+   "moral": "A heatmap's order is part of its message.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-rc-022",
+   "serial": 119,
+   "concept": "right-chart",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "rc-022",
+   "kind": "choice",
+   "type": "right-chart",
+   "style": "scene",
+   "label": "Right Chart",
+   "lead": "The situation",
+   "prompt": "You want to show how six schools' pass rates changed from last year to this year, so that readers can follow each school.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "One bar per year showing the average of the six schools.",
+    "A slopegraph: two columns of points, one per year, with a line joining each school's two values.",
+    "A pie chart for each year.",
+    "Two bars per school, sorted alphabetically, with no lines."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "For paired values on a few cases, Wilke suggests a slopegraph: each case's two values joined by a line, so a rising school slopes up and a falling one slopes down. With six schools, every line can be labeled. The average alone would hide which schools changed.",
+   "sources": [
+    {
+     "id": "wilke-associations",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 12, \"Visualizing associations among two or more quantitative variables.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/visualizing-associations.html"
+    }
+   ],
+   "moral": "Join each case's before and after.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-rt-023",
+   "serial": 120,
+   "concept": "read-the-table",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "rt-023",
+   "kind": "choice",
+   "type": "read-the-table",
+   "style": "spot-the-flaw",
+   "label": "Read the Table",
+   "lead": "The paper",
+   "prompt": "Table 10 shows the salaries of a team of five, in thousands of dollars. The mean salary is 60 thousand. The median salary is 45 thousand. Most of the team earns more than the mean.",
+   "ask": "Which sentence does the table not support?",
+   "choices": [
+    "Nothing here goes beyond the evidence.",
+    "Most of the team earns more than the mean.",
+    "The mean salary is 60 thousand.",
+    "The median salary is 45 thousand."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The mean is 60 and the median, the middle salary, is 45. But one salary of 125 pulls the mean up, so only one person earns more than 60; the other four earn 48 or less. The Corpus guide to abstracts asks for numbers a reader can check, and every number here can be checked.",
+   "table": {
+    "caption": "Table 10. Salaries (thousands of dollars)",
+    "columns": [
+     "Team member",
+     "Salary"
+    ],
+    "rows": [
+     [
+      "A",
+      "40"
+     ],
+     [
+      "B",
+      "42"
+     ],
+     [
+      "C",
+      "45"
+     ],
+     [
+      "D",
+      "48"
+     ],
+     [
+      "E",
+      "125"
+     ]
+    ],
+    "words": "The five salaries are 40, 42, 45, 48 and 125 thousand dollars."
+   },
+   "sources": [
+    {
+     "id": "corpus-abstracts",
+     "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+    }
+   ],
+   "moral": "One large value can leave most people below the mean.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-rt-024",
+   "serial": 121,
+   "concept": "read-the-table",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "rt-024",
+   "kind": "choice",
+   "type": "read-the-table",
+   "style": "spot-the-flaw",
+   "label": "Read the Table",
+   "lead": "The paper",
+   "prompt": "Table 11 shows a yearly survey's returns. The response rate rose from 20 to 30 percent. That is a 10 percent increase in the response rate. Returned surveys rose by 50.",
+   "ask": "Which sentence does the table not support?",
+   "choices": [
+    "The response rate rose from 20 to 30 percent.",
+    "Returned surveys rose by 50.",
+    "That is a 10 percent increase in the response rate.",
+    "Nothing here goes beyond the evidence."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "The rate rose from 20 to 30 percent: a rise of 10 percentage points, but a 50 percent increase in the rate itself, since 10 is half of 20. Calling it a 10 percent increase confuses the two. The Corpus guide to abstracts asks for numbers a reader can check, which is how this one is caught.",
+   "table": {
+    "caption": "Table 11. Surveys sent and returned",
+    "columns": [
+     "Year",
+     "Sent",
+     "Returned"
+    ],
+    "rows": [
+     [
+      "2024",
+      "500",
+      "100"
+     ],
+     [
+      "2025",
+      "500",
+      "150"
+     ]
+    ],
+    "words": "In 2024, 500 surveys were sent and 100 returned; in 2025, 500 were sent and 150 returned."
+   },
+   "sources": [
+    {
+     "id": "corpus-abstracts",
+     "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+    }
+   ],
+   "moral": "Points and percent are different rises.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-rt-025",
+   "serial": 122,
+   "concept": "read-the-table",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "rt-025",
+   "kind": "choice",
+   "type": "read-the-table",
+   "style": "spot-the-flaw",
+   "label": "Read the Table",
+   "lead": "The paper",
+   "prompt": "Table 12 shows museum visitors by quarter. Visitors peaked in the fourth quarter. The third quarter dipped below the second. The year's total was 5,850.",
+   "ask": "Which sentence does the table not support?",
+   "choices": [
+    "The third quarter dipped below the second.",
+    "The year's total was 5,850.",
+    "Nothing here goes beyond the evidence.",
+    "Visitors peaked in the fourth quarter."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "Every sentence holds: 1,800 is the highest quarter, 1,350 is below 1,500, and the four quarters add up to 5,850. Checking each sentence against the table, as the Corpus guide to abstracts asks, sometimes finds nothing wrong.",
+   "table": {
+    "caption": "Table 12. Museum visitors by quarter",
+    "columns": [
+     "Quarter",
+     "Visitors"
+    ],
+    "rows": [
+     [
+      "First",
+      "1,200"
+     ],
+     [
+      "Second",
+      "1,500"
+     ],
+     [
+      "Third",
+      "1,350"
+     ],
+     [
+      "Fourth",
+      "1,800"
+     ]
+    ],
+    "words": "Visitors numbered 1,200 in the first quarter, 1,500 in the second, 1,350 in the third and 1,800 in the fourth."
+   },
+   "sources": [
+    {
+     "id": "corpus-abstracts",
+     "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+    }
+   ],
+   "moral": "Check every sentence; sometimes all of them hold.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-rt-026",
+   "serial": 123,
+   "concept": "read-the-table",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "rt-026",
+   "kind": "choice",
+   "type": "read-the-table",
+   "style": "spot-the-flaw",
+   "label": "Read the Table",
+   "lead": "The paper",
+   "prompt": "Table 13 compares three cities' parks and adult obesity rates. Cities with more parks had lower obesity rates. Building parks reduces obesity. City C had the fewest parks.",
+   "ask": "Which sentence goes beyond the evidence?",
+   "choices": [
+    "Building parks reduces obesity.",
+    "City C had the fewest parks.",
+    "Nothing here goes beyond the evidence.",
+    "Cities with more parks had lower obesity rates."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "The table shows that the three cities with more parks had lower obesity rates. It can't show why: cities with more parks may differ in income, age, jobs or much else. Chiu and colleagues list claiming a cause from a design that can't show one as a common form of spin.",
+   "table": {
+    "caption": "Table 13. Parks and adult obesity",
+    "columns": [
+     "City",
+     "Parks per 10000 residents",
+     "Adults with obesity (percent)"
+    ],
+    "rows": [
+     [
+      "A",
+      "8",
+      "22"
+     ],
+     [
+      "B",
+      "5",
+      "27"
+     ],
+     [
+      "C",
+      "2",
+      "31"
+     ]
+    ],
+    "words": "City A has 8 parks per 10,000 residents and 22 percent of adults with obesity; City B, 5 parks and 27 percent; City C, 2 parks and 31 percent."
+   },
+   "sources": [
+    {
+     "id": "chiu-2017-spin",
+     "citation": "Chiu, K., Grundy, Q., and Bero, L. \"'Spin' in published biomedical literature: A methodological systematic review.\" PLoS Biology 15(9): e2002173, 2017.",
+     "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173"
+    }
+   ],
+   "moral": "Three cities can't show what parks do.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-rt-027",
+   "serial": 124,
+   "concept": "read-the-table",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "rt-027",
+   "kind": "choice",
+   "type": "read-the-table",
+   "style": "spot-the-flaw",
+   "label": "Read the Table",
+   "lead": "The paper",
+   "prompt": "We asked 80 customers one yes-or-no question. Of them, 60 percent said yes. Another 45 percent said no. Every customer answered.",
+   "ask": "One detail cannot be right. Which sentence holds it?",
+   "choices": [
+    "Every customer answered.",
+    "Another 45 percent said no.",
+    "Nothing here goes beyond the evidence.",
+    "Of them, 60 percent said yes."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "With one yes-or-no answer from every customer, yes and no must add up to 100 percent. Here they add up to 105. If 60 percent said yes, only 40 percent can have said no. The Corpus guide to abstracts asks for numbers a reader can check against each other.",
+   "sources": [
+    {
+     "id": "corpus-abstracts",
+     "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+    }
+   ],
+   "moral": "Shares of one whole add up to 100.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-rt-028",
+   "serial": 125,
+   "concept": "read-the-table",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "rt-028",
+   "kind": "choice",
+   "type": "read-the-table",
+   "style": "spot-the-flaw",
+   "label": "Read the Table",
+   "lead": "The paper",
+   "prompt": "Table 14 shows app downloads, in thousands. Downloads more than doubled from 2024 to 2025. 2025 had 33 thousand more downloads. Both years had over 30 thousand downloads.",
+   "ask": "Which sentence does the table not support?",
+   "choices": [
+    "Both years had over 30 thousand downloads.",
+    "2025 had 33 thousand more downloads.",
+    "Downloads more than doubled from 2024 to 2025.",
+    "Nothing here goes beyond the evidence."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "Doubling 35 would take 70 (35 times 2), so 68 is 1.94 times 2024, just short of double. The other sentences hold: 68 minus 35 is 33, and both 35 and 68 are over 30. The Corpus guide to abstracts asks for numbers a reader can check, and a summary word like \"doubled\" can be checked too.",
+   "table": {
+    "caption": "Table 14. App downloads (thousands)",
+    "columns": [
+     "Year",
+     "Downloads"
+    ],
+    "rows": [
+     [
+      "2024",
+      "35"
+     ],
+     [
+      "2025",
+      "68"
+     ]
+    ],
+    "words": "There were 35 thousand downloads in 2024 and 68 thousand in 2025."
+   },
+   "sources": [
+    {
+     "id": "corpus-abstracts",
+     "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+    }
+   ],
+   "moral": "\"Doubled\" is a number too.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-rt-029",
+   "serial": 126,
+   "concept": "read-the-table",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "rt-029",
+   "kind": "choice",
+   "type": "read-the-table",
+   "style": "spot-the-flaw",
+   "label": "Read the Table",
+   "lead": "The paper",
+   "prompt": "We tested a new reminder app with 120 patients. The study ran for 6 months in total. Patients were followed for a median of 9 months. Most patients finished the study.",
+   "ask": "One detail cannot be right. Which sentence holds it?",
+   "choices": [
+    "Patients were followed for a median of 9 months.",
+    "Most patients finished the study.",
+    "Nothing here goes beyond the evidence.",
+    "The study ran for 6 months in total."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "No patient can be followed longer than the study ran: in a study of 6 months, a median follow-up of 9 months is impossible. The Corpus guide to abstracts asks for numbers a reader can check, and here two of them contradict each other.",
+   "sources": [
+    {
+     "id": "corpus-abstracts",
+     "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+    }
+   ],
+   "moral": "Follow-up can't outlast the study.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-rt-030",
+   "serial": 127,
+   "concept": "read-the-table",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "rt-030",
+   "kind": "choice",
+   "type": "read-the-table",
+   "style": "spot-the-flaw",
+   "label": "Read the Table",
+   "lead": "The paper",
+   "prompt": "Table 15 shows patient falls at two hospitals over one year. North had twice as many falls as South. South's fall rate was twice North's. North treated four times as many patients.",
+   "ask": "Which sentence does the table not support?",
+   "choices": [
+    "North treated four times as many patients.",
+    "North had twice as many falls as South.",
+    "Nothing here goes beyond the evidence.",
+    "South's fall rate was twice North's."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "All three hold at once. North's 12 falls are 2 times South's 6; North's 2,000 patients are 4 times South's 500. Per 1,000 patients, North's rate is 6 and South's is 12, so South's rate is twice North's. Counts and rates can point in opposite directions and both be true.",
+   "table": {
+    "caption": "Table 15. Patients and falls, one year",
+    "columns": [
+     "Hospital",
+     "Patients",
+     "Falls"
+    ],
+    "rows": [
+     [
+      "North",
+      "2,000",
+      "12"
+     ],
+     [
+      "South",
+      "500",
+      "6"
+     ]
+    ],
+    "words": "North treated 2,000 patients and had 12 falls; South treated 500 and had 6."
+   },
+   "sources": [
+    {
+     "id": "corpus-abstracts",
+     "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+    }
+   ],
+   "moral": "More events and a lower rate can both be true.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-dr-022",
+   "serial": 128,
+   "concept": "design-for-reader",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "dr-022",
+   "kind": "choice",
+   "type": "design-for-reader",
+   "style": "assumption-check",
+   "label": "Design for the Reader",
+   "lead": "Common belief",
+   "prompt": "Captions go in the same place for tables and for figures: underneath.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No. Tables and figures don't need captions.",
+    "No. By convention a table's caption goes above the table, and a figure's caption goes below the figure.",
+    "No. Every caption goes above.",
+    "Yes. Every caption goes underneath."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Wilke's chapter on titles, captions and tables notes the convention: table captions are placed above the table, and figure captions below the figure. Readers scan a table from the top, so they meet its caption before its numbers.",
+   "sources": [
+    {
+     "id": "wilke-titles",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 22, \"Titles, captions, and tables.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/figure-titles-captions.html"
+    }
+   ],
+   "moral": "Tables are captioned above, figures below.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-dr-023",
+   "serial": 129,
+   "concept": "design-for-reader",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "dr-023",
+   "kind": "choice",
+   "type": "design-for-reader",
+   "style": "scene",
+   "label": "Design for the Reader",
+   "lead": "The situation",
+   "prompt": "You chose a color scale for a map of temperatures and want to check that it runs steadily from light to dark.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Check that it uses as many different hues as possible.",
+    "View the figure in grayscale: a good sequential scale turns into a smooth run from light to dark, with no bands that jump or flatten.",
+    "Make sure it includes red and green.",
+    "Ask whether the colors look attractive together."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "Wilke shows that converting a figure to grayscale reveals whether a color scale's brightness changes steadily. The rainbow scale fails this test: its brightness rises and falls, creating false boundaries. A scale that stays smooth in gray also tends to work for readers with color-vision deficiency.",
+   "sources": [
+    {
+     "id": "wilke-color",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 19, \"Common pitfalls of color use.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/color-pitfalls.html"
+    }
+   ],
+   "moral": "Check a color scale in gray.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-dr-024",
+   "serial": 130,
+   "concept": "design-for-reader",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "dr-024",
+   "kind": "choice",
+   "type": "design-for-reader",
+   "style": "spot-the-flaw",
+   "label": "Design for the Reader",
+   "lead": "The figure",
+   "prompt": "A map fills large areas with bright, fully saturated red and blue to show which of two groups is larger in each region.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "Nothing; bright colors make the map easy to read.",
+    "Add a third bright color for regions that are tied.",
+    "Use even brighter colors so the regions stand out more.",
+    "Large areas of saturated color overwhelm the eye; use lighter, softer colors for big areas, and keep strong colors for small marks."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "Among Wilke's pitfalls of color use is filling large areas with saturated color: it is tiring to look at and drowns out detail. Lighter, less saturated shades suit large areas, while small elements such as points and lines need stronger color to be seen at all.",
+   "sources": [
+    {
+     "id": "wilke-color",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 19, \"Common pitfalls of color use.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/color-pitfalls.html"
+    }
+   ],
+   "moral": "Big areas, soft colors.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-dr-025",
+   "serial": 131,
+   "concept": "design-for-reader",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "dr-025",
+   "kind": "choice",
+   "type": "design-for-reader",
+   "style": "spot-the-flaw",
+   "label": "Design for the Reader",
+   "lead": "The figure",
+   "prompt": "To make a figure readable, its author doubled every label's size. Now the tick labels crowd together and the text looks bigger than the data.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "Labels need to be readable but in balance with the data; size them for the figure's final size, so they neither shrink to nothing nor crowd out the data.",
+    "Remove every label so the data stand alone.",
+    "Nothing; bigger labels are always better.",
+    "Shrink the data so the labels fit."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "Wilke warns that default labels are usually too small, but he also shows labels too large for their figure: both extremes are problems. His advice is to check the figure at the size it will be seen and adjust the text to fit with the rest.",
+   "sources": [
+    {
+     "id": "wilke-axis-labels",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 24, \"Use larger axis labels.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/small-axis-labels.html"
+    }
+   ],
+   "moral": "Labels serve the data; they don't compete with it.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-dr-026",
+   "serial": 132,
+   "concept": "design-for-reader",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "dr-026",
+   "kind": "choice",
+   "type": "design-for-reader",
+   "style": "spot-the-flaw",
+   "label": "Design for the Reader",
+   "lead": "The figure",
+   "prompt": "A scatter plot draws its many points partly transparent, so overlapping points show darker. Readers ask why some points are darker than others.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "The darker shade isn't self-explanatory; say in the caption that darker areas mean overlapping points, or show the counts directly.",
+    "Nothing; every reader knows what transparency means.",
+    "Make all points fully solid again.",
+    "Color the darker points red to stand out."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "Wilke recommends partial transparency for overlapping points, but notes that the darker shade it creates is not self-explanatory. Readers need to be told what it means, or shown the density another way, such as a 2D histogram that counts the points in each small area.",
+   "sources": [
+    {
+     "id": "wilke-overlap",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 18, \"Handling overlapping points.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/overlapping-points.html"
+    }
+   ],
+   "moral": "Explain what the shading means.",
+   "review": "draft",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-dr-027",
+   "serial": 133,
+   "concept": "design-for-reader",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "dr-027",
+   "kind": "choice",
+   "type": "design-for-reader",
+   "style": "spot-the-flaw",
+   "label": "Design for the Reader",
+   "lead": "The figure",
+   "prompt": "A scatter plot compares predicted and actual temperatures, both in degrees Celsius. The chart is stretched twice as wide as it is tall.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "Stretch it even wider so more points fit.",
+    "Put actual temperature on both axes.",
+    "Nothing; the shape of a chart never matters.",
+    "When both axes share a unit, one degree should be the same length on each, with a diagonal line where predicted equals actual."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "Wilke notes that when both axes measure the same thing in the same units, the grid squares must be equal: otherwise the plot distorts how predicted compares with actual. For paired values like these, he suggests an x = y diagonal, so readers see at once which points fall above or below it.",
+   "sources": [
+    {
+     "id": "wilke-coordinates",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 3, \"Coordinate systems and axes.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/coordinate-systems-axes.html"
+    },
+    {
+     "id": "wilke-balance",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 23, \"Balance the data and the context.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/balance-data-context.html"
+    }
+   ],
+   "moral": "Same units, same scale.",
+   "review": "draft",
+   "puzzleVersion": 1
   }
  ]
 };

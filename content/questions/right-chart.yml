@@ -488,3 +488,109 @@
   moral: Different units, different axes.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 4 (2026-12-08): drafts for Mike's review.
+
+- id: rc-018
+  type: right-chart
+  style: assumption-check
+  prompt: "Converting heights from inches to centimeters changes their correlation with weight."
+  choices:
+    - text: "No. The correlation coefficient is unchanged when the data are shifted or rescaled, so changing units leaves it the same."
+      best: true
+    - text: "Yes. Larger numbers give a stronger correlation."
+    - text: "Yes, it multiplies the correlation by 2.54."
+    - text: "No, but it changes its sign."
+  research_shows: >
+    Wilke notes that the correlation coefficient, which runs from -1 to 1, doesn't change when the
+    data are shifted or rescaled. Inches times 2.54 are centimeters, a rescaling, so the scatter
+    plot keeps its shape and the correlation keeps its value; only the axis labels change.
+  sources: [wilke-associations]
+  moral: Units change the labels, not the correlation.
+  review: draft
+  reviewed_by: ""
+
+- id: rc-019
+  type: right-chart
+  style: spot-the-flaw
+  prompt: >
+    A slide shows only a grid of colored squares, one for each pair of ten variables, shaded by
+    their correlation, and asks the audience to draw conclusions from it.
+  choices:
+    - text: "Correlations are summaries that can hide curves, clusters and outliers; for the pairs that matter, show the scatter plots of the raw data."
+      best: true
+    - text: "Nothing; a correlation grid shows everything about each pair."
+    - text: "Add more variables so the grid is complete."
+    - text: "Use a rainbow color scale so small correlations stand out."
+  research_shows: >
+    Wilke calls such correlograms abstract and warns they can mislead: a single number can't show
+    whether a relationship is curved, driven by a few points, or split into groups. His general
+    advice is that showing raw data is better than showing derived quantities.
+  sources: [wilke-associations]
+  moral: A correlation is a summary; look at the scatter.
+  review: draft
+  reviewed_by: ""
+
+- id: rc-020
+  type: right-chart
+  style: assumption-check
+  prompt: >
+    In a scatter plot of each patient's blood pressure before treatment (across) and after
+    treatment (up), with both axes on the same scale, the points above the diagonal line are the
+    patients whose pressure went up.
+  choices:
+    - text: "Yes. On the diagonal, after equals before, so points above it rose and points below it fell."
+      best: true
+    - text: "No. Points above the diagonal fell."
+    - text: "No. The diagonal shows the average patient, not no change."
+    - text: "No. A scatter plot can't show change for paired data."
+  research_shows: >
+    For paired data, Wilke recommends a scatter plot with an x = y diagonal: a point on the line
+    didn't change, a point above it went up, and a point below it went down. The diagonal does the
+    work a grid would otherwise do, and both axes must use the same scale.
+  sources: [wilke-associations, wilke-balance]
+  moral: For before and after, draw the line of no change.
+  review: draft
+  reviewed_by: ""
+
+- id: rc-021
+  type: right-chart
+  style: spot-the-flaw
+  prompt: >
+    A heatmap shows sales of twenty products over twelve months. The products are listed
+    alphabetically, and the colors look scattered at random.
+  choices:
+    - text: "Reorder the rows, for example by when each product sells most, so that products with similar patterns sit together and the pattern shows."
+      best: true
+    - text: "Nothing; alphabetical order is the only fair order."
+    - text: "Reorder the months alphabetically too."
+    - text: "Use twenty different colors, one per product."
+  research_shows: >
+    Wilke shows that the order of a heatmap's rows and columns matters: the same data, ordered in
+    two different ways, can tell two different stories. Alphabetical order rarely tells any story
+    at all.
+  sources: [wilke-amounts]
+  moral: A heatmap's order is part of its message.
+  review: draft
+  reviewed_by: ""
+
+- id: rc-022
+  type: right-chart
+  style: scene
+  prompt: >
+    You want to show how six schools' pass rates changed from last year to this year, so that
+    readers can follow each school.
+  choices:
+    - text: "A slopegraph: two columns of points, one per year, with a line joining each school's two values."
+      best: true
+    - text: "A pie chart for each year."
+    - text: "Two bars per school, sorted alphabetically, with no lines."
+    - text: "One bar per year showing the average of the six schools."
+  research_shows: >
+    For paired values on a few cases, Wilke suggests a slopegraph: each case's two values joined by
+    a line, so a rising school slopes up and a falling one slopes down. With six schools, every
+    line can be labeled. The average alone would hide which schools changed.
+  sources: [wilke-associations]
+  moral: Join each case's before and after.
+  review: draft
+  reviewed_by: ""

@@ -473,3 +473,131 @@
   moral: When points pile up, count them.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 4 (2026-12-08): drafts for Mike's review.
+
+- id: dr-022
+  type: design-for-reader
+  style: assumption-check
+  prompt: "Captions go in the same place for tables and for figures: underneath."
+  choices:
+    - text: "No. By convention a table's caption goes above the table, and a figure's caption goes below the figure."
+      best: true
+    - text: "Yes. Every caption goes underneath."
+    - text: "No. Every caption goes above."
+    - text: "No. Tables and figures don't need captions."
+  research_shows: >
+    Wilke's chapter on titles, captions and tables notes the convention: table captions are placed
+    above the table, and figure captions below the figure. Readers scan a table from the top, so
+    they meet its caption before its numbers.
+  sources: [wilke-titles]
+  moral: Tables are captioned above, figures below.
+  review: draft
+  reviewed_by: ""
+
+- id: dr-023
+  type: design-for-reader
+  style: scene
+  prompt: >
+    You chose a color scale for a map of temperatures and want to check that it runs steadily from
+    light to dark.
+  choices:
+    - text: "View the figure in grayscale: a good sequential scale turns into a smooth run from light to dark, with no bands that jump or flatten."
+      best: true
+    - text: "Check that it uses as many different hues as possible."
+    - text: "Ask whether the colors look attractive together."
+    - text: "Make sure it includes red and green."
+  research_shows: >
+    Wilke shows that converting a figure to grayscale reveals whether a color scale's brightness
+    changes steadily. The rainbow scale fails this test: its brightness rises and falls, creating
+    false boundaries. A scale that stays smooth in gray also tends to work for readers with
+    color-vision deficiency.
+  sources: [wilke-color]
+  moral: Check a color scale in gray.
+  review: draft
+  reviewed_by: ""
+
+- id: dr-024
+  type: design-for-reader
+  style: spot-the-flaw
+  prompt: >
+    A map fills large areas with bright, fully saturated red and blue to show which of two groups
+    is larger in each region.
+  choices:
+    - text: "Large areas of saturated color overwhelm the eye; use lighter, softer colors for big areas, and keep strong colors for small marks."
+      best: true
+    - text: "Nothing; bright colors make the map easy to read."
+    - text: "Use even brighter colors so the regions stand out more."
+    - text: "Add a third bright color for regions that are tied."
+  research_shows: >
+    Among Wilke's pitfalls of color use is filling large areas with saturated color: it is tiring to
+    look at and drowns out detail. Lighter, less saturated shades suit large areas, while small
+    elements such as points and lines need stronger color to be seen at all.
+  sources: [wilke-color]
+  moral: Big areas, soft colors.
+  review: draft
+  reviewed_by: ""
+
+- id: dr-025
+  type: design-for-reader
+  style: spot-the-flaw
+  prompt: >
+    To make a figure readable, its author doubled every label's size. Now the tick labels crowd
+    together and the text looks bigger than the data.
+  choices:
+    - text: "Labels need to be readable but in balance with the data; size them for the figure's final size, so they neither shrink to nothing nor crowd out the data."
+      best: true
+    - text: "Nothing; bigger labels are always better."
+    - text: "Remove every label so the data stand alone."
+    - text: "Shrink the data so the labels fit."
+  research_shows: >
+    Wilke warns that default labels are usually too small, but he also shows labels too large for
+    their figure: both extremes are problems. His advice is to check the figure at the size it will
+    be seen and adjust the text to fit with the rest.
+  sources: [wilke-axis-labels]
+  moral: Labels serve the data; they don't compete with it.
+  review: draft
+  reviewed_by: ""
+
+- id: dr-026
+  type: design-for-reader
+  style: spot-the-flaw
+  prompt: >
+    A scatter plot draws its many points partly transparent, so overlapping points show darker.
+    Readers ask why some points are darker than others.
+  choices:
+    - text: "The darker shade isn't self-explanatory; say in the caption that darker areas mean overlapping points, or show the counts directly."
+      best: true
+    - text: "Nothing; every reader knows what transparency means."
+    - text: "Make all points fully solid again."
+    - text: "Color the darker points red to stand out."
+  research_shows: >
+    Wilke recommends partial transparency for overlapping points, but notes that the darker shade it
+    creates is not self-explanatory. Readers need to be told what it means, or shown the density
+    another way, such as a 2D histogram that counts the points in each small area.
+  sources: [wilke-overlap]
+  moral: Explain what the shading means.
+  review: draft
+  reviewed_by: ""
+
+- id: dr-027
+  type: design-for-reader
+  style: spot-the-flaw
+  prompt: >
+    A scatter plot compares predicted and actual temperatures, both in degrees Celsius. The chart is
+    stretched twice as wide as it is tall.
+  choices:
+    - text: "When both axes share a unit, one degree should be the same length on each, with a diagonal line where predicted equals actual."
+      best: true
+    - text: "Nothing; the shape of a chart never matters."
+    - text: "Stretch it even wider so more points fit."
+    - text: "Put actual temperature on both axes."
+  research_shows: >
+    Wilke notes that when both axes measure the same thing in the same units, the grid squares must
+    be equal: otherwise the plot distorts how predicted compares with actual. For paired values like
+    these, he suggests an x = y diagonal, so readers see at once which points fall above or below
+    it.
+  sources: [wilke-coordinates, wilke-balance]
+  moral: Same units, same scale.
+  review: draft
+  reviewed_by: ""

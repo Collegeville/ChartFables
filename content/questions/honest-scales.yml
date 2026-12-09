@@ -564,3 +564,134 @@
   moral: Show ratios on a log scale.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 4 (2026-12-08): drafts for Mike's review.
+
+- id: hs-017
+  type: honest-scales
+  style: spot-the-flaw
+  prompt: >
+    Weekly sign-ups for a new app are plotted on a log axis, and the points fall on a straight
+    line.
+  chart:
+    kind: line
+    title: Sign-ups per week (log scale)
+    labels: [Week 1, Week 2, Week 3, Week 4, Week 5]
+    series:
+      - name: Sign-ups
+        values: [10, 20, 40, 80, 160]
+    axis: [10, 1000]
+    ticks: [10, 100, 1000]
+    log: true
+    words: "Sign-ups were 10, 20, 40, 80 and 160 in weeks 1 to 5, on a log axis from 10 to 1,000."
+  ask: What does the straight line on this axis mean?
+  choices:
+    - text: "Growth by the same factor each week: sign-ups double every week."
+      best: true
+    - text: "Growth by the same number of sign-ups each week."
+    - text: "Growth that is slowing down."
+    - text: "Nothing; a log axis hides the trend."
+  research_shows: >
+    On a log axis, equal steps are equal ratios, so a straight line means growth by the same
+    factor each step: here each week is 2 times the last. Week 5 is drawn only 2 times as high as
+    Week 3 above the axis at 10, though it has 4 times the sign-ups. Wilke notes that exponential
+    growth shows as a straight line on a log axis, which makes the pattern easy to spot and the
+    sizes easy to misread.
+  chart_claims:
+    - baseline: 10
+      is: true
+    - drawn_ratio: [Week 5, Week 3]
+      equals: 2
+    - value_ratio: [Week 5, Week 3]
+      equals: 4
+  arithmetic:
+    - ratio: [160, 80]
+      equals: 2
+    - ratio: [20, 10]
+      equals: 2
+  sources: [wilke-trends, wilke-coordinates]
+  moral: On a log axis, a straight line means steady multiplying.
+  review: draft
+  reviewed_by: ""
+
+- id: hs-018
+  type: honest-scales
+  style: assumption-check
+  prompt: "A log axis should start at zero, so readers see the whole scale."
+  choices:
+    - text: "No. Zero can't appear on a log scale; if the data include zeros, a different scale, such as a square-root scale, may suit them better."
+      best: true
+    - text: "Yes. Every axis should start at zero."
+    - text: "Yes, but only for bar charts."
+    - text: "No. A log axis should start at 1 for every kind of data."
+  research_shows: >
+    On a log scale, each step multiplies by the same factor, so the axis goes toward zero forever
+    without reaching it. Wilke notes that zero can't be shown on a log scale, and suggests a
+    square-root scale for data that include zeros, while pointing out that it has drawbacks of its
+    own.
+  sources: [wilke-coordinates]
+  moral: A log axis never reaches zero.
+  review: draft
+  reviewed_by: ""
+
+- id: hs-019
+  type: honest-scales
+  style: spot-the-flaw
+  prompt: >
+    A chart plots household income on a log axis. The axis is titled "log of income", and its tick
+    labels read 4, 4.5 and 5.
+  choices:
+    - text: "Name the variable, income in dollars, label the ticks with the actual amounts, and say the scale is logarithmic and in which base."
+      best: true
+    - text: "Nothing; that is how log axes are always labeled."
+    - text: "Remove the tick labels, since readers can't read logs."
+    - text: "Switch to a linear axis and keep the same title."
+  research_shows: >
+    Wilke prefers log axes labeled with the original values, such as 10,000, 30,000 and 100,000
+    dollars, and an axis title that names the variable itself, not its logarithm. He also advises
+    stating the base. Readers think in dollars, not in powers of ten.
+  sources: [wilke-coordinates]
+  moral: Label a log axis in the reader's units.
+  review: draft
+  reviewed_by: ""
+
+- id: hs-020
+  type: honest-scales
+  style: scene
+  prompt: >
+    You are plotting countries by income and life expectancy, and you want to add population. A
+    colleague suggests drawing each country as a bubble sized by population.
+  choices:
+    - text: "Bubbles can work, but readers judge size far less accurately than position, so keep the comparison that matters most on the axes."
+      best: true
+    - text: "Size is the most accurate way to show a number."
+    - text: "Scale each bubble's width, not its area, by population."
+    - text: "Put population on the axes and drop income."
+  research_shows: >
+    Wilke notes that bubble charts are hard to read precisely because size is harder to judge
+    than position along an axis, and that people judge areas less accurately than lengths.
+    Scaling a bubble's width by the value would make its area grow with the square of the value.
+  sources: [wilke-associations, wilke-proportional-ink]
+  moral: Position first; size for what matters less.
+  review: draft
+  reviewed_by: ""
+
+- id: hs-021
+  type: honest-scales
+  style: assumption-check
+  prompt: "A 3D chart is always the wrong choice."
+  choices:
+    - text: "No. Decorative 3D is the problem; 3D can help with data that are truly three-dimensional, such as terrain, or in a display readers can rotate."
+      best: true
+    - text: "Yes. No data should ever be shown in 3D."
+    - text: "No. 3D is fine for pie charts and bar charts."
+    - text: "Yes, unless the chart is printed in color."
+  research_shows: >
+    Wilke calls 3D added to pies, bars or lines for decoration "unequivocally bad", but he names
+    cases where 3D is appropriate: data that are genuinely three-dimensional, such as a landscape
+    or a molecule, and interactive displays that readers can turn. Even then, flat views from
+    several sides are often clearer.
+  sources: [wilke-no-3d]
+  moral: 3D for 3D things, not for decoration.
+  review: draft
+  reviewed_by: ""

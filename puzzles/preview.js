@@ -3082,7 +3082,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "On a log scale, show amounts as dots.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0024b",
@@ -3116,7 +3116,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "More data sharpen the mean, not the spread.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0024c",
@@ -3145,7 +3145,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Depth adds ink, not information.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0024d",
@@ -3179,10 +3179,10 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "An interval for the mean is not the range of the data.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0025",
@@ -3219,7 +3219,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "The chart's shape is part of its story.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0025b",
@@ -3258,7 +3258,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Turn spread into precision before you read an interval.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0025c",
@@ -3292,7 +3292,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Show ratios on a log scale.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0025d",
@@ -3321,10 +3321,10 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "A smooth line is a choice, not a fact.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0026",
@@ -3361,7 +3361,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "A smooth curve can invent data.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0026b",
@@ -3395,7 +3395,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "A share of deaths is not a death rate.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0026c",
@@ -3424,7 +3424,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "A histogram is one view; try a few.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0026d",
@@ -3453,10 +3453,10 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "A rate needs a time period, the same for both.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0027",
@@ -3498,7 +3498,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Sort categories with no order of their own.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0027b",
@@ -3532,7 +3532,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Set the color steps where the data are.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0027c",
@@ -3561,7 +3561,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Long names? Lay the bars down.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0027d",
@@ -3590,10 +3590,10 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "A useful distortion can correct a worse one.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0028",
@@ -3630,7 +3630,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Stack only what adds up.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0028b",
@@ -3669,7 +3669,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Rates matter when the sizes differ.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0028c",
@@ -3698,10 +3698,10 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Different units, different axes.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0029",
@@ -3759,7 +3759,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Don't average rates from groups of different sizes.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0029b",
@@ -3788,7 +3788,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Say it with color and something else.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0029c",
@@ -3838,7 +3838,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "A percent change depends on where you start.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0029d",
@@ -3867,10 +3867,10 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "A legend should follow the picture.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0030",
@@ -3933,7 +3933,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Counts and rates can both be right at once.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0030b",
@@ -3962,7 +3962,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Let the numbers line up, not the lines.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0030c",
@@ -3991,10 +3991,10 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "The middle can't lie outside the range.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0031",
@@ -4031,7 +4031,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Context should whisper; data should speak.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0031b",
@@ -4060,7 +4060,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Check the figure at the size it will be read.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0031c",
@@ -4089,10 +4089,10 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "When points pile up, count them.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   }
  ],
  "unlimited": [
@@ -7240,8 +7240,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "On a log scale, show amounts as dots.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-hs-014",
@@ -7274,8 +7274,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Depth adds ink, not information.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-hs-015",
@@ -7308,8 +7308,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "The chart's shape is part of its story.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-hs-016",
@@ -7347,8 +7347,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Show ratios on a log scale.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-un-010",
@@ -7386,8 +7386,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "More data sharpen the mean, not the spread.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-un-011",
@@ -7425,8 +7425,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "An interval for the mean is not the range of the data.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-un-012",
@@ -7469,8 +7469,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Turn spread into precision before you read an interval.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-un-013",
@@ -7503,8 +7503,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "A smooth line is a choice, not a fact.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-mr-009",
@@ -7542,8 +7542,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "A share of deaths is not a death rate.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-mr-010",
@@ -7576,8 +7576,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "A rate needs a time period, the same for both.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-mr-011",
@@ -7615,8 +7615,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Set the color steps where the data are.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-mr-012",
@@ -7649,8 +7649,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "A useful distortion can correct a worse one.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-mr-013",
@@ -7693,8 +7693,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Rates matter when the sizes differ.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-rc-012",
@@ -7727,8 +7727,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "A smooth curve can invent data.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-rc-013",
@@ -7761,8 +7761,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "A histogram is one view; try a few.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-rc-014",
@@ -7800,8 +7800,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Sort categories with no order of their own.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-rc-015",
@@ -7834,8 +7834,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Long names? Lay the bars down.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-rc-016",
@@ -7868,8 +7868,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Stack only what adds up.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-rc-017",
@@ -7902,8 +7902,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Different units, different axes.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-dr-016",
@@ -7936,8 +7936,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Say it with color and something else.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-dr-017",
@@ -7970,8 +7970,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "A legend should follow the picture.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-dr-018",
@@ -8004,8 +8004,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Let the numbers line up, not the lines.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-dr-019",
@@ -8038,8 +8038,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Context should whisper; data should speak.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-dr-020",
@@ -8072,8 +8072,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Check the figure at the size it will be read.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-dr-021",
@@ -8106,8 +8106,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "When points pile up, count them.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-rt-019",
@@ -8161,8 +8161,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Don't average rates from groups of different sizes.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-rt-020",
@@ -8216,8 +8216,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "A percent change depends on where you start.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-rt-021",
@@ -8276,8 +8276,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Counts and rates can both be right at once.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-rt-022",
@@ -8310,8 +8310,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "The middle can't lie outside the range.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   }
  ]
 };

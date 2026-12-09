@@ -336,8 +336,8 @@
     pins down the mean better; it doesn't make people more alike.
   sources: [weissgerber-2015-graphs, wilke-uncertainty]
   moral: More data sharpen the mean, not the spread.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: un-011
   type: uncertainty
@@ -357,8 +357,8 @@
     the range of the data.
   sources: [wilke-uncertainty, weissgerber-2015-graphs]
   moral: An interval for the mean is not the range of the data.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: un-012
   type: uncertainty
@@ -401,8 +401,8 @@
       equals: 74
   sources: [wilke-uncertainty, weissgerber-2015-graphs]
   moral: Turn spread into precision before you read an interval.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: un-013
   type: uncertainty
@@ -421,5 +421,5 @@
     and check how it changes with the settings.
   sources: [wilke-trends]
   moral: A smooth line is a choice, not a fact.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

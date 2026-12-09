@@ -354,8 +354,8 @@
       equals: 2.5
   sources: [cdc-epi-rates]
   moral: A share of deaths is not a death rate.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: mr-010
   type: maps-and-rates
@@ -385,8 +385,8 @@
       equals: 3
   sources: [cdc-epi-rates]
   moral: A rate needs a time period, the same for both.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: mr-011
   type: maps-and-rates
@@ -441,8 +441,8 @@
       is: true
   sources: [wilke-geospatial]
   moral: Set the color steps where the data are.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: mr-012
   type: maps-and-rates
@@ -461,8 +461,8 @@
     simpler cousin.
   sources: [wilke-geospatial]
   moral: A useful distortion can correct a worse one.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: mr-013
   type: maps-and-rates
@@ -516,5 +516,5 @@
       is: true
   sources: [wilke-geospatial, cdc-epi-rates]
   moral: Rates matter when the sizes differ.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

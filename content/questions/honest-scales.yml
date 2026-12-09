@@ -481,8 +481,8 @@
       equals: 100
   sources: [wilke-proportional-ink, wilke-coordinates]
   moral: On a log scale, show amounts as dots.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: hs-014
   type: honest-scales
@@ -501,8 +501,8 @@
     problem.
   sources: [wilke-no-3d]
   moral: Depth adds ink, not information.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: hs-015
   type: honest-scales
@@ -523,8 +523,8 @@
     chosen to impress.
   sources: [wilke-coordinates]
   moral: The chart's shape is part of its story.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: hs-016
   type: honest-scales
@@ -562,5 +562,5 @@
       equals: 1
   sources: [wilke-coordinates]
   moral: Show ratios on a log scale.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

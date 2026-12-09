@@ -365,8 +365,8 @@
     dots shows everything there is.
   sources: [wilke-histograms]
   moral: A smooth curve can invent data.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rc-013
   type: right-chart
@@ -386,8 +386,8 @@
     His rule: when making a histogram, always explore several bin widths.
   sources: [wilke-histograms]
   moral: A histogram is one view; try a few.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rc-014
   type: right-chart
@@ -422,8 +422,8 @@
       equals: 100
   sources: [wilke-amounts]
   moral: Sort categories with no order of their own.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rc-015
   type: right-chart
@@ -443,8 +443,8 @@
     line.
   sources: [wilke-amounts]
   moral: Long names? Lay the bars down.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rc-016
   type: right-chart
@@ -464,8 +464,8 @@
     income for men is not anyone's income, so the height of the stack means nothing.
   sources: [wilke-amounts]
   moral: Stack only what adds up.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rc-017
   type: right-chart
@@ -486,5 +486,5 @@
     adding them makes even less.
   sources: [wilke-time-series]
   moral: Different units, different axes.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

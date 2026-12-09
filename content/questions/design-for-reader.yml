@@ -362,8 +362,8 @@
     groups entirely.
   sources: [wilke-redundant]
   moral: Say it with color and something else.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: dr-017
   type: design-for-reader
@@ -383,8 +383,8 @@
     stronger advice: design figures so they don't need a legend at all.
   sources: [wilke-redundant]
   moral: A legend should follow the picture.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: dr-018
   type: design-for-reader
@@ -405,8 +405,8 @@
     line up their digits, so values can be compared down a column.
   sources: [wilke-titles]
   moral: Let the numbers line up, not the lines.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: dr-019
   type: design-for-reader
@@ -427,8 +427,8 @@
     space.
   sources: [wilke-balance]
   moral: Context should whisper; data should speak.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: dr-020
   type: design-for-reader
@@ -449,8 +449,8 @@
     there.
   sources: [wilke-axis-labels]
   moral: Check the figure at the size it will be read.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: dr-021
   type: design-for-reader
@@ -471,5 +471,5 @@
     aren't, which misleads.
   sources: [wilke-overlap]
   moral: When points pile up, count them.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

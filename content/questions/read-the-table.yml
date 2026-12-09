@@ -755,8 +755,8 @@
       equals: 80
   sources: [corpus-abstracts]
   moral: Don't average rates from groups of different sizes.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rt-020
   type: read-the-table
@@ -792,8 +792,8 @@
       equals: 20
   sources: [corpus-abstracts]
   moral: A percent change depends on where you start.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rt-021
   type: read-the-table
@@ -832,8 +832,8 @@
       is: true
   sources: [corpus-abstracts]
   moral: Counts and rates can both be right at once.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rt-022
   type: read-the-table
@@ -859,5 +859,5 @@
       is: false
   sources: [corpus-abstracts]
   moral: The middle can't lie outside the range.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

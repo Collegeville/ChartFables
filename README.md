@@ -43,7 +43,7 @@ Chart kinds: bar (with error bars), line, dots, pie, squares (sized by side or b
 
 [content/sources.yml](content/sources.yml) lists every source with its link, the date it was checked, and whether it was verified. The new questions cite Wilke's free online *Fundamentals of Data Visualization* chapter by chapter, Tufte's *The Visual Display of Quantitative Information*, Rougier and colleagues' "Ten Simple Rules for Better Figures", and Weissgerber and colleagues on bar graphs. A reviewed question cannot cite a source marked `verified: no`. Recheck every source at least twice a year.
 
-`tools/content.js` is shared with ResearchFables (the Read the Table rules are its Reading Papers rules): keep both copies the same. ChartFables' own checks are in `tools/chart.js`.
+`tools/content.js` is shared with ResearchFables, EthicsFables, SecurityFables and CheckFables (the Read the Table rules are ResearchFables' Reading Papers rules): keep the copies the same. ChartFables' own checks are in `tools/chart.js`.
 
 ## Launching
 

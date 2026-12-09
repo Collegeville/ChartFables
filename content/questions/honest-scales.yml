@@ -442,3 +442,125 @@
   moral: Panels to be compared share one scale.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 3 (2026-12-08): drafts for Mike's review.
+
+- id: hs-013
+  type: honest-scales
+  style: spot-the-flaw
+  prompt: >
+    A chart compares three countries' economies as bars on a log scale that starts at 1 billion
+    dollars.
+  chart:
+    kind: bar
+    title: Size of the economy (billions of dollars, log scale)
+    labels: [Country A, Country B, Country C]
+    values: [10, 100, 1000]
+    axis: [1, 1000]
+    ticks: [1, 10, 100, 1000]
+    log: true
+    words: "Country A's economy is 10 billion dollars, B's 100 billion and C's 1,000 billion, drawn as bars on a log scale from 1 to 1,000."
+  ask: What is the problem with these bars?
+  choices:
+    - text: "On a log scale a bar's length counts powers of ten from where the axis starts, so C's bar is only 3 times as long as A's for 100 times the economy; show amounts as dots on the log axis."
+      best: true
+    - text: "Nothing; a log scale makes every bar honest."
+    - text: "The axis should start at 0 instead of 1."
+    - text: "The bars are drawn correctly but should be in 3D."
+  research_shows: >
+    Wilke explains that bars on a log scale stand for ratios and must start at 1, and that they are
+    the wrong choice for amounts such as the size of an economy: the length depends on where the
+    axis happens to start. Here C's bar is 3 times as long as A's while C is 100 times as large.
+    For amounts on a log scale, he recommends a dot at each value. A log axis can't start at 0.
+  chart_claims:
+    - baseline: 1
+      is: true
+    - drawn_ratio: [Country C, Country A]
+      equals: 3
+    - value_ratio: [Country C, Country A]
+      equals: 100
+  sources: [wilke-proportional-ink, wilke-coordinates]
+  moral: On a log scale, show amounts as dots.
+  review: draft
+  reviewed_by: ""
+
+- id: hs-014
+  type: honest-scales
+  style: assumption-check
+  prompt: "Drawing bars as 3D blocks makes them look more solid without changing how tall they look."
+  choices:
+    - text: "No. 3D bars look shorter than their true heights, because readers judge them against the back or front edge, so the decoration changes the reading."
+      best: true
+    - text: "Yes. The blocks keep their true heights."
+    - text: "Yes, as long as the gridlines are drawn in 3D too."
+    - text: "No. 3D bars always look taller than they are."
+  research_shows: >
+    Wilke calls decorative 3D "unequivocally bad". Among his examples are 3D bars, which appear
+    shorter than their real heights: the top face sits behind the front edge, and the gridlines
+    are drawn on the back wall, so readers can't tell which edge to read. Flat bars avoid the
+    problem.
+  sources: [wilke-no-3d]
+  moral: Depth adds ink, not information.
+  review: draft
+  reviewed_by: ""
+
+- id: hs-015
+  type: honest-scales
+  style: scene
+  prompt: >
+    Your line chart of monthly sales looks fairly flat. A colleague suggests making the chart three
+    times as tall and narrow, so the growth looks steep.
+  choices:
+    - text: "Choose a shape that makes the important changes noticeable without exaggerating them; stretching the chart changes how steep the same growth looks."
+      best: true
+    - text: "Stretch it; a taller chart is always more accurate."
+    - text: "Flatten it as much as possible so no change looks dramatic."
+    - text: "The shape doesn't matter, since readers only look at the numbers."
+  research_shows: >
+    Wilke notes that when the two axes measure different things, stretching or squeezing one
+    changes the impression: a tall chart makes changes look steep, a wide one makes them look
+    gentle. His advice is to pick a shape that makes the important differences noticeable, not one
+    chosen to impress.
+  sources: [wilke-coordinates]
+  moral: The chart's shape is part of its story.
+  review: draft
+  reviewed_by: ""
+
+- id: hs-016
+  type: honest-scales
+  style: spot-the-flaw
+  prompt: >
+    A chart shows how two genes' activity changed after a treatment, as fold changes on an ordinary
+    linear axis: Gene A's activity halved, to 0.5, and Gene B's doubled, to 2.
+  chart:
+    kind: bar
+    title: Fold change in activity (1 means no change)
+    labels: [Gene A, Gene B]
+    values: [0.5, 2]
+    axis: [0, 2.5]
+    ticks: [0, 0.5, 1, 1.5, 2, 2.5]
+    words: "Gene A's fold change is 0.5 and Gene B's is 2, on a linear axis from 0 to 2.5."
+  ask: What does the linear axis distort?
+  choices:
+    - text: "Halving and doubling are changes of the same size, but here A sits 0.5 below 1 and B sits 1 above it, and B's bar is 4 times as tall; a log scale puts them equal distances from 1."
+      best: true
+    - text: "Nothing; Gene B changed four times as much as Gene A."
+    - text: "The axis should start at 1, so the bars show the change."
+    - text: "Gene A's bar should be drawn below zero."
+  research_shows: >
+    A fold change is a ratio. Halving (0.5) and doubling (2) are equal and opposite, but on a
+    linear axis the drop from 1 to 0.5 covers 0.5 units while the rise from 1 to 2 covers 1, and
+    B's bar is drawn 4 times as tall as A's. Wilke's general rule is that ratios should not be
+    shown on a linear scale; on a log scale, 0.5 and 2 sit the same distance either side of 1.
+  chart_claims:
+    - drawn_ratio: [Gene B, Gene A]
+      equals: 4
+  arithmetic:
+    - difference: [1, 0.5]
+      equals: 0.5
+    - difference: [2, 1]
+      equals: 1
+  sources: [wilke-coordinates]
+  moral: Show ratios on a log scale.
+  review: draft
+  reviewed_by: ""

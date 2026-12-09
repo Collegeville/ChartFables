@@ -183,7 +183,10 @@
   url: https://clauswilke.com/dataviz/visualizing-amounts.html
   checked: 2026-12-08
   verified: yes
-  notes: Bars must start at zero; dots are the option when the axis cannot or should not start at zero.
+  notes: >
+    Bars must start at zero; dots are the option when the axis cannot or should not start at zero.
+    Sort unordered categories by value, but keep a natural order; turn bars sideways for long
+    labels rather than rotating them; stack only when the sum is meaningful.
 
 - id: wilke-distributions
   kind: textbook
@@ -223,3 +226,74 @@
     numerator over denominator, times 10 to a power (per 1,000, per 100,000). Rates put frequency
     in the perspective of the size of the population and are useful for comparing groups with
     different sized populations. Read in the CDC archive (last reviewed 2012).
+
+# Batch 3: more Wilke chapters, read on 2026-12-08.
+- id: wilke-coordinates
+  kind: textbook
+  citation: Wilke, C. O. Fundamentals of Data Visualization, chapter 3, "Coordinate systems and axes." O'Reilly Media, 2019.
+  url: https://clauswilke.com/dataviz/coordinate-systems-axes.html
+  checked: 2026-12-08
+  verified: yes
+  notes: >
+    A log scale is linear in multiplication: equal steps are equal ratios. Use it for ratios and
+    for data spanning orders of magnitude; ratios should not be shown on a linear scale. Aspect
+    ratio changes the impression of change; choose one that makes the important differences
+    noticeable.
+
+- id: wilke-histograms
+  kind: textbook
+  citation: Wilke, C. O. Fundamentals of Data Visualization, chapter 7, "Visualizing distributions: Histograms and density plots." O'Reilly Media, 2019.
+  url: https://clauswilke.com/dataviz/histograms-density-plots.html
+  checked: 2026-12-08
+  verified: yes
+  notes: >
+    Histograms depend heavily on bin width: always explore several. Density estimates can mislead
+    for only a few points, and can show impossible values such as negative ages; always check.
+
+- id: wilke-trends
+  kind: textbook
+  citation: Wilke, C. O. Fundamentals of Data Visualization, chapter 14, "Visualizing trends." O'Reilly Media, 2019.
+  url: https://clauswilke.com/dataviz/visualizing-trends.html
+  checked: 2026-12-08
+  verified: yes
+  notes: >
+    Smoothers depend on their settings; different choices give widely different results,
+    especially at the edges of the data. Be careful interpreting a smoothed trend; try several.
+
+- id: wilke-overlap
+  kind: textbook
+  citation: Wilke, C. O. Fundamentals of Data Visualization, chapter 18, "Handling overlapping points." O'Reilly Media, 2019.
+  url: https://clauswilke.com/dataviz/overlapping-points.html
+  checked: 2026-12-08
+  verified: yes
+  notes: >
+    Transparency and a little jitter reveal stacked points; too much jitter puts points where the
+    data aren't. With very many points, use a 2D histogram (binned counts) or contours.
+
+- id: wilke-redundant
+  kind: textbook
+  citation: Wilke, C. O. Fundamentals of Data Visualization, chapter 20, "Redundant coding." O'Reilly Media, 2019.
+  url: https://clauswilke.com/dataviz/redundant-coding.html
+  checked: 2026-12-08
+  verified: yes
+  notes: >
+    Encode groups in more than one way (color plus shape or labels) so the figure doesn't rely on
+    color alone. Match the legend's order to the visual order; better, design without a legend.
+
+- id: wilke-balance
+  kind: textbook
+  citation: Wilke, C. O. Fundamentals of Data Visualization, chapter 23, "Balance the data and the context." O'Reilly Media, 2019.
+  url: https://clauswilke.com/dataviz/balance-data-context.html
+  checked: 2026-12-08
+  verified: yes
+  notes: >
+    Heavy frames and grids draw attention from the data; use light gray major grid lines, and
+    those perpendicular to the key variable. Too little context makes data float in space.
+
+- id: wilke-axis-labels
+  kind: textbook
+  citation: Wilke, C. O. Fundamentals of Data Visualization, chapter 24, "Use larger axis labels." O'Reilly Media, 2019.
+  url: https://clauswilke.com/dataviz/small-axis-labels.html
+  checked: 2026-12-08
+  verified: yes
+  notes: Default axis and tick labels are usually too small; check the figure at the size it will be seen.

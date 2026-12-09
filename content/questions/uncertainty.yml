@@ -316,3 +316,110 @@
   moral: A standard-error bar is about half a 95 percent interval.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 3 (2026-12-08): drafts for Mike's review.
+
+- id: un-010
+  type: uncertainty
+  style: assumption-check
+  prompt: "As a study collects more data, the standard deviation of its measurements shrinks toward zero."
+  choices:
+    - text: "No. The standard deviation estimates how spread out the measurements are, which more data don't change; the standard error, the precision of the mean, is what shrinks."
+      best: true
+    - text: "Yes. More data always means less spread."
+    - text: "Yes, once there are more than 30 measurements."
+    - text: "No. The standard deviation grows as data are added."
+  research_shows: >
+    Weissgerber and colleagues distinguish the two: the standard deviation measures the variation
+    among the measurements, while the standard error measures how accurately the mean is known and
+    equals the standard deviation divided by the square root of the sample size. A bigger sample
+    pins down the mean better; it doesn't make people more alike.
+  sources: [weissgerber-2015-graphs, wilke-uncertainty]
+  moral: More data sharpen the mean, not the spread.
+  review: draft
+  reviewed_by: ""
+
+- id: un-011
+  type: uncertainty
+  style: assumption-check
+  prompt: "A 95 percent confidence interval for a mean shows the range where 95 percent of the individual measurements fall."
+  choices:
+    - text: "No. It shows how precisely the mean is estimated; the individual measurements spread much wider, on the scale of the standard deviation."
+      best: true
+    - text: "Yes. That is what 95 percent means."
+    - text: "Yes, for samples larger than 100."
+    - text: "No. It holds the middle 50 percent of the measurements."
+  research_shows: >
+    Wilke explains that a confidence interval describes the uncertainty in an estimate, here the
+    mean: it reaches about 2 standard errors either way, and the standard error shrinks as the
+    sample grows. The spread of individual measurements is described by the standard deviation,
+    which doesn't shrink. With a large sample, the interval for the mean can be far narrower than
+    the range of the data.
+  sources: [wilke-uncertainty, weissgerber-2015-graphs]
+  moral: An interval for the mean is not the range of the data.
+  review: draft
+  reviewed_by: ""
+
+- id: un-012
+  type: uncertainty
+  style: spot-the-flaw
+  prompt: >
+    A paper reports a mean of 70 with a standard deviation of 12 for 36 people, drawn below. A
+    reader wants the 95 percent confidence interval for the mean.
+  chart:
+    kind: bar
+    title: Mean with standard deviation
+    labels: [Score]
+    values: [70]
+    errors: [12]
+    axis: [0, 100]
+    ticks: [0, 25, 50, 75, 100]
+    words: "The mean is 70, with an error bar of one standard deviation, 12, either way. The axis runs from 0 to 100."
+  ask: About where does the 95 percent interval for the mean run?
+  choices:
+    - text: "About 66 to 74: the standard error is 12 divided by 6, the square root of 36, which is 2, and the interval reaches about 2 standard errors either way."
+      best: true
+    - text: "From 58 to 82, the ends of the error bar."
+    - text: "From 46 to 94, two standard deviations either way."
+    - text: "From 68 to 72, one standard error either way."
+  research_shows: >
+    The error bar shows the spread of the people, not the precision of the mean. The standard
+    error is the standard deviation divided by the square root of the sample size: 12 divided by 6
+    is 2. A 95 percent interval reaches about 2 standard errors either way, 4 points, so it runs
+    from about 66 to 74.
+  chart_claims:
+    - baseline: 0
+      is: true
+  arithmetic:
+    - ratio: [12, 6]
+      equals: 2
+    - product: [2, 2]
+      equals: 4
+    - difference: [70, 4]
+      equals: 66
+    - sum: [70, 4]
+      equals: 74
+  sources: [wilke-uncertainty, weissgerber-2015-graphs]
+  moral: Turn spread into precision before you read an interval.
+  review: draft
+  reviewed_by: ""
+
+- id: un-013
+  type: uncertainty
+  style: assumption-check
+  prompt: "A smooth curve drawn through noisy data by charting software shows the true trend, right to the edges of the data."
+  choices:
+    - text: "No. A smoother's result depends on its settings, and different choices can give very different curves, especially near the ends; try several before trusting one."
+      best: true
+    - text: "Yes. The software finds the one true trend."
+    - text: "Yes, as long as the curve passes near most points."
+    - text: "No. Smoothed curves are only wrong in the middle of the data."
+  research_shows: >
+    Wilke shows that moving averages, LOESS and spline smoothers each depend on choices such as
+    window width or number of knots, and that different choices can give widely different results,
+    especially at the boundaries of the data. His advice: be careful interpreting a smoothed trend,
+    and check how it changes with the settings.
+  sources: [wilke-trends]
+  moral: A smooth line is a choice, not a fact.
+  review: draft
+  reviewed_by: ""

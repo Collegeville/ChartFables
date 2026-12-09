@@ -8,7 +8,8 @@
 // chart is drawn here from numbers in the question.
 //
 // Chart kinds (every value must also appear in `words`, the same chart said in a sentence):
-//   bar      labels, values, axis: [from, to], ticks, errors (half-widths), highlight (a label)
+//   bar      labels, values, axis: [from, to], ticks, errors (half-widths), highlight (a label),
+//            log: true (a log axis; heights are measured in powers of ten from `from`)
 //   line     labels (x), series: [{name, values}], axis, ticks, fill: true (shade under one series)
 //   dots     groups: [{name, values}], axis, ticks, mean: true (draw each group's mean)
 //   pie      labels, values
@@ -42,7 +43,8 @@ const fmt = (x) => (Number.isInteger(x) ? x.toLocaleString('en-US') : String(x))
 function axisOf(spec, values) {
   const [from, to] = spec.axis ?? [0, Math.max(...values)];
   const ticks = spec.ticks ?? [from, to];
-  const y = (v) => M.top + PH - ((v - from) / (to - from)) * PH;
+  const f = spec.log ? Math.log10 : (v) => v;
+  const y = (v) => M.top + PH - ((f(v) - f(from)) / (f(to) - f(from))) * PH;
   const lines = ticks.map((t) => `<line class="cf-grid" x1="${M.left}" x2="${W - M.right}" y1="${r1(y(t))}" y2="${r1(y(t))}"/><text class="cf-tick" x="${M.left - 6}" y="${r1(y(t)) + 4}" text-anchor="end">${esc(fmt(t))}${esc(spec.unit ?? '')}</text>`).join('');
   return { from, to, y, svg: lines + `<line class="cf-axis" x1="${M.left}" x2="${W - M.right}" y1="${M.top + PH}" y2="${M.top + PH}"/>` };
 }
@@ -209,6 +211,7 @@ function shapeProblems(spec) {
   if (spec.kind === 'tiles' && (!Array.isArray(spec.regions) || !nums(spec.bins) || spec.regions.some((r) => !r.name || typeof r.value !== 'number' || !Number.isInteger(r.row) || !Number.isInteger(r.col)))) p.push('a tile map needs regions (name, value, row, col) and bins');
   if (spec.errors && (!nums(spec.errors) || spec.errors.length !== spec.values?.length)) p.push('errors needs one number per value');
   if (spec.axis && (!nums(spec.axis) || spec.axis.length !== 2 || spec.axis[0] >= spec.axis[1])) p.push('axis is [from, to], with from below to');
+  if (spec.log && !(spec.axis?.[0] > 0)) p.push('a log axis needs an axis starting above zero');
   if (p.length) return p;
   if (spec.axis) {
     const [from, to] = spec.axis;

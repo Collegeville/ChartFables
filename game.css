@@ -79,3 +79,4 @@
 .cf-chart .cf-lb0, .cf-chart .cf-lb1 { fill: #2b1d12; }
 .cf-chart .cf-lb2, .cf-chart .cf-lb3 { fill: #fff; }
 /* The map scale stays the same in both themes, so darker always means more. */
+.cf-area { fill: var(--cf-c0); fill-opacity: 0.25; }

@@ -176,3 +176,50 @@
     Qualitative color works for about three to five categories; beyond that, label directly. The
     rainbow scale is highly non-monotonic and unsuited to continuous data. About 8 percent of men
     and 0.5 percent of women have some color-vision deficiency; red-green contrasts are not safe.
+
+- id: wilke-amounts
+  kind: textbook
+  citation: Wilke, C. O. Fundamentals of Data Visualization, chapter 6, "Visualizing amounts." O'Reilly Media, 2019.
+  url: https://clauswilke.com/dataviz/visualizing-amounts.html
+  checked: 2026-12-08
+  verified: yes
+  notes: Bars must start at zero; dots are the option when the axis cannot or should not start at zero.
+
+- id: wilke-distributions
+  kind: textbook
+  citation: Wilke, C. O. Fundamentals of Data Visualization, chapter 9, "Visualizing many distributions at once." O'Reilly Media, 2019.
+  url: https://clauswilke.com/dataviz/boxplots-violins.html
+  checked: 2026-12-08
+  verified: yes
+  notes: >
+    Error bars are often confused, and symmetric bars mislead when data are skewed. Before using
+    violins, verify there are enough data points in each group; plot sparse data as raw points.
+    Strip charts with jittered points work when points don't overlap too much.
+
+- id: wilke-time-series
+  kind: textbook
+  citation: Wilke, C. O. Fundamentals of Data Visualization, chapter 13, "Visualizing time series and other functions of an independent variable." O'Reilly Media, 2019.
+  url: https://clauswilke.com/dataviz/time-series.html
+  checked: 2026-12-08
+  verified: yes
+  notes: Filling the area under a line is only valid if the y axis starts at zero.
+
+- id: wilke-multi-panel
+  kind: textbook
+  citation: Wilke, C. O. Fundamentals of Data Visualization, chapter 21, "Multi-panel figures." O'Reilly Media, 2019.
+  url: https://clauswilke.com/dataviz/multi-panel-figures.html
+  checked: 2026-12-08
+  verified: yes
+  notes: In small multiples, all panels should use the same axis ranges and scaling; if they can't, the caption must point it out.
+
+- id: cdc-epi-rates
+  kind: textbook
+  citation: Centers for Disease Control and Prevention. Principles of Epidemiology in Public Health Practice, 3rd ed., Lesson 3, "Measures of Risk," Section 1, "Frequency Measures." 2012.
+  url: https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section1.html
+  checked: 2026-12-08
+  verified: yes
+  notes: >
+    A rate measures how often an event occurs in a defined population over a period of time:
+    numerator over denominator, times 10 to a power (per 1,000, per 100,000). Rates put frequency
+    in the perspective of the size of the population and are useful for comparing groups with
+    different sized populations. Read in the CDC archive (last reviewed 2012).

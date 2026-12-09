@@ -153,3 +153,166 @@
   moral: Short error bars can mean more data, not tighter data.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 2 (2026-12-08): drafts for Mike's review.
+
+- id: un-005
+  type: uncertainty
+  style: spot-the-flaw
+  prompt: >
+    A chart shows how long callers waited on hold, as a mean with an error bar of one standard
+    deviation either way. Most waits were short, a few were very long, and the lower end of the
+    error bar reaches below zero minutes.
+  choices:
+    - text: "The waits are skewed by a few long ones, so a symmetric error bar misleads, even showing impossible negative waits; show the points or a box plot."
+      best: true
+    - text: "Nothing; a standard deviation always describes the data well."
+    - text: "Use standard-error bars instead, since they are shorter."
+    - text: "Start the axis below zero so the whole bar fits."
+  research_shows: >
+    A mean plus or minus a standard deviation draws the same distance above and below. Wilke
+    warns that such symmetric error bars mislead when the data are skewed: here a few long waits
+    stretch the bar so far that it reaches below zero, a wait no caller had. Showing the points,
+    or a box plot, lets readers see the short typical waits and the long tail.
+  sources: [wilke-distributions]
+  moral: Skewed data need more than a symmetric bar.
+  review: draft
+  reviewed_by: ""
+
+- id: un-006
+  type: uncertainty
+  style: spot-the-flaw
+  prompt: >
+    Two groups' means are shown with standard-error bars. Group A has 4 people and Group B has 25,
+    and both groups' data have a standard deviation of 10.
+  chart:
+    kind: bar
+    title: Mean with standard error
+    labels: [Group A, Group B]
+    values: [30, 34]
+    errors: [5, 2]
+    axis: [0, 40]
+    ticks: [0, 10, 20, 30, 40]
+    words: "Group A's mean is 30 with an error bar reaching 5 either way; Group B's is 34 with one reaching 2. The axis runs from 0 to 40."
+  ask: What does the difference in error bars show?
+  choices:
+    - text: "Only the sample sizes: 10 divided by 2, the square root of 4, is 5, and 10 divided by 5 is 2. The data are equally spread out."
+      best: true
+    - text: "Group A's data are more than twice as spread out as Group B's."
+    - text: "Group B's mean is more accurate because its bar is taller."
+    - text: "Nothing; error bars always show the spread of the data."
+  research_shows: >
+    The standard error is the standard deviation divided by the square root of the sample size,
+    so with the same spread, the smaller group gets the longer bar. Weissgerber and colleagues
+    note that standard-error bars can mislead most when group sizes differ. The bars themselves
+    are drawn honestly: Group B's is 1.13 times as tall as Group A's, as 34 is to 30.
+  chart_claims:
+    - drawn_ratio: [Group B, Group A]
+      equals: 1.13
+  arithmetic:
+    - ratio: [10, 2]
+      equals: 5
+    - ratio: [10, 5]
+      equals: 2
+  sources: [weissgerber-2015-graphs, wilke-uncertainty]
+  moral: Standard errors shrink with sample size, not spread.
+  review: draft
+  reviewed_by: ""
+
+- id: un-007
+  type: uncertainty
+  style: spot-the-flaw
+  prompt: >
+    A report shows the difference between two teaching methods' mean scores: 3 points, with a 95
+    percent confidence interval reaching 4 points either way. The report concludes that the new
+    method is significantly better.
+  choices:
+    - text: "The interval runs from -1 to 7 and includes zero, so at the 95 percent level the data are consistent with no difference at all."
+      best: true
+    - text: "Nothing; a positive difference is always significant."
+    - text: "The conclusion holds because the interval is wider than the difference."
+    - text: "The conclusion holds because most of the interval is above zero."
+  research_shows: >
+    Wilke recommends judging a difference by the confidence interval for the difference itself.
+    This one runs from 3 minus 4, which is -1, to 3 plus 4, which is 7. Because it includes 0,
+    no difference at all is among the values the data are consistent with, so the data don't show
+    the new method is better at the 95 percent level.
+  arithmetic:
+    - difference: [3, 4]
+      equals: -1
+    - sum: [3, 4]
+      equals: 7
+    - contains: [-1, 7]
+      value: 0
+      is: true
+  sources: [wilke-uncertainty]
+  moral: If the interval includes zero, so might the truth.
+  review: draft
+  reviewed_by: ""
+
+- id: un-008
+  type: uncertainty
+  style: scene
+  prompt: >
+    A survey's 95 percent confidence interval is too wide for your report, and you want one half
+    as wide.
+  choices:
+    - text: "Survey about 4 times as many people: the interval shrinks with the square root of the sample size, and 2 squared is 4."
+      best: true
+    - text: "Survey twice as many people."
+    - text: "Report the standard error instead, since it is shorter."
+    - text: "Drop the most extreme answers until the interval is narrow enough."
+  research_shows: >
+    The standard error is the standard deviation divided by the square root of the sample size,
+    and a 95 percent interval is about 2 standard errors either way. To halve the interval, the
+    square root of the sample size must double, so the sample must grow 4 times. Reporting the
+    standard error in its place only hides the uncertainty, and dropping data distorts it.
+  arithmetic:
+    - product: [2, 2]
+      equals: 4
+  sources: [weissgerber-2015-graphs, wilke-uncertainty]
+  moral: Halving the uncertainty takes four times the data.
+  review: draft
+  reviewed_by: ""
+
+- id: un-009
+  type: uncertainty
+  style: spot-the-flaw
+  prompt: >
+    A chart shows a mean of 50 with standard-error bars reaching 3 either way. A reader wants the
+    95 percent confidence interval.
+  chart:
+    kind: bar
+    title: Mean with standard-error bars
+    labels: [Mean score]
+    values: [50]
+    errors: [3]
+    axis: [0, 60]
+    ticks: [0, 20, 40, 60]
+    words: "The mean is 50, with an error bar reaching 3 either way. The axis runs from 0 to 60."
+  ask: About where does the 95 percent interval run?
+  choices:
+    - text: "From about 44 to 56: a 95 percent interval reaches about 2 standard errors either way."
+      best: true
+    - text: "From 47 to 53, the ends of the error bar."
+    - text: "From 50 to 56, since intervals only go up."
+    - text: "From 41 to 59, three standard errors either way."
+  research_shows: >
+    Wilke notes that a 95 percent confidence interval is about 2 standard errors either side of
+    the estimate. Two times 3 is 6, so the interval runs from about 44 to 56. Reading the ends of
+    standard-error bars as the 95 percent interval makes an estimate look about twice as precise
+    as it is.
+  chart_claims:
+    - baseline: 0
+      is: true
+  arithmetic:
+    - product: [2, 3]
+      equals: 6
+    - difference: [50, 6]
+      equals: 44
+    - sum: [50, 6]
+      equals: 56
+  sources: [wilke-uncertainty]
+  moral: A standard-error bar is about half a 95 percent interval.
+  review: draft
+  reviewed_by: ""

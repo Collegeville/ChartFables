@@ -9,7 +9,7 @@
 //
 // Chart kinds (every value must also appear in `words`, the same chart said in a sentence):
 //   bar      labels, values, axis: [from, to], ticks, errors (half-widths), highlight (a label)
-//   line     labels (x), series: [{name, values}], axis, ticks
+//   line     labels (x), series: [{name, values}], axis, ticks, fill: true (shade under one series)
 //   dots     groups: [{name, values}], axis, ticks, mean: true (draw each group's mean)
 //   pie      labels, values
 //   squares  labels, values, sized_by: side | area (side: the side grows with the value, so the
@@ -82,9 +82,16 @@ const DRAW = {
     let body = spec.labels.map((l, i) => xLabel(x(i), l, i, n)).join('');
     spec.series.forEach((s, k) => {
       const pts = s.values.map((v, i) => [x(i), ax.y(v)]);
+      if (spec.fill && k === 0) body += `<polygon class="cf-area" points="${r1(pts[0][0])},${M.top + PH} ${pts.map(([a, b]) => `${r1(a)},${r1(b)}`).join(' ')} ${r1(pts.at(-1)[0])},${M.top + PH}"/>`;
       body += `<polyline class="cf-line cf-s${k}" points="${pts.map(([a, b]) => `${r1(a)},${r1(b)}`).join(' ')}"/>`;
       body += pts.map(([a, b]) => `<circle class="cf-pt cf-s${k}" cx="${r1(a)}" cy="${r1(b)}" r="3"/>`).join('');
-      if (spec.series.length > 1) body += `<text class="cf-key cf-s${k}" x="${r1(pts.at(-1)[0])}" y="${r1(pts.at(-1)[1]) - 8}" text-anchor="end">${esc(s.name)}</text>`;
+      if (spec.series.length > 1) {
+        // Label each line at the end where the lines are farthest apart, so labels don't collide.
+        const spread = (i) => Math.max(...spec.series.map((t) => t.values[i])) - Math.min(...spec.series.map((t) => t.values[i]));
+        const atEnd = spread(n - 1) >= spread(0);
+        const [px, py] = atEnd ? pts.at(-1) : pts[0];
+        body += `<text class="cf-key cf-s${k}" x="${r1(px)}" y="${r1(py) - 8}" text-anchor="${atEnd ? 'end' : 'start'}">${esc(s.name)}</text>`;
+      }
       s.values.forEach((v, i) => { marks[spec.series.length > 1 ? `${s.name} ${spec.labels[i]}` : String(spec.labels[i])] = { value: v, drawn: M.top + PH - ax.y(v) }; });
     });
     return { svg: ax.svg + body, marks, baseline: ax.from };

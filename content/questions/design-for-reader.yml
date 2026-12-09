@@ -263,3 +263,80 @@
   moral: Let darker mean more.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 2 (2026-12-08): drafts for Mike's review.
+
+- id: dr-013
+  type: design-for-reader
+  style: spot-the-flaw
+  prompt: >
+    A line chart shows sales in ten regions, each line in its own color, with a legend of ten
+    color swatches beside the chart. The report's point is that one region fell behind.
+  choices:
+    - text: "Ten colors are too many to match to a legend; gray out the other regions, color the one that matters, and label lines directly."
+      best: true
+    - text: "Nothing; every region deserves its own color."
+    - text: "Add a second legend so readers can check the colors twice."
+    - text: "Use brighter colors so the ten are easier to tell apart."
+  research_shows: >
+    Wilke finds that color works for about three to five categories; at eight to ten or more,
+    readers can no longer match colors to categories reliably. He recommends labeling directly
+    instead, and using color to highlight the one thing the figure is about.
+  sources: [wilke-color]
+  moral: Color the point, gray the rest.
+  review: draft
+  reviewed_by: ""
+
+- id: dr-014
+  type: design-for-reader
+  style: assumption-check
+  prompt: "A neutral figure title, such as \"Sales by region\", is always better than a title that states the figure's main point."
+  choices:
+    - text: "No. A title can be a short sentence that makes a clear point, which tells readers what to look for."
+      best: true
+    - text: "Yes. A title should only list what the axes show."
+    - text: "Yes. Stating the point in the title is biased."
+    - text: "No. Figures don't need titles if they have axis labels."
+  research_shows: >
+    Wilke's guidance on titles and captions: every figure needs a title, and a title can be a
+    short sentence making a clear assertion, such as "Sales fell in the North while every other
+    region grew." Readers then know what the figure is meant to show, and can check it against
+    the data.
+  sources: [wilke-titles]
+  moral: Let the title say what the figure shows.
+  review: draft
+  reviewed_by: ""
+
+- id: dr-015
+  type: design-for-reader
+  style: assumption-check
+  prompt: "A legend box is always clearer than labeling each line directly on the chart."
+  chart:
+    kind: line
+    title: Sales by channel (thousands of dollars)
+    labels: [Q1, Q2, Q3, Q4]
+    series:
+      - name: Online
+        values: [40, 46, 52, 61]
+      - name: In store
+        values: [80, 74, 70, 65]
+    axis: [0, 100]
+    ticks: [0, 25, 50, 75, 100]
+    words: "Online sales were 40, 46, 52 and 61 thousand dollars in the four quarters; in-store sales were 80, 74, 70 and 65. Each line is labeled at its end. The axis runs from 0 to 100."
+  choices:
+    - text: "No. Labels next to the lines, as here, spare readers from matching colors to a legend, and help readers who can't tell the colors apart."
+      best: true
+    - text: "Yes. Legends are the standard, so they are always clearer."
+    - text: "Yes, as long as the legend is large."
+    - text: "No. Lines should be told apart by thickness only."
+  research_shows: >
+    Wilke recommends labeling directly rather than relying on a legend, especially as categories
+    multiply. A label at the end of each line reads at a glance, and it means color isn't the only
+    clue, which matters for the many readers with some color-vision deficiency.
+  chart_claims:
+    - baseline: 0
+      is: true
+  sources: [wilke-color]
+  moral: Put the label where the eye already is.
+  review: draft
+  reviewed_by: ""

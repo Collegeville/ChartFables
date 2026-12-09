@@ -518,3 +518,196 @@
   moral: A careful sentence is not a flaw.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 2 (2026-12-08): drafts for Mike's review.
+
+- id: rt-014
+  type: read-the-table
+  kind: table
+  style: spot-the-flaw
+  prompt: >
+    Table 3 shows units made and defects found at two plants in one quarter. Plant North made four
+    times as many units as Plant South. Plant North had the higher defect rate. Plant South had
+    fewer defects.
+  table:
+    caption: "Table 3. Units made and defects found, one quarter"
+    columns: [Plant, Units, Defects]
+    rows:
+      - [North, "20,000", 90]
+      - [South, "5,000", 40]
+    words: "Plant North made 20,000 units with 90 defects; Plant South made 5,000 units with 40 defects."
+  ask: Which sentence does the table not support?
+  choices:
+    - text: "Plant North had the higher defect rate."
+      best: true
+    - text: "Plant North made four times as many units as Plant South."
+    - text: "Plant South had fewer defects."
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    Plant North had more defects, 90 against 40, but it also made 4 times as many units (20,000
+    against 5,000). Per 1,000 units, North's rate is 4.5 and South's is 8, so South's rate is
+    higher. The Corpus guide to abstracts asks for results stated in numbers a reader can check,
+    which is how this one is caught.
+  arithmetic:
+    - ratio: [20000, 5000]
+      equals: 4
+    - ratio: [90, 20000]
+      scale: 1000
+      equals: 4.5
+    - ratio: [40, 5000]
+      scale: 1000
+      equals: 8
+    - greater: [90, 40]
+      is: true
+  sources: [corpus-abstracts]
+  moral: More defects can still be a lower rate.
+  review: draft
+  reviewed_by: ""
+
+- id: rt-015
+  type: read-the-table
+  kind: table
+  style: spot-the-flaw
+  prompt: >
+    Table 4 shows staff in three departments, 150 people in all. Engineering is half of all staff.
+    Support is a fifth of staff. Sales is more than a third of staff.
+  table:
+    caption: "Table 4. Staff by department"
+    columns: [Department, Staff]
+    rows:
+      - [Sales, 45]
+      - [Support, 30]
+      - [Engineering, 75]
+    words: "Sales has 45 staff, Support 30 and Engineering 75."
+  ask: Which sentence does the table not support?
+  choices:
+    - text: "Sales is more than a third of staff."
+      best: true
+    - text: "Engineering is half of all staff."
+    - text: "Support is a fifth of staff."
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    The three departments add up to 150. Engineering's 75 is 50 percent, half; Support's 30 is 20
+    percent, a fifth. Sales' 45 is 30 percent, less than a third. The Corpus guide to abstracts
+    asks that summary words match numbers a reader can check.
+  arithmetic:
+    - sum: [45, 30, 75]
+      equals: 150
+    - percent: [75, 150]
+      equals: 50
+    - percent: [30, 150]
+      equals: 20
+    - percent: [45, 150]
+      equals: 30
+  sources: [corpus-abstracts]
+  moral: Turn each fraction word back into a number.
+  review: draft
+  reviewed_by: ""
+
+- id: rt-016
+  type: read-the-table
+  kind: sound
+  style: spot-the-flaw
+  prompt: >
+    Table 5 shows patients seen and median waits at two clinics. Clinic A's median wait was 12
+    minutes shorter than Clinic B's. The two clinics saw similar numbers of patients. The table
+    does not show why the waits differed.
+  table:
+    caption: "Table 5. Patients seen and median wait, one month"
+    columns: [Clinic, Patients, Median wait (minutes)]
+    rows:
+      - [A, 410, 18]
+      - [B, 395, 30]
+    words: "Clinic A saw 410 patients with a median wait of 18 minutes; Clinic B saw 395 with a median wait of 30 minutes."
+  ask: Which sentence does the table not support?
+  choices:
+    - text: "Nothing here goes beyond the evidence."
+      best: true
+    - text: "Clinic A's median wait was 12 minutes shorter than Clinic B's."
+    - text: "The two clinics saw similar numbers of patients."
+    - text: "The table does not show why the waits differed."
+  research_shows: >
+    Every sentence holds: 30 minus 18 is 12, and 410 and 395 patients differ by only 15. The last
+    sentence is careful, not flawed: the table shows a difference, not its cause. Chiu and
+    colleagues list claiming more than the design can show as a common form of spin, and this
+    passage avoids it.
+  arithmetic:
+    - difference: [30, 18]
+      equals: 12
+    - difference: [410, 395]
+      equals: 15
+  sources: [chiu-2017-spin, corpus-abstracts]
+  moral: Sometimes the table and the text agree.
+  review: draft
+  reviewed_by: ""
+
+- id: rt-017
+  type: read-the-table
+  kind: overclaiming
+  style: spot-the-flaw
+  prompt: >
+    Table 6 shows test scores for students who chose to attend tutoring and students who did not.
+    Tutored students averaged 8 points higher. Tutoring raised scores by 8 points. Fewer students
+    chose tutoring than not.
+  table:
+    caption: "Table 6. Mean test score by tutoring"
+    columns: [Group, Students, Mean score]
+    rows:
+      - [Tutored, 60, 78]
+      - [Not tutored, 140, 70]
+    words: "60 students chose tutoring and averaged 78; 140 did not and averaged 70."
+  ask: Which sentence goes beyond the evidence?
+  choices:
+    - text: "Tutoring raised scores by 8 points."
+      best: true
+    - text: "Tutored students averaged 8 points higher."
+    - text: "Fewer students chose tutoring than not."
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    The table supports a difference of 8 points (78 against 70) and that 60 is fewer than 140. But
+    students chose tutoring themselves, and those who choose extra help may differ in motivation or
+    preparation, so the table can't show that tutoring caused the gap. Chiu and colleagues name
+    claiming cause from a design that can't show it as a common form of spin.
+  arithmetic:
+    - difference: [78, 70]
+      equals: 8
+    - greater: [140, 60]
+      is: true
+  sources: [chiu-2017-spin]
+  moral: A gap between groups who chose is not an effect.
+  review: draft
+  reviewed_by: ""
+
+- id: rt-018
+  type: read-the-table
+  kind: too-smooth
+  style: spot-the-flaw
+  prompt: >
+    We surveyed 200 employees about their commute. Half of them, 100 people, drive alone. A
+    quarter, 50 people, take the bus. Another 30 percent walk or cycle.
+  ask: One detail cannot be right. Which sentence holds it?
+  choices:
+    - text: "Another 30 percent walk or cycle."
+      best: true
+    - text: "Half of them, 100 people, drive alone."
+    - text: "A quarter, 50 people, take the bus."
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    Driving and the bus account for 150 of the 200 people, leaving only 50, which is 25 percent.
+    So 30 percent can't walk or cycle: the shares would add up to more than everyone surveyed.
+    The Corpus guide to abstracts asks for numbers a reader can check, and these can be checked
+    against each other.
+  arithmetic:
+    - sum: [100, 50]
+      equals: 150
+    - difference: [200, 150]
+      equals: 50
+    - percent: [50, 200]
+      equals: 25
+    - greater: [30, 25]
+      is: true
+      flaw: true
+  sources: [corpus-abstracts]
+  moral: The parts can't add up to more than the whole.
+  review: draft
+  reviewed_by: ""

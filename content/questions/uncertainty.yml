@@ -445,8 +445,8 @@
     still includes the high days before the turn. Longer windows smooth more and lag more.
   sources: [wilke-trends]
   moral: A trailing average turns late.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: un-015
   type: uncertainty
@@ -464,8 +464,8 @@
     line answers a question about the long run, not about what happened in a given week.
   sources: [wilke-trends]
   moral: Smoothing can erase a crash.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: un-016
   type: uncertainty
@@ -486,8 +486,8 @@
     transformed data is usually better.
   sources: [wilke-trends]
   moral: Straighten the data, then fit the line.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: un-017
   type: uncertainty
@@ -508,5 +508,5 @@
     which shows the sample size and the spread at once.
   sources: [weissgerber-2015-graphs, wilke-uncertainty]
   moral: An error bar without its n is half a story.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

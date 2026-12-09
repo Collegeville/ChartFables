@@ -899,8 +899,8 @@
       is: true
   sources: [corpus-abstracts]
   moral: One large value can leave most people below the mean.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rt-024
   type: read-the-table
@@ -941,8 +941,8 @@
       equals: 50
   sources: [corpus-abstracts]
   moral: Points and percent are different rises.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rt-025
   type: read-the-table
@@ -980,8 +980,8 @@
       is: true
   sources: [corpus-abstracts]
   moral: Check every sentence; sometimes all of them hold.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rt-026
   type: read-the-table
@@ -1016,8 +1016,8 @@
       is: true
   sources: [chiu-2017-spin]
   moral: Three cities can't show what parks do.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rt-027
   type: read-the-table
@@ -1047,8 +1047,8 @@
       equals: 40
   sources: [corpus-abstracts]
   moral: Shares of one whole add up to 100.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rt-028
   type: read-the-table
@@ -1086,8 +1086,8 @@
       is: true
   sources: [corpus-abstracts]
   moral: "\"Doubled\" is a number too."
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rt-029
   type: read-the-table
@@ -1113,8 +1113,8 @@
       flaw: true
   sources: [corpus-abstracts]
   moral: Follow-up can't outlast the study.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rt-030
   type: read-the-table
@@ -1154,5 +1154,5 @@
       equals: 12
   sources: [corpus-abstracts]
   moral: More events and a lower rate can both be true.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

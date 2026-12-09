@@ -4139,7 +4139,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "On a log axis, a straight line means steady multiplying.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0032b",
@@ -4168,7 +4168,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "A trailing average turns late.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0032c",
@@ -4197,10 +4197,10 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "A log axis never reaches zero.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0033",
@@ -4237,7 +4237,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Smoothing can erase a crash.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0033b",
@@ -4266,7 +4266,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Label a log axis in the reader's units.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0033c",
@@ -4295,10 +4295,10 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Straighten the data, then fit the line.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0034",
@@ -4340,7 +4340,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Position first; size for what matters less.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0034b",
@@ -4374,7 +4374,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "An error bar without its n is half a story.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0034c",
@@ -4403,10 +4403,10 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "3D for 3D things, not for decoration.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0035",
@@ -4443,7 +4443,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Units change the labels, not the correlation.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0035b",
@@ -4472,7 +4472,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Know whether the bottom is the whole or the rest.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0035c",
@@ -4501,7 +4501,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "A correlation is a summary; look at the scatter.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0035d",
@@ -4530,10 +4530,10 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Same base before you compare.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0036",
@@ -4575,7 +4575,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "For before and after, draw the line of no change.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0036b",
@@ -4609,7 +4609,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "A growing count can hide a falling rate.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0036c",
@@ -4638,7 +4638,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "A heatmap's order is part of its message.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0036d",
@@ -4667,10 +4667,10 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Join each case's before and after.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "cf-d-0037",
@@ -4737,7 +4737,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "One large value can leave most people below the mean.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0037b",
@@ -4787,7 +4787,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Points and percent are different rises.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0037c",
@@ -4842,7 +4842,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Check every sentence; sometimes all of them hold.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0037d",
@@ -4897,10 +4897,10 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Three cities can't show what parks do.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0038",
@@ -4937,7 +4937,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Shares of one whole add up to 100.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0038b",
@@ -4984,7 +4984,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "\"Doubled\" is a number too.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0038c",
@@ -5013,7 +5013,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Follow-up can't outlast the study.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0038d",
@@ -5063,10 +5063,10 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "More events and a lower rate can both be true.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0039",
@@ -5103,7 +5103,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Tables are captioned above, figures below.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0039b",
@@ -5132,7 +5132,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Check a color scale in gray.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0039c",
@@ -5161,10 +5161,10 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Big areas, soft colors.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0040",
@@ -5201,7 +5201,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Labels serve the data; they don't compete with it.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0040b",
@@ -5230,7 +5230,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Explain what the shading means.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0040c",
@@ -5264,10 +5264,10 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Same units, same scale.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   }
  ],
  "unlimited": [
@@ -9529,8 +9529,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "On a log axis, a straight line means steady multiplying.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-hs-018",
@@ -9563,8 +9563,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "A log axis never reaches zero.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-hs-019",
@@ -9597,8 +9597,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Label a log axis in the reader's units.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-hs-020",
@@ -9636,8 +9636,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Position first; size for what matters less.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-hs-021",
@@ -9670,8 +9670,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "3D for 3D things, not for decoration.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-un-014",
@@ -9704,8 +9704,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "A trailing average turns late.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-un-015",
@@ -9738,8 +9738,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Smoothing can erase a crash.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-un-016",
@@ -9772,8 +9772,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Straighten the data, then fit the line.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-un-017",
@@ -9811,8 +9811,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "An error bar without its n is half a story.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-mr-014",
@@ -9845,8 +9845,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Know whether the bottom is the whole or the rest.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-mr-015",
@@ -9879,8 +9879,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Same base before you compare.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-mr-016",
@@ -9918,8 +9918,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "A growing count can hide a falling rate.",
-   "review": "draft",
-   "puzzleVersion": 2
+   "review": "reviewed",
+   "puzzleVersion": 3
   },
   {
    "id": "cf-u-rc-018",
@@ -9952,8 +9952,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Units change the labels, not the correlation.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-rc-019",
@@ -9986,8 +9986,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "A correlation is a summary; look at the scatter.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-rc-020",
@@ -10025,8 +10025,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "For before and after, draw the line of no change.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-rc-021",
@@ -10059,8 +10059,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "A heatmap's order is part of its message.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-rc-022",
@@ -10093,8 +10093,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Join each case's before and after.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-rt-023",
@@ -10157,8 +10157,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "One large value can leave most people below the mean.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-rt-024",
@@ -10212,8 +10212,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Points and percent are different rises.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-rt-025",
@@ -10272,8 +10272,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Check every sentence; sometimes all of them hold.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-rt-026",
@@ -10332,8 +10332,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Three cities can't show what parks do.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-rt-027",
@@ -10366,8 +10366,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Shares of one whole add up to 100.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-rt-028",
@@ -10418,8 +10418,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "\"Doubled\" is a number too.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-rt-029",
@@ -10452,8 +10452,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Follow-up can't outlast the study.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-rt-030",
@@ -10507,8 +10507,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "More events and a lower rate can both be true.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-dr-022",
@@ -10541,8 +10541,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Tables are captioned above, figures below.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-dr-023",
@@ -10575,8 +10575,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Check a color scale in gray.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-dr-024",
@@ -10609,8 +10609,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Big areas, soft colors.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-dr-025",
@@ -10643,8 +10643,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Labels serve the data; they don't compete with it.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-dr-026",
@@ -10677,8 +10677,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Explain what the shading means.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-dr-027",
@@ -10716,8 +10716,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Same units, same scale.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   }
  ]
 };

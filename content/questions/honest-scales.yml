@@ -611,8 +611,8 @@
       equals: 2
   sources: [wilke-trends, wilke-coordinates]
   moral: On a log axis, a straight line means steady multiplying.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: hs-018
   type: honest-scales
@@ -631,8 +631,8 @@
     own.
   sources: [wilke-coordinates]
   moral: A log axis never reaches zero.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: hs-019
   type: honest-scales
@@ -652,8 +652,8 @@
     stating the base. Readers think in dollars, not in powers of ten.
   sources: [wilke-coordinates]
   moral: Label a log axis in the reader's units.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: hs-020
   type: honest-scales
@@ -673,8 +673,8 @@
     Scaling a bubble's width by the value would make its area grow with the square of the value.
   sources: [wilke-associations, wilke-proportional-ink]
   moral: Position first; size for what matters less.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: hs-021
   type: honest-scales
@@ -693,5 +693,5 @@
     several sides are often clearer.
   sources: [wilke-no-3d]
   moral: 3D for 3D things, not for decoration.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

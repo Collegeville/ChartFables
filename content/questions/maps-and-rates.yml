@@ -547,8 +547,8 @@
       equals: 3
   sources: [cdc-epi-rates]
   moral: Know whether the bottom is the whole or the rest.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: mr-015
   type: maps-and-rates
@@ -573,8 +573,8 @@
       is: true
   sources: [cdc-epi-rates]
   moral: Same base before you compare.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: mr-016
   type: maps-and-rates
@@ -614,5 +614,5 @@
       equals: 6
   sources: [cdc-epi-rates]
   moral: A growing count can hide a falling rate.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

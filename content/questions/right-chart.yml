@@ -507,8 +507,8 @@
     plot keeps its shape and the correlation keeps its value; only the axis labels change.
   sources: [wilke-associations]
   moral: Units change the labels, not the correlation.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rc-019
   type: right-chart
@@ -528,8 +528,8 @@
     advice is that showing raw data is better than showing derived quantities.
   sources: [wilke-associations]
   moral: A correlation is a summary; look at the scatter.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rc-020
   type: right-chart
@@ -550,8 +550,8 @@
     work a grid would otherwise do, and both axes must use the same scale.
   sources: [wilke-associations, wilke-balance]
   moral: For before and after, draw the line of no change.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rc-021
   type: right-chart
@@ -571,8 +571,8 @@
     at all.
   sources: [wilke-amounts]
   moral: A heatmap's order is part of its message.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rc-022
   type: right-chart
@@ -592,5 +592,5 @@
     line can be labeled. The average alone would hide which schools changed.
   sources: [wilke-associations]
   moral: Join each case's before and after.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

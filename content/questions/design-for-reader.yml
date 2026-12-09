@@ -492,8 +492,8 @@
     they meet its caption before its numbers.
   sources: [wilke-titles]
   moral: Tables are captioned above, figures below.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: dr-023
   type: design-for-reader
@@ -514,8 +514,8 @@
     color-vision deficiency.
   sources: [wilke-color]
   moral: Check a color scale in gray.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: dr-024
   type: design-for-reader
@@ -535,8 +535,8 @@
     elements such as points and lines need stronger color to be seen at all.
   sources: [wilke-color]
   moral: Big areas, soft colors.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: dr-025
   type: design-for-reader
@@ -556,8 +556,8 @@
     be seen and adjust the text to fit with the rest.
   sources: [wilke-axis-labels]
   moral: Labels serve the data; they don't compete with it.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: dr-026
   type: design-for-reader
@@ -577,8 +577,8 @@
     another way, such as a 2D histogram that counts the points in each small area.
   sources: [wilke-overlap]
   moral: Explain what the shading means.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: dr-027
   type: design-for-reader
@@ -599,5 +599,5 @@
     it.
   sources: [wilke-coordinates, wilke-balance]
   moral: Same units, same scale.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

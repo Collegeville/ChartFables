@@ -214,3 +214,132 @@
   moral: One point can make a mean; the dots show which.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 2 (2026-12-08): drafts for Mike's review.
+
+- id: rc-008
+  type: right-chart
+  style: spot-the-flaw
+  prompt: >
+    A paper shows each group of five measurements as a violin plot: a smooth, symmetric shape that
+    is wide where values are common and narrow where they are rare.
+  choices:
+    - text: "Five points are too few to estimate a smooth shape; show the five points themselves."
+      best: true
+    - text: "Nothing; violins show more detail than points."
+    - text: "Show each group as a pie chart instead."
+    - text: "Replace the violins with bars of the means."
+  research_shows: >
+    A violin's outline is estimated from the data, and with very few points the estimate mostly
+    reflects the smoothing method, not the data. Wilke advises checking that each group has
+    enough points before using violins, and plotting sparse data as the raw points. Weissgerber
+    and colleagues make the same case for small samples: show every value.
+  sources: [wilke-distributions, weissgerber-2015-graphs]
+  moral: A smooth shape needs enough points to be real.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: rc-009
+  type: right-chart
+  style: spot-the-flaw
+  prompt: >
+    A report shows the share of sales made online over five years as five pie charts in a row, and
+    asks readers how the share changed. Here are the same numbers as a line.
+  chart:
+    kind: line
+    title: Sales made online (percent)
+    labels: ["2021", "2022", "2023", "2024", "2025"]
+    series:
+      - name: Online
+        values: [22, 26, 31, 35, 41]
+    axis: [0, 50]
+    ticks: [0, 10, 20, 30, 40, 50]
+    words: "Online sales were 22 percent of all sales in 2021, 26 in 2022, 31 in 2023, 35 in 2024 and 41 in 2025, on an axis from 0 to 50."
+  ask: Why does the line answer the report's question better than the pies?
+  choices:
+    - text: "Readers compare heights against one axis instead of angles in five separate circles, so the steady rise from 22 to 41 percent is plain."
+      best: true
+    - text: "It doesn't; pie charts are the best way to show any shares."
+    - text: "Only because a line can fit more years on the page."
+    - text: "Because pies can't show percentages."
+  research_shows: >
+    The question is about change over time, a rise of 19 points. Wilke notes that pie charts work
+    for a single whole split into simple fractions, while comparing parts is easier with lengths
+    on a common scale. Five pies make readers compare one slice's angle across five circles.
+  chart_claims:
+    - baseline: 0
+      is: true
+  arithmetic:
+    - difference: [41, 22]
+      equals: 19
+  sources: [wilke-proportions]
+  moral: Choose the chart for the question, not the data type.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: rc-010
+  type: right-chart
+  style: spot-the-flaw
+  prompt: >
+    A chart stacks five product lines in each year's bar, for ten years. The report asks readers to
+    see how the third product, in the middle of each stack, changed.
+  choices:
+    - text: "Middle pieces of a stack have no common baseline, so their changes are hard to read; show that product on its own, or side by side."
+      best: true
+    - text: "Nothing; stacked bars show every part and the total."
+    - text: "Use more colors so the middle product stands out."
+    - text: "Turn each year's bar into a pie chart."
+  research_shows: >
+    In a stacked bar, only the bottom piece sits on the axis. Every piece above it starts wherever
+    the one below ends, so its length can't be compared by eye across years. Wilke does not
+    recommend long sequences of stacked bars for this reason, and suggests showing each part
+    separately when the parts themselves matter.
+  sources: [wilke-proportions]
+  moral: Only the bottom of a stack stands on the axis.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: rc-011
+  type: right-chart
+  style: spot-the-flaw
+  prompt: >
+    Two groups have the same mean, 6, and a bar graph draws them as two equal bars. Here are the
+    data as dots, with each group's mean as a short line.
+  chart:
+    kind: dots
+    title: Scores (each dot is one person)
+    groups:
+      - name: Group A
+        values: [2, 2.5, 3, 9, 9.5, 10]
+      - name: Group B
+        values: [5.5, 6, 6, 6.5, 5.5, 6.5]
+    mean: true
+    axis: [0, 12]
+    ticks: [0, 4, 8, 12]
+    words: "Group A: 2, 2.5, 3, 9, 9.5 and 10. Group B: 5.5, 6, 6, 6.5, 5.5 and 6.5. The axis runs from 0 to 12."
+  ask: What do the equal bars hide?
+  choices:
+    - text: "No one in Group A scored near 6: its scores form two clusters, around 2.5 and 9.5."
+      best: true
+    - text: "Group B's mean is higher than Group A's."
+    - text: "Nothing; equal means show the groups are alike."
+    - text: "Group A has fewer people than Group B."
+  research_shows: >
+    Both groups average 6, so their bars match exactly: the ratio of the means is 1. But Group A
+    is two clusters, averaging 2.5 and 9.5, with nobody near its own mean. Weissgerber and
+    colleagues show this case, a mean that hides two distinct groups, as a reason to plot the
+    data, not just the summary.
+  chart_claims:
+    - value_ratio: [Group A, Group B]
+      equals: 1
+  arithmetic:
+    - mean: [2, 2.5, 3, 9, 9.5, 10]
+      equals: 6
+    - mean: [2, 2.5, 3]
+      equals: 2.5
+    - mean: [9, 9.5, 10]
+      equals: 9.5
+  sources: [weissgerber-2015-graphs]
+  moral: A mean can sit where no one is.
+  review: reviewed
+  reviewed_by: MAH

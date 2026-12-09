@@ -139,3 +139,171 @@
   moral: Know whether a map shows how many or how likely.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 2 (2026-12-08): drafts for Mike's review.
+
+- id: mr-004
+  type: maps-and-rates
+  style: assumption-check
+  prompt: "A map with a smooth, continuous color scale is always easier to read than one with a few color steps."
+  choices:
+    - text: "No. A few steps, about four to six, are often easier to read, and a smooth scale can let one extreme region wash out the differences among the rest."
+      best: true
+    - text: "Yes. A smooth scale shows every difference."
+    - text: "Yes, especially with a rainbow of colors."
+    - text: "No. Maps should use only two colors."
+  research_shows: >
+    Wilke finds binned color scales, with about four to six steps, easier to read than continuous
+    ones, because readers can match each shade to the legend. On a continuous scale, a single
+    extreme region can stretch the scale so far that every other region looks the same.
+  sources: [wilke-geospatial]
+  moral: A few clear steps beat a smooth blur.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: mr-005
+  type: maps-and-rates
+  style: spot-the-flaw
+  prompt: >
+    This map gives every district the same size square, whatever its real area, and shades it by
+    flu cases per 1,000 residents.
+  chart:
+    kind: tiles
+    title: Flu cases per 1,000 residents
+    regions:
+      - name: Lakeside
+        value: 14
+        row: 0
+        col: 0
+      - name: Hilltop
+        value: 9
+        row: 0
+        col: 1
+      - name: Millbrook
+        value: 7
+        row: 0
+        col: 2
+      - name: Pinecrest
+        value: 6
+        row: 1
+        col: 0
+      - name: Riverbend
+        value: 8
+        row: 1
+        col: 1
+      - name: Stonegate
+        value: 5
+        row: 1
+        col: 2
+    bins: [6, 9, 12]
+    words: "Cases per 1,000 residents: Lakeside 14, Hilltop 9, Millbrook 7, Pinecrest 6, Riverbend 8 and Stonegate 5. Darker means a higher rate."
+  ask: What does the equal-square layout fix, and what doesn't it?
+  choices:
+    - text: "Big districts no longer dominate by sheer area, but the map still doesn't show how many people live in each district."
+      best: true
+    - text: "It fixes everything: rates on equal squares make a perfect map."
+    - text: "It hides which district has the highest rate."
+    - text: "It shows each district's population by its size."
+  research_shows: >
+    Wilke describes this layout, sometimes called a cartogram heatmap: each region gets an equal
+    square, so a huge, empty district can't fill the map just by its area. It gives every region
+    equal visual weight, but it doesn't correct for population: Lakeside, darkest at 14 per
+    1,000, could be a small district or a large one.
+  chart_claims:
+    - darkest: Lakeside
+      is: true
+  sources: [wilke-geospatial]
+  moral: Equal squares give each region one voice, not its size.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: mr-006
+  type: maps-and-rates
+  style: spot-the-flaw
+  prompt: >
+    A news story says City A has 8 times as many bike thefts as Town B. City A has 400,000
+    residents; Town B has 25,000.
+  chart:
+    kind: bar
+    title: Bike thefts last year
+    labels: [City A, Town B]
+    values: [1200, 150]
+    axis: [0, 1400]
+    ticks: [0, 400, 800, 1200]
+    words: "City A had 1,200 bike thefts and Town B had 150, on an axis from 0 to 1,400."
+  ask: What does the story leave out?
+  choices:
+    - text: "The size of each place: per 1,000 residents, Town B's rate of 6 is twice City A's 3."
+      best: true
+    - text: "Nothing; 8 times as many thefts means 8 times the risk."
+    - text: "That the bars should start at 150."
+    - text: "That City A's count must be wrong."
+  research_shows: >
+    The counts are right: 1,200 is 8 times 150. But the CDC's guide to epidemiology explains that
+    rates put a count in the perspective of the population's size, which is what lets places of
+    different sizes be compared. City A's 1,200 thefts among 400,000 residents is 3 per 1,000;
+    Town B's 150 among 25,000 is 6 per 1,000.
+  chart_claims:
+    - baseline: 0
+      is: true
+    - value_ratio: [City A, Town B]
+      equals: 8
+  arithmetic:
+    - ratio: [1200, 400000]
+      scale: 1000
+      equals: 3
+    - ratio: [150, 25000]
+      scale: 1000
+      equals: 6
+  sources: [cdc-epi-rates]
+  moral: Compare places by rate, not by count.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: mr-007
+  type: maps-and-rates
+  style: spot-the-flaw
+  prompt: >
+    An election map colors each county by the party that won it. Most of the map's area is one
+    color, so a reader concludes that party won most of the votes.
+  choices:
+    - text: "The map shows land, not voters: a few small, crowded counties can hold more votes than many large, empty ones."
+      best: true
+    - text: "Nothing; the color covering most of the map won most votes."
+    - text: "The map needs more colors to be accurate."
+    - text: "The reader should count the counties of each color instead."
+  research_shows: >
+    Wilke notes that on a shaded map, large regions draw the eye as large amounts, even when the
+    amount has nothing to do with area. A county's size says nothing about how many people voted
+    there. Counting counties has the same problem: a county of a few thousand voters counts the
+    same as a county of a million.
+  sources: [wilke-geospatial]
+  moral: Land doesn't vote.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: mr-008
+  type: maps-and-rates
+  style: assumption-check
+  prompt: >
+    Region North reports 45 cases per 100,000 people, and Region South reports 0.6 cases per
+    1,000. North's rate is higher, because 45 is far bigger than 0.6.
+  choices:
+    - text: "No. Put both per 100,000: South's 0.6 per 1,000 is 60 per 100,000, higher than North's 45."
+      best: true
+    - text: "Yes. 45 is larger than 0.6."
+    - text: "No. They can't be compared at all."
+    - text: "No. They are the same rate."
+  research_shows: >
+    The CDC's guide to epidemiology writes a rate as a count over a population, times a power of
+    ten: per 1,000, per 100,000, or another base. To compare, use one base. Since 100,000 is 100
+    times 1,000, South's 0.6 per 1,000 is 60 per 100,000, which is higher than North's 45.
+  arithmetic:
+    - product: [0.6, 100]
+      equals: 60
+    - greater: [60, 45]
+      is: true
+  sources: [cdc-epi-rates]
+  moral: Put rates on the same base before you compare.
+  review: reviewed
+  reviewed_by: MAH

@@ -1979,6 +1979,1063 @@ window.CHARTFABLES_BANK = {
     }
    ],
    "puzzleVersion": 1
+  },
+  {
+   "id": "cf-d-0015",
+   "serial": 15,
+   "date": "2026-12-23",
+   "difficulty": 3,
+   "capstone": false,
+   "level": 3,
+   "parts": [
+    {
+     "id": "cf-d-0015a",
+     "qid": "hs-008",
+     "kind": "choice",
+     "type": "honest-scales",
+     "style": "spot-the-flaw",
+     "label": "Honest Scales",
+     "lead": "The figure",
+     "prompt": "A company's report shows its share price over four months as a line with the area under it shaded, on an axis from 110 to 130.",
+     "ask": "What is the problem?",
+     "choices": [
+      "The shading starts at 110, so April's shaded height is 8.5 times January's for a price only 1.13 times as high; drop the shading or start the axis at zero.",
+      "The line should be replaced with a pie chart.",
+      "Nothing; a line chart may start wherever the data are.",
+      "The axis should start at 120, to show the April rise."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "A line alone may zoom in, but shading turns the line into an area, and an area stands for an amount. Wilke notes that filling under a line is only valid if the axis starts at zero. Here April's shaded height is 17 units against January's 2, 8.5 times as much, while 127 is 1.13 times 112.",
+     "chart": {
+      "title": "Share price (dollars)",
+      "words": "The price was 112 dollars in January, 118 in February, 121 in March and 127 in April, shaded down to an axis that starts at 110.",
+      "svg": "<svg class=\"cf-chart\" viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Share price (dollars)\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><text class=\"cf-tick\" x=\"38\" y=\"174\" text-anchor=\"end\">110</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"130.5\" y2=\"130.5\"/><text class=\"cf-tick\" x=\"38\" y=\"134.5\" text-anchor=\"end\">115</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"91\" y2=\"91\"/><text class=\"cf-tick\" x=\"38\" y=\"95\" text-anchor=\"end\">120</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"51.5\" y2=\"51.5\"/><text class=\"cf-tick\" x=\"38\" y=\"55.5\" text-anchor=\"end\">125</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"12\" y2=\"12\"/><text class=\"cf-tick\" x=\"38\" y=\"16\" text-anchor=\"end\">130</text><line class=\"cf-axis\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><text class=\"cf-label\" x=\"58\" y=\"186\" text-anchor=\"middle\">Jan</text><text class=\"cf-label\" x=\"136.7\" y=\"186\" text-anchor=\"middle\">Feb</text><text class=\"cf-label\" x=\"215.3\" y=\"186\" text-anchor=\"middle\">Mar</text><text class=\"cf-label\" x=\"294\" y=\"186\" text-anchor=\"middle\">Apr</text><polygon class=\"cf-area\" points=\"58,170 58,154.2 136.7,106.8 215.3,83.1 294,35.7 294,170\"/><polyline class=\"cf-line cf-s0\" points=\"58,154.2 136.7,106.8 215.3,83.1 294,35.7\"/><circle class=\"cf-pt cf-s0\" cx=\"58\" cy=\"154.2\" r=\"3\"/><circle class=\"cf-pt cf-s0\" cx=\"136.7\" cy=\"106.8\" r=\"3\"/><circle class=\"cf-pt cf-s0\" cx=\"215.3\" cy=\"83.1\" r=\"3\"/><circle class=\"cf-pt cf-s0\" cx=\"294\" cy=\"35.7\" r=\"3\"/></svg>"
+     },
+     "sources": [
+      {
+       "id": "wilke-time-series",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 13, \"Visualizing time series and other functions of an independent variable.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/time-series.html"
+      },
+      {
+       "id": "wilke-proportional-ink",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 17, \"The principle of proportional ink.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/proportional-ink.html"
+      }
+     ],
+     "moral": "Shade an area, and it needs zero like a bar.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0015b",
+     "qid": "rc-008",
+     "kind": "choice",
+     "type": "right-chart",
+     "style": "spot-the-flaw",
+     "label": "Right Chart",
+     "lead": "The figure",
+     "prompt": "A paper shows each group of five measurements as a violin plot: a smooth, symmetric shape that is wide where values are common and narrow where they are rare.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "Nothing; violins show more detail than points.",
+      "Five points are too few to estimate a smooth shape; show the five points themselves.",
+      "Show each group as a pie chart instead.",
+      "Replace the violins with bars of the means."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "A violin's outline is estimated from the data, and with very few points the estimate mostly reflects the smoothing method, not the data. Wilke advises checking that each group has enough points before using violins, and plotting sparse data as the raw points. Weissgerber and colleagues make the same case for small samples: show every value.",
+     "sources": [
+      {
+       "id": "wilke-distributions",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 9, \"Visualizing many distributions at once.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/boxplots-violins.html"
+      },
+      {
+       "id": "weissgerber-2015-graphs",
+       "citation": "Weissgerber, T. L., Milic, N. M., Winham, S. J., and Garovic, V. D. \"Beyond Bar and Line Graphs: Time for a New Data Presentation Paradigm.\" PLoS Biology 13(4): e1002128, 2015.",
+       "url": "https://doi.org/10.1371/journal.pbio.1002128"
+      }
+     ],
+     "moral": "A smooth shape needs enough points to be real.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0015c",
+     "qid": "rt-014",
+     "kind": "choice",
+     "type": "read-the-table",
+     "style": "spot-the-flaw",
+     "label": "Read the Table",
+     "lead": "The paper",
+     "prompt": "Table 3 shows units made and defects found at two plants in one quarter. Plant North made four times as many units as Plant South. Plant North had the higher defect rate. Plant South had fewer defects.",
+     "ask": "Which sentence does the table not support?",
+     "choices": [
+      "Plant North made four times as many units as Plant South.",
+      "Plant South had fewer defects.",
+      "Plant North had the higher defect rate.",
+      "Nothing here goes beyond the evidence."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Plant North had more defects, 90 against 40, but it also made 4 times as many units (20,000 against 5,000). Per 1,000 units, North's rate is 4.5 and South's is 8, so South's rate is higher. The Corpus guide to abstracts asks for results stated in numbers a reader can check, which is how this one is caught.",
+     "table": {
+      "caption": "Table 3. Units made and defects found, one quarter",
+      "columns": [
+       "Plant",
+       "Units",
+       "Defects"
+      ],
+      "rows": [
+       [
+        "North",
+        "20,000",
+        "90"
+       ],
+       [
+        "South",
+        "5,000",
+        "40"
+       ]
+      ],
+      "words": "Plant North made 20,000 units with 90 defects; Plant South made 5,000 units with 40 defects."
+     },
+     "sources": [
+      {
+       "id": "corpus-abstracts",
+       "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+      }
+     ],
+     "moral": "More defects can still be a lower rate.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-d-0016",
+   "serial": 16,
+   "date": "2026-12-24",
+   "difficulty": 4,
+   "capstone": false,
+   "level": 4,
+   "parts": [
+    {
+     "id": "cf-d-0016a",
+     "qid": "un-005",
+     "kind": "choice",
+     "type": "uncertainty",
+     "style": "spot-the-flaw",
+     "label": "Uncertainty",
+     "lead": "The figure",
+     "prompt": "A chart shows how long callers waited on hold, as a mean with an error bar of one standard deviation either way. Most waits were short, a few were very long, and the lower end of the error bar reaches below zero minutes.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "Start the axis below zero so the whole bar fits.",
+      "Use standard-error bars instead, since they are shorter.",
+      "The waits are skewed by a few long ones, so a symmetric error bar misleads, even showing impossible negative waits; show the points or a box plot.",
+      "Nothing; a standard deviation always describes the data well."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "A mean plus or minus a standard deviation draws the same distance above and below. Wilke warns that such symmetric error bars mislead when the data are skewed: here a few long waits stretch the bar so far that it reaches below zero, a wait no caller had. Showing the points, or a box plot, lets readers see the short typical waits and the long tail.",
+     "sources": [
+      {
+       "id": "wilke-distributions",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 9, \"Visualizing many distributions at once.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/boxplots-violins.html"
+      }
+     ],
+     "moral": "Skewed data need more than a symmetric bar.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0016b",
+     "qid": "dr-013",
+     "kind": "choice",
+     "type": "design-for-reader",
+     "style": "spot-the-flaw",
+     "label": "Design for the Reader",
+     "lead": "The figure",
+     "prompt": "A line chart shows sales in ten regions, each line in its own color, with a legend of ten color swatches beside the chart. The report's point is that one region fell behind.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "Nothing; every region deserves its own color.",
+      "Add a second legend so readers can check the colors twice.",
+      "Use brighter colors so the ten are easier to tell apart.",
+      "Ten colors are too many to match to a legend; gray out the other regions, color the one that matters, and label lines directly."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Wilke finds that color works for about three to five categories; at eight to ten or more, readers can no longer match colors to categories reliably. He recommends labeling directly instead, and using color to highlight the one thing the figure is about.",
+     "sources": [
+      {
+       "id": "wilke-color",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 19, \"Common pitfalls of color use.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/color-pitfalls.html"
+      }
+     ],
+     "moral": "Color the point, gray the rest.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0016c",
+     "qid": "mr-004",
+     "kind": "choice",
+     "type": "maps-and-rates",
+     "style": "assumption-check",
+     "label": "Maps and Rates",
+     "lead": "Common belief",
+     "prompt": "A map with a smooth, continuous color scale is always easier to read than one with a few color steps.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes. A smooth scale shows every difference.",
+      "Yes, especially with a rainbow of colors.",
+      "No. Maps should use only two colors.",
+      "No. A few steps, about four to six, are often easier to read, and a smooth scale can let one extreme region wash out the differences among the rest."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Wilke finds binned color scales, with about four to six steps, easier to read than continuous ones, because readers can match each shade to the legend. On a continuous scale, a single extreme region can stretch the scale so far that every other region looks the same.",
+     "sources": [
+      {
+       "id": "wilke-geospatial",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 15, \"Visualizing geospatial data.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/geospatial-data.html"
+      }
+     ],
+     "moral": "A few clear steps beat a smooth blur.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-d-0017",
+   "serial": 17,
+   "date": "2026-12-25",
+   "difficulty": 5,
+   "capstone": false,
+   "level": 5,
+   "parts": [
+    {
+     "id": "cf-d-0017a",
+     "qid": "hs-009",
+     "kind": "choice",
+     "type": "honest-scales",
+     "style": "scene",
+     "label": "Honest Scales",
+     "lead": "The situation",
+     "prompt": "Customer satisfaction rose from 96 percent last year to 98 percent this year. Your manager wants the change to be easy to see, and suggests bars on an axis starting at 94.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Use dots on the zoomed axis, as here: a dot shows its value by position, not length. Bars from 94 would be 2 and 4 units tall, doubling a two-point rise.",
+      "Use a 3D bar chart from 94, to add depth.",
+      "Use bars from 94, since the change matters more than the scale.",
+      "Use a pie chart for each year."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "Wilke says bars must start at zero, and that dots are the choice when an axis shouldn't. A dot shows its value by where it sits, so an axis from 94 is honest for dots. Bars from 94 would be 2 and 4 units tall, so this year's would be drawn 2 times as tall for a rise from 96 to 98.",
+     "chart": {
+      "title": "Customers satisfied (percent)",
+      "words": "Last year 96 percent, this year 98 percent, drawn as dots on an axis from 94 to 100.",
+      "svg": "<svg class=\"cf-chart\" viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Customers satisfied (percent)\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><text class=\"cf-tick\" x=\"38\" y=\"174\" text-anchor=\"end\">94</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"117.3\" y2=\"117.3\"/><text class=\"cf-tick\" x=\"38\" y=\"121.3\" text-anchor=\"end\">96</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"64.7\" y2=\"64.7\"/><text class=\"cf-tick\" x=\"38\" y=\"68.7\" text-anchor=\"end\">98</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"12\" y2=\"12\"/><text class=\"cf-tick\" x=\"38\" y=\"16\" text-anchor=\"end\">100</text><line class=\"cf-axis\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><circle class=\"cf-dot\" cx=\"110\" cy=\"117.3\" r=\"3.5\"/><text class=\"cf-label\" x=\"110\" y=\"186\" text-anchor=\"middle\">Last year</text><circle class=\"cf-dot\" cx=\"242\" cy=\"64.7\" r=\"3.5\"/><text class=\"cf-label\" x=\"242\" y=\"186\" text-anchor=\"middle\">This year</text></svg>"
+     },
+     "sources": [
+      {
+       "id": "wilke-amounts",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 6, \"Visualizing amounts.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/visualizing-amounts.html"
+      },
+      {
+       "id": "wilke-proportional-ink",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 17, \"The principle of proportional ink.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/proportional-ink.html"
+      }
+     ],
+     "moral": "To zoom in, switch from bars to dots.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0017b",
+     "qid": "rc-009",
+     "kind": "choice",
+     "type": "right-chart",
+     "style": "spot-the-flaw",
+     "label": "Right Chart",
+     "lead": "The figure",
+     "prompt": "A report shows the share of sales made online over five years as five pie charts in a row, and asks readers how the share changed. Here are the same numbers as a line.",
+     "ask": "Why does the line answer the report's question better than the pies?",
+     "choices": [
+      "Readers compare heights against one axis instead of angles in five separate circles, so the steady rise from 22 to 41 percent is plain.",
+      "Only because a line can fit more years on the page.",
+      "It doesn't; pie charts are the best way to show any shares.",
+      "Because pies can't show percentages."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The question is about change over time, a rise of 19 points. Wilke notes that pie charts work for a single whole split into simple fractions, while comparing parts is easier with lengths on a common scale. Five pies make readers compare one slice's angle across five circles.",
+     "chart": {
+      "title": "Sales made online (percent)",
+      "words": "Online sales were 22 percent of all sales in 2021, 26 in 2022, 31 in 2023, 35 in 2024 and 41 in 2025, on an axis from 0 to 50.",
+      "svg": "<svg class=\"cf-chart\" viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Sales made online (percent)\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><text class=\"cf-tick\" x=\"38\" y=\"174\" text-anchor=\"end\">0</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"138.4\" y2=\"138.4\"/><text class=\"cf-tick\" x=\"38\" y=\"142.4\" text-anchor=\"end\">10</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"106.8\" y2=\"106.8\"/><text class=\"cf-tick\" x=\"38\" y=\"110.8\" text-anchor=\"end\">20</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"75.2\" y2=\"75.2\"/><text class=\"cf-tick\" x=\"38\" y=\"79.2\" text-anchor=\"end\">30</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"43.6\" y2=\"43.6\"/><text class=\"cf-tick\" x=\"38\" y=\"47.6\" text-anchor=\"end\">40</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"12\" y2=\"12\"/><text class=\"cf-tick\" x=\"38\" y=\"16\" text-anchor=\"end\">50</text><line class=\"cf-axis\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><text class=\"cf-label\" x=\"58\" y=\"186\" text-anchor=\"middle\">2021</text><text class=\"cf-label\" x=\"117\" y=\"186\" text-anchor=\"middle\">2022</text><text class=\"cf-label\" x=\"176\" y=\"186\" text-anchor=\"middle\">2023</text><text class=\"cf-label\" x=\"235\" y=\"186\" text-anchor=\"middle\">2024</text><text class=\"cf-label\" x=\"294\" y=\"186\" text-anchor=\"middle\">2025</text><polyline class=\"cf-line cf-s0\" points=\"58,100.5 117,87.8 176,72 235,59.4 294,40.4\"/><circle class=\"cf-pt cf-s0\" cx=\"58\" cy=\"100.5\" r=\"3\"/><circle class=\"cf-pt cf-s0\" cx=\"117\" cy=\"87.8\" r=\"3\"/><circle class=\"cf-pt cf-s0\" cx=\"176\" cy=\"72\" r=\"3\"/><circle class=\"cf-pt cf-s0\" cx=\"235\" cy=\"59.4\" r=\"3\"/><circle class=\"cf-pt cf-s0\" cx=\"294\" cy=\"40.4\" r=\"3\"/></svg>"
+     },
+     "sources": [
+      {
+       "id": "wilke-proportions",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 10, \"Visualizing proportions.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/visualizing-proportions.html"
+      }
+     ],
+     "moral": "Choose the chart for the question, not the data type.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0017c",
+     "qid": "rt-015",
+     "kind": "choice",
+     "type": "read-the-table",
+     "style": "spot-the-flaw",
+     "label": "Read the Table",
+     "lead": "The paper",
+     "prompt": "Table 4 shows staff in three departments, 150 people in all. Engineering is half of all staff. Support is a fifth of staff. Sales is more than a third of staff.",
+     "ask": "Which sentence does the table not support?",
+     "choices": [
+      "Engineering is half of all staff.",
+      "Sales is more than a third of staff.",
+      "Support is a fifth of staff.",
+      "Nothing here goes beyond the evidence."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The three departments add up to 150. Engineering's 75 is 50 percent, half; Support's 30 is 20 percent, a fifth. Sales' 45 is 30 percent, less than a third. The Corpus guide to abstracts asks that summary words match numbers a reader can check.",
+     "table": {
+      "caption": "Table 4. Staff by department",
+      "columns": [
+       "Department",
+       "Staff"
+      ],
+      "rows": [
+       [
+        "Sales",
+        "45"
+       ],
+       [
+        "Support",
+        "30"
+       ],
+       [
+        "Engineering",
+        "75"
+       ]
+      ],
+      "words": "Sales has 45 staff, Support 30 and Engineering 75."
+     },
+     "sources": [
+      {
+       "id": "corpus-abstracts",
+       "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+      }
+     ],
+     "moral": "Turn each fraction word back into a number.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-d-0018",
+   "serial": 18,
+   "date": "2026-12-26",
+   "difficulty": 6,
+   "capstone": false,
+   "level": 6,
+   "parts": [
+    {
+     "id": "cf-d-0018a",
+     "qid": "un-006",
+     "kind": "choice",
+     "type": "uncertainty",
+     "style": "spot-the-flaw",
+     "label": "Uncertainty",
+     "lead": "The figure",
+     "prompt": "Two groups' means are shown with standard-error bars. Group A has 4 people and Group B has 25, and both groups' data have a standard deviation of 10.",
+     "ask": "What does the difference in error bars show?",
+     "choices": [
+      "Group A's data are more than twice as spread out as Group B's.",
+      "Only the sample sizes: 10 divided by 2, the square root of 4, is 5, and 10 divided by 5 is 2. The data are equally spread out.",
+      "Nothing; error bars always show the spread of the data.",
+      "Group B's mean is more accurate because its bar is taller."
+     ],
+     "answer": 1,
+     "maxAttempts": 2,
+     "researchShows": "The standard error is the standard deviation divided by the square root of the sample size, so with the same spread, the smaller group gets the longer bar. Weissgerber and colleagues note that standard-error bars can mislead most when group sizes differ. The bars themselves are drawn honestly: Group B's is 1.13 times as tall as Group A's, as 34 is to 30.",
+     "chart": {
+      "title": "Mean with standard error",
+      "words": "Group A's mean is 30 with an error bar reaching 5 either way; Group B's is 34 with one reaching 2. The axis runs from 0 to 40.",
+      "svg": "<svg class=\"cf-chart\" viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Mean with standard error\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><text class=\"cf-tick\" x=\"38\" y=\"174\" text-anchor=\"end\">0</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"130.5\" y2=\"130.5\"/><text class=\"cf-tick\" x=\"38\" y=\"134.5\" text-anchor=\"end\">10</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"91\" y2=\"91\"/><text class=\"cf-tick\" x=\"38\" y=\"95\" text-anchor=\"end\">20</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"51.5\" y2=\"51.5\"/><text class=\"cf-tick\" x=\"38\" y=\"55.5\" text-anchor=\"end\">30</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"12\" y2=\"12\"/><text class=\"cf-tick\" x=\"38\" y=\"16\" text-anchor=\"end\">40</text><line class=\"cf-axis\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><rect class=\"cf-bar\" x=\"82\" y=\"51.5\" width=\"56\" height=\"118.5\"/><path class=\"cf-err\" d=\"M110 31.8V71.3M104 31.8h12M104 71.3h12\"/><text class=\"cf-label\" x=\"110\" y=\"186\" text-anchor=\"middle\">Group A</text><rect class=\"cf-bar\" x=\"214\" y=\"35.7\" width=\"56\" height=\"134.3\"/><path class=\"cf-err\" d=\"M242 27.8V43.6M236 27.8h12M236 43.6h12\"/><text class=\"cf-label\" x=\"242\" y=\"186\" text-anchor=\"middle\">Group B</text></svg>"
+     },
+     "sources": [
+      {
+       "id": "weissgerber-2015-graphs",
+       "citation": "Weissgerber, T. L., Milic, N. M., Winham, S. J., and Garovic, V. D. \"Beyond Bar and Line Graphs: Time for a New Data Presentation Paradigm.\" PLoS Biology 13(4): e1002128, 2015.",
+       "url": "https://doi.org/10.1371/journal.pbio.1002128"
+      },
+      {
+       "id": "wilke-uncertainty",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 16, \"Visualizing uncertainty.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/visualizing-uncertainty.html"
+      }
+     ],
+     "moral": "Standard errors shrink with sample size, not spread.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0018b",
+     "qid": "dr-014",
+     "kind": "choice",
+     "type": "design-for-reader",
+     "style": "assumption-check",
+     "label": "Design for the Reader",
+     "lead": "Common belief",
+     "prompt": "A neutral figure title, such as \"Sales by region\", is always better than a title that states the figure's main point.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes. A title should only list what the axes show.",
+      "No. Figures don't need titles if they have axis labels.",
+      "No. A title can be a short sentence that makes a clear point, which tells readers what to look for.",
+      "Yes. Stating the point in the title is biased."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Wilke's guidance on titles and captions: every figure needs a title, and a title can be a short sentence making a clear assertion, such as \"Sales fell in the North while every other region grew.\" Readers then know what the figure is meant to show, and can check it against the data.",
+     "sources": [
+      {
+       "id": "wilke-titles",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 22, \"Titles, captions, and tables.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/figure-titles-captions.html"
+      }
+     ],
+     "moral": "Let the title say what the figure shows.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0018c",
+     "qid": "mr-005",
+     "kind": "choice",
+     "type": "maps-and-rates",
+     "style": "spot-the-flaw",
+     "label": "Maps and Rates",
+     "lead": "The figure",
+     "prompt": "This map gives every district the same size square, whatever its real area, and shades it by flu cases per 1,000 residents.",
+     "ask": "What does the equal-square layout fix, and what doesn't it?",
+     "choices": [
+      "It fixes everything: rates on equal squares make a perfect map.",
+      "It hides which district has the highest rate.",
+      "It shows each district's population by its size.",
+      "Big districts no longer dominate by sheer area, but the map still doesn't show how many people live in each district."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Wilke describes this layout, sometimes called a cartogram heatmap: each region gets an equal square, so a huge, empty district can't fill the map just by its area. It gives every region equal visual weight, but it doesn't correct for population: Lakeside, darkest at 14 per 1,000, could be a small district or a large one.",
+     "chart": {
+      "title": "Flu cases per 1,000 residents",
+      "words": "Cases per 1,000 residents: Lakeside 14, Hilltop 9, Millbrook 7, Pinecrest 6, Riverbend 8 and Stonegate 5. Darker means a higher rate.",
+      "svg": "<svg class=\"cf-chart\" viewBox=\"0 0 320 198\" role=\"img\" aria-label=\"Flu cases per 1,000 residents\" xmlns=\"http://www.w3.org/2000/svg\"><rect class=\"cf-tile cf-b3\" x=\"42\" y=\"8\" width=\"76\" height=\"76\" rx=\"4\"/><text class=\"cf-tile-label cf-lb3\" x=\"80\" y=\"50\" text-anchor=\"middle\">Lakeside</text><rect class=\"cf-tile cf-b2\" x=\"122\" y=\"8\" width=\"76\" height=\"76\" rx=\"4\"/><text class=\"cf-tile-label cf-lb2\" x=\"160\" y=\"50\" text-anchor=\"middle\">Hilltop</text><rect class=\"cf-tile cf-b1\" x=\"202\" y=\"8\" width=\"76\" height=\"76\" rx=\"4\"/><text class=\"cf-tile-label cf-lb1\" x=\"240\" y=\"50\" text-anchor=\"middle\">Millbrook</text><rect class=\"cf-tile cf-b1\" x=\"42\" y=\"88\" width=\"76\" height=\"76\" rx=\"4\"/><text class=\"cf-tile-label cf-lb1\" x=\"80\" y=\"130\" text-anchor=\"middle\">Pinecrest</text><rect class=\"cf-tile cf-b1\" x=\"122\" y=\"88\" width=\"76\" height=\"76\" rx=\"4\"/><text class=\"cf-tile-label cf-lb1\" x=\"160\" y=\"130\" text-anchor=\"middle\">Riverbend</text><rect class=\"cf-tile cf-b0\" x=\"202\" y=\"88\" width=\"76\" height=\"76\" rx=\"4\"/><text class=\"cf-tile-label cf-lb0\" x=\"240\" y=\"130\" text-anchor=\"middle\">Stonegate</text><rect class=\"cf-tile cf-b0\" x=\"14\" y=\"178\" width=\"12\" height=\"12\" rx=\"2\"/><text class=\"cf-tick\" x=\"30\" y=\"188\">under 6</text><rect class=\"cf-tile cf-b1\" x=\"87\" y=\"178\" width=\"12\" height=\"12\" rx=\"2\"/><text class=\"cf-tick\" x=\"103\" y=\"188\">6+</text><rect class=\"cf-tile cf-b2\" x=\"160\" y=\"178\" width=\"12\" height=\"12\" rx=\"2\"/><text class=\"cf-tick\" x=\"176\" y=\"188\">9+</text><rect class=\"cf-tile cf-b3\" x=\"233\" y=\"178\" width=\"12\" height=\"12\" rx=\"2\"/><text class=\"cf-tick\" x=\"249\" y=\"188\">12+</text></svg>"
+     },
+     "sources": [
+      {
+       "id": "wilke-geospatial",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 15, \"Visualizing geospatial data.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/geospatial-data.html"
+      }
+     ],
+     "moral": "Equal squares give each region one voice, not its size.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-d-0019",
+   "serial": 19,
+   "date": "2026-12-27",
+   "difficulty": 7,
+   "capstone": true,
+   "level": "capstone",
+   "parts": [
+    {
+     "id": "cf-d-0019a",
+     "qid": "hs-010",
+     "kind": "choice",
+     "type": "honest-scales",
+     "style": "spot-the-flaw",
+     "label": "Honest Scales",
+     "lead": "The figure",
+     "prompt": "Tufte's lie factor is the size of an effect shown in a graphic divided by its size in the data. This chart's bars start at 40.",
+     "ask": "What is the chart's lie factor?",
+     "choices": [
+      "9: the bars grow by 200 percent while the orders grow by about 22 percent.",
+      "1: the numbers are accurate, so the chart is.",
+      "3: the Year 2 bar is drawn 3 times as tall.",
+      "1.22: the ratio of 55 to 45."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "From the axis at 40, the bars are drawn 5 and 15 units tall: a rise of 200 percent, 3 times the height. The orders rose from 45 to 55, about 22 percent, a ratio of 1.22. Dividing the effect drawn by the effect in the data gives a lie factor of 9. Tufte treats a lie factor far from 1 as a distortion.",
+     "chart": {
+      "title": "Orders per day",
+      "words": "Year 1 averaged 45 orders a day and Year 2 averaged 55, on an axis from 40 to 60.",
+      "svg": "<svg class=\"cf-chart\" viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Orders per day\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><text class=\"cf-tick\" x=\"38\" y=\"174\" text-anchor=\"end\">40</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"130.5\" y2=\"130.5\"/><text class=\"cf-tick\" x=\"38\" y=\"134.5\" text-anchor=\"end\">45</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"91\" y2=\"91\"/><text class=\"cf-tick\" x=\"38\" y=\"95\" text-anchor=\"end\">50</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"51.5\" y2=\"51.5\"/><text class=\"cf-tick\" x=\"38\" y=\"55.5\" text-anchor=\"end\">55</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"12\" y2=\"12\"/><text class=\"cf-tick\" x=\"38\" y=\"16\" text-anchor=\"end\">60</text><line class=\"cf-axis\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><rect class=\"cf-bar\" x=\"82\" y=\"130.5\" width=\"56\" height=\"39.5\"/><text class=\"cf-label\" x=\"110\" y=\"186\" text-anchor=\"middle\">Year 1</text><rect class=\"cf-bar cf-hi\" x=\"214\" y=\"51.5\" width=\"56\" height=\"118.5\"/><text class=\"cf-label\" x=\"242\" y=\"186\" text-anchor=\"middle\">Year 2</text></svg>"
+     },
+     "sources": [
+      {
+       "id": "tufte-vdqi",
+       "citation": "Tufte, E. R. The Visual Display of Quantitative Information, 2nd ed., chapter \"Graphical Integrity.\" Graphics Press, 2001.",
+       "url": "https://www.edwardtufte.com/book/the-visual-display-of-quantitative-information/"
+      }
+     ],
+     "moral": "Compare the change drawn with the change in the data.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0019b",
+     "qid": "rc-010",
+     "kind": "choice",
+     "type": "right-chart",
+     "style": "spot-the-flaw",
+     "label": "Right Chart",
+     "lead": "The figure",
+     "prompt": "A chart stacks five product lines in each year's bar, for ten years. The report asks readers to see how the third product, in the middle of each stack, changed.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "Middle pieces of a stack have no common baseline, so their changes are hard to read; show that product on its own, or side by side.",
+      "Nothing; stacked bars show every part and the total.",
+      "Use more colors so the middle product stands out.",
+      "Turn each year's bar into a pie chart."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "In a stacked bar, only the bottom piece sits on the axis. Every piece above it starts wherever the one below ends, so its length can't be compared by eye across years. Wilke does not recommend long sequences of stacked bars for this reason, and suggests showing each part separately when the parts themselves matter.",
+     "sources": [
+      {
+       "id": "wilke-proportions",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 10, \"Visualizing proportions.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/visualizing-proportions.html"
+      }
+     ],
+     "moral": "Only the bottom of a stack stands on the axis.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0019c",
+     "qid": "rt-016",
+     "kind": "choice",
+     "type": "read-the-table",
+     "style": "spot-the-flaw",
+     "label": "Read the Table",
+     "lead": "The paper",
+     "prompt": "Table 5 shows patients seen and median waits at two clinics. Clinic A's median wait was 12 minutes shorter than Clinic B's. The two clinics saw similar numbers of patients. The table does not show why the waits differed.",
+     "ask": "Which sentence does the table not support?",
+     "choices": [
+      "The table does not show why the waits differed.",
+      "The two clinics saw similar numbers of patients.",
+      "Nothing here goes beyond the evidence.",
+      "Clinic A's median wait was 12 minutes shorter than Clinic B's."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Every sentence holds: 30 minus 18 is 12, and 410 and 395 patients differ by only 15. The last sentence is careful, not flawed: the table shows a difference, not its cause. Chiu and colleagues list claiming more than the design can show as a common form of spin, and this passage avoids it.",
+     "table": {
+      "caption": "Table 5. Patients seen and median wait, one month",
+      "columns": [
+       "Clinic",
+       "Patients",
+       "Median wait (minutes)"
+      ],
+      "rows": [
+       [
+        "A",
+        "410",
+        "18"
+       ],
+       [
+        "B",
+        "395",
+        "30"
+       ]
+      ],
+      "words": "Clinic A saw 410 patients with a median wait of 18 minutes; Clinic B saw 395 with a median wait of 30 minutes."
+     },
+     "sources": [
+      {
+       "id": "chiu-2017-spin",
+       "citation": "Chiu, K., Grundy, Q., and Bero, L. \"'Spin' in published biomedical literature: A methodological systematic review.\" PLoS Biology 15(9): e2002173, 2017.",
+       "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173"
+      },
+      {
+       "id": "corpus-abstracts",
+       "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+      }
+     ],
+     "moral": "Sometimes the table and the text agree.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-d-0020",
+   "serial": 20,
+   "date": "2026-12-28",
+   "difficulty": 1,
+   "capstone": false,
+   "level": 1,
+   "parts": [
+    {
+     "id": "cf-d-0020a",
+     "qid": "un-007",
+     "kind": "choice",
+     "type": "uncertainty",
+     "style": "spot-the-flaw",
+     "label": "Uncertainty",
+     "lead": "The figure",
+     "prompt": "A report shows the difference between two teaching methods' mean scores: 3 points, with a 95 percent confidence interval reaching 4 points either way. The report concludes that the new method is significantly better.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "The conclusion holds because the interval is wider than the difference.",
+      "The conclusion holds because most of the interval is above zero.",
+      "Nothing; a positive difference is always significant.",
+      "The interval runs from -1 to 7 and includes zero, so at the 95 percent level the data are consistent with no difference at all."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Wilke recommends judging a difference by the confidence interval for the difference itself. This one runs from 3 minus 4, which is -1, to 3 plus 4, which is 7. Because it includes 0, no difference at all is among the values the data are consistent with, so the data don't show the new method is better at the 95 percent level.",
+     "sources": [
+      {
+       "id": "wilke-uncertainty",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 16, \"Visualizing uncertainty.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/visualizing-uncertainty.html"
+      }
+     ],
+     "moral": "If the interval includes zero, so might the truth.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0020b",
+     "qid": "dr-015",
+     "kind": "choice",
+     "type": "design-for-reader",
+     "style": "assumption-check",
+     "label": "Design for the Reader",
+     "lead": "Common belief",
+     "prompt": "A legend box is always clearer than labeling each line directly on the chart.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "Yes, as long as the legend is large.",
+      "Yes. Legends are the standard, so they are always clearer.",
+      "No. Lines should be told apart by thickness only.",
+      "No. Labels next to the lines, as here, spare readers from matching colors to a legend, and help readers who can't tell the colors apart."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Wilke recommends labeling directly rather than relying on a legend, especially as categories multiply. A label at the end of each line reads at a glance, and it means color isn't the only clue, which matters for the many readers with some color-vision deficiency.",
+     "chart": {
+      "title": "Sales by channel (thousands of dollars)",
+      "words": "Online sales were 40, 46, 52 and 61 thousand dollars in the four quarters; in-store sales were 80, 74, 70 and 65. Each line is labeled at its end. The axis runs from 0 to 100.",
+      "svg": "<svg class=\"cf-chart\" viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Sales by channel (thousands of dollars)\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><text class=\"cf-tick\" x=\"38\" y=\"174\" text-anchor=\"end\">0</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"130.5\" y2=\"130.5\"/><text class=\"cf-tick\" x=\"38\" y=\"134.5\" text-anchor=\"end\">25</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"91\" y2=\"91\"/><text class=\"cf-tick\" x=\"38\" y=\"95\" text-anchor=\"end\">50</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"51.5\" y2=\"51.5\"/><text class=\"cf-tick\" x=\"38\" y=\"55.5\" text-anchor=\"end\">75</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"12\" y2=\"12\"/><text class=\"cf-tick\" x=\"38\" y=\"16\" text-anchor=\"end\">100</text><line class=\"cf-axis\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><text class=\"cf-label\" x=\"58\" y=\"186\" text-anchor=\"middle\">Q1</text><text class=\"cf-label\" x=\"136.7\" y=\"186\" text-anchor=\"middle\">Q2</text><text class=\"cf-label\" x=\"215.3\" y=\"186\" text-anchor=\"middle\">Q3</text><text class=\"cf-label\" x=\"294\" y=\"186\" text-anchor=\"middle\">Q4</text><polyline class=\"cf-line cf-s0\" points=\"58,106.8 136.7,97.3 215.3,87.8 294,73.6\"/><circle class=\"cf-pt cf-s0\" cx=\"58\" cy=\"106.8\" r=\"3\"/><circle class=\"cf-pt cf-s0\" cx=\"136.7\" cy=\"97.3\" r=\"3\"/><circle class=\"cf-pt cf-s0\" cx=\"215.3\" cy=\"87.8\" r=\"3\"/><circle class=\"cf-pt cf-s0\" cx=\"294\" cy=\"73.6\" r=\"3\"/><text class=\"cf-key cf-s0\" x=\"58\" y=\"98.8\" text-anchor=\"start\">Online</text><polyline class=\"cf-line cf-s1\" points=\"58,43.6 136.7,53.1 215.3,59.4 294,67.3\"/><circle class=\"cf-pt cf-s1\" cx=\"58\" cy=\"43.6\" r=\"3\"/><circle class=\"cf-pt cf-s1\" cx=\"136.7\" cy=\"53.1\" r=\"3\"/><circle class=\"cf-pt cf-s1\" cx=\"215.3\" cy=\"59.4\" r=\"3\"/><circle class=\"cf-pt cf-s1\" cx=\"294\" cy=\"67.3\" r=\"3\"/><text class=\"cf-key cf-s1\" x=\"58\" y=\"35.6\" text-anchor=\"start\">In store</text></svg>"
+     },
+     "sources": [
+      {
+       "id": "wilke-color",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 19, \"Common pitfalls of color use.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/color-pitfalls.html"
+      }
+     ],
+     "moral": "Put the label where the eye already is.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0020c",
+     "qid": "mr-006",
+     "kind": "choice",
+     "type": "maps-and-rates",
+     "style": "spot-the-flaw",
+     "label": "Maps and Rates",
+     "lead": "The figure",
+     "prompt": "A news story says City A has 8 times as many bike thefts as Town B. City A has 400,000 residents; Town B has 25,000.",
+     "ask": "What does the story leave out?",
+     "choices": [
+      "That City A's count must be wrong.",
+      "Nothing; 8 times as many thefts means 8 times the risk.",
+      "That the bars should start at 150.",
+      "The size of each place: per 1,000 residents, Town B's rate of 6 is twice City A's 3."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "The counts are right: 1,200 is 8 times 150. But the CDC's guide to epidemiology explains that rates put a count in the perspective of the population's size, which is what lets places of different sizes be compared. City A's 1,200 thefts among 400,000 residents is 3 per 1,000; Town B's 150 among 25,000 is 6 per 1,000.",
+     "chart": {
+      "title": "Bike thefts last year",
+      "words": "City A had 1,200 bike thefts and Town B had 150, on an axis from 0 to 1,400.",
+      "svg": "<svg class=\"cf-chart\" viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Bike thefts last year\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><text class=\"cf-tick\" x=\"38\" y=\"174\" text-anchor=\"end\">0</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"124.9\" y2=\"124.9\"/><text class=\"cf-tick\" x=\"38\" y=\"128.9\" text-anchor=\"end\">400</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"79.7\" y2=\"79.7\"/><text class=\"cf-tick\" x=\"38\" y=\"83.7\" text-anchor=\"end\">800</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"34.6\" y2=\"34.6\"/><text class=\"cf-tick\" x=\"38\" y=\"38.6\" text-anchor=\"end\">1,200</text><line class=\"cf-axis\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><rect class=\"cf-bar\" x=\"82\" y=\"34.6\" width=\"56\" height=\"135.4\"/><text class=\"cf-label\" x=\"110\" y=\"186\" text-anchor=\"middle\">City A</text><rect class=\"cf-bar\" x=\"214\" y=\"153.1\" width=\"56\" height=\"16.9\"/><text class=\"cf-label\" x=\"242\" y=\"186\" text-anchor=\"middle\">Town B</text></svg>"
+     },
+     "sources": [
+      {
+       "id": "cdc-epi-rates",
+       "citation": "Centers for Disease Control and Prevention. Principles of Epidemiology in Public Health Practice, 3rd ed., Lesson 3, \"Measures of Risk,\" Section 1, \"Frequency Measures.\" 2012.",
+       "url": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section1.html"
+      }
+     ],
+     "moral": "Compare places by rate, not by count.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-d-0021",
+   "serial": 21,
+   "date": "2026-12-29",
+   "difficulty": 2,
+   "capstone": false,
+   "level": 2,
+   "parts": [
+    {
+     "id": "cf-d-0021a",
+     "qid": "hs-011",
+     "kind": "choice",
+     "type": "honest-scales",
+     "style": "spot-the-flaw",
+     "label": "Honest Scales",
+     "lead": "The figure",
+     "prompt": "An infographic shows two cities' populations as squares: Eastport, 1 million people, and Westbury, 4 million. Westbury's square has twice the side of Eastport's.",
+     "ask": "Is the picture honest?",
+     "choices": [
+      "Yes: twice the side gives 4 times the area for 4 times the people, a lie factor of 1. Bars would still be easier to compare.",
+      "No: Westbury's side should be 4 times as long.",
+      "Yes, and squares are always easier to read than bars.",
+      "No: twice the side shows only twice the people."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "Readers judge a square by its area. Doubling the side multiplies the area by 4, which matches 4 times the people, so the lie factor is 1. Making the side 4 times as long would give 16 times the area. Even an honest area chart is harder to read than bars: Wilke notes that people judge areas less accurately than lengths.",
+     "chart": {
+      "title": "Population (millions)",
+      "words": "Eastport has 1 million people and Westbury 4 million. Each square's area grows with the population.",
+      "svg": "<svg class=\"cf-chart\" viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Population (millions)\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"cf-axis\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><rect class=\"cf-bar\" x=\"80.3\" y=\"110.6\" width=\"59.4\" height=\"59.4\"/><text class=\"cf-label\" x=\"110\" y=\"186\" text-anchor=\"middle\">Eastport</text><rect class=\"cf-bar\" x=\"182.6\" y=\"51.2\" width=\"118.8\" height=\"118.8\"/><text class=\"cf-label\" x=\"242\" y=\"186\" text-anchor=\"middle\">Westbury</text></svg>"
+     },
+     "sources": [
+      {
+       "id": "tufte-vdqi",
+       "citation": "Tufte, E. R. The Visual Display of Quantitative Information, 2nd ed., chapter \"Graphical Integrity.\" Graphics Press, 2001.",
+       "url": "https://www.edwardtufte.com/book/the-visual-display-of-quantitative-information/"
+      },
+      {
+       "id": "wilke-proportional-ink",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 17, \"The principle of proportional ink.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/proportional-ink.html"
+      }
+     ],
+     "moral": "Scale the area, not the side.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0021b",
+     "qid": "rc-011",
+     "kind": "choice",
+     "type": "right-chart",
+     "style": "spot-the-flaw",
+     "label": "Right Chart",
+     "lead": "The figure",
+     "prompt": "Two groups have the same mean, 6, and a bar graph draws them as two equal bars. Here are the data as dots, with each group's mean as a short line.",
+     "ask": "What do the equal bars hide?",
+     "choices": [
+      "Group A has fewer people than Group B.",
+      "Nothing; equal means show the groups are alike.",
+      "No one in Group A scored near 6: its scores form two clusters, around 2.5 and 9.5.",
+      "Group B's mean is higher than Group A's."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Both groups average 6, so their bars match exactly: the ratio of the means is 1. But Group A is two clusters, averaging 2.5 and 9.5, with nobody near its own mean. Weissgerber and colleagues show this case, a mean that hides two distinct groups, as a reason to plot the data, not just the summary.",
+     "chart": {
+      "title": "Scores (each dot is one person)",
+      "words": "Group A: 2, 2.5, 3, 9, 9.5 and 10. Group B: 5.5, 6, 6, 6.5, 5.5 and 6.5. The axis runs from 0 to 12.",
+      "svg": "<svg class=\"cf-chart\" viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Scores (each dot is one person)\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><text class=\"cf-tick\" x=\"38\" y=\"174\" text-anchor=\"end\">0</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"117.3\" y2=\"117.3\"/><text class=\"cf-tick\" x=\"38\" y=\"121.3\" text-anchor=\"end\">4</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"64.7\" y2=\"64.7\"/><text class=\"cf-tick\" x=\"38\" y=\"68.7\" text-anchor=\"end\">8</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"12\" y2=\"12\"/><text class=\"cf-tick\" x=\"38\" y=\"16\" text-anchor=\"end\">12</text><line class=\"cf-axis\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><circle class=\"cf-dot\" cx=\"87.5\" cy=\"143.7\" r=\"3.5\"/><circle class=\"cf-dot\" cx=\"96.5\" cy=\"137.1\" r=\"3.5\"/><circle class=\"cf-dot\" cx=\"105.5\" cy=\"130.5\" r=\"3.5\"/><circle class=\"cf-dot\" cx=\"114.5\" cy=\"51.5\" r=\"3.5\"/><circle class=\"cf-dot\" cx=\"123.5\" cy=\"44.9\" r=\"3.5\"/><circle class=\"cf-dot\" cx=\"132.5\" cy=\"38.3\" r=\"3.5\"/><line class=\"cf-mean\" x1=\"74\" x2=\"146\" y1=\"91\" y2=\"91\"/><text class=\"cf-label\" x=\"110\" y=\"186\" text-anchor=\"middle\">Group A</text><circle class=\"cf-dot\" cx=\"219.5\" cy=\"97.6\" r=\"3.5\"/><circle class=\"cf-dot\" cx=\"228.5\" cy=\"91\" r=\"3.5\"/><circle class=\"cf-dot\" cx=\"237.5\" cy=\"91\" r=\"3.5\"/><circle class=\"cf-dot\" cx=\"246.5\" cy=\"84.4\" r=\"3.5\"/><circle class=\"cf-dot\" cx=\"255.5\" cy=\"97.6\" r=\"3.5\"/><circle class=\"cf-dot\" cx=\"264.5\" cy=\"84.4\" r=\"3.5\"/><line class=\"cf-mean\" x1=\"206\" x2=\"278\" y1=\"91\" y2=\"91\"/><text class=\"cf-label\" x=\"242\" y=\"186\" text-anchor=\"middle\">Group B</text></svg>"
+     },
+     "sources": [
+      {
+       "id": "weissgerber-2015-graphs",
+       "citation": "Weissgerber, T. L., Milic, N. M., Winham, S. J., and Garovic, V. D. \"Beyond Bar and Line Graphs: Time for a New Data Presentation Paradigm.\" PLoS Biology 13(4): e1002128, 2015.",
+       "url": "https://doi.org/10.1371/journal.pbio.1002128"
+      }
+     ],
+     "moral": "A mean can sit where no one is.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0021c",
+     "qid": "rt-017",
+     "kind": "choice",
+     "type": "read-the-table",
+     "style": "spot-the-flaw",
+     "label": "Read the Table",
+     "lead": "The paper",
+     "prompt": "Table 6 shows test scores for students who chose to attend tutoring and students who did not. Tutored students averaged 8 points higher. Tutoring raised scores by 8 points. Fewer students chose tutoring than not.",
+     "ask": "Which sentence goes beyond the evidence?",
+     "choices": [
+      "Nothing here goes beyond the evidence.",
+      "Fewer students chose tutoring than not.",
+      "Tutored students averaged 8 points higher.",
+      "Tutoring raised scores by 8 points."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "The table supports a difference of 8 points (78 against 70) and that 60 is fewer than 140. But students chose tutoring themselves, and those who choose extra help may differ in motivation or preparation, so the table can't show that tutoring caused the gap. Chiu and colleagues name claiming cause from a design that can't show it as a common form of spin.",
+     "table": {
+      "caption": "Table 6. Mean test score by tutoring",
+      "columns": [
+       "Group",
+       "Students",
+       "Mean score"
+      ],
+      "rows": [
+       [
+        "Tutored",
+        "60",
+        "78"
+       ],
+       [
+        "Not tutored",
+        "140",
+        "70"
+       ]
+      ],
+      "words": "60 students chose tutoring and averaged 78; 140 did not and averaged 70."
+     },
+     "sources": [
+      {
+       "id": "chiu-2017-spin",
+       "citation": "Chiu, K., Grundy, Q., and Bero, L. \"'Spin' in published biomedical literature: A methodological systematic review.\" PLoS Biology 15(9): e2002173, 2017.",
+       "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173"
+      }
+     ],
+     "moral": "A gap between groups who chose is not an effect.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-d-0022",
+   "serial": 22,
+   "date": "2026-12-30",
+   "difficulty": 3,
+   "capstone": false,
+   "level": 3,
+   "parts": [
+    {
+     "id": "cf-d-0022a",
+     "qid": "un-008",
+     "kind": "choice",
+     "type": "uncertainty",
+     "style": "scene",
+     "label": "Uncertainty",
+     "lead": "The situation",
+     "prompt": "A survey's 95 percent confidence interval is too wide for your report, and you want one half as wide.",
+     "ask": "What is the most sensible response?",
+     "choices": [
+      "Survey about 4 times as many people: the interval shrinks with the square root of the sample size, and 2 squared is 4.",
+      "Drop the most extreme answers until the interval is narrow enough.",
+      "Survey twice as many people.",
+      "Report the standard error instead, since it is shorter."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "The standard error is the standard deviation divided by the square root of the sample size, and a 95 percent interval is about 2 standard errors either way. To halve the interval, the square root of the sample size must double, so the sample must grow 4 times. Reporting the standard error in its place only hides the uncertainty, and dropping data distorts it.",
+     "sources": [
+      {
+       "id": "weissgerber-2015-graphs",
+       "citation": "Weissgerber, T. L., Milic, N. M., Winham, S. J., and Garovic, V. D. \"Beyond Bar and Line Graphs: Time for a New Data Presentation Paradigm.\" PLoS Biology 13(4): e1002128, 2015.",
+       "url": "https://doi.org/10.1371/journal.pbio.1002128"
+      },
+      {
+       "id": "wilke-uncertainty",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 16, \"Visualizing uncertainty.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/visualizing-uncertainty.html"
+      }
+     ],
+     "moral": "Halving the uncertainty takes four times the data.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0022b",
+     "qid": "mr-007",
+     "kind": "choice",
+     "type": "maps-and-rates",
+     "style": "spot-the-flaw",
+     "label": "Maps and Rates",
+     "lead": "The figure",
+     "prompt": "An election map colors each county by the party that won it. Most of the map's area is one color, so a reader concludes that party won most of the votes.",
+     "ask": "What is the main flaw, or the best next step?",
+     "choices": [
+      "The reader should count the counties of each color instead.",
+      "Nothing; the color covering most of the map won most votes.",
+      "The map shows land, not voters: a few small, crowded counties can hold more votes than many large, empty ones.",
+      "The map needs more colors to be accurate."
+     ],
+     "answer": 2,
+     "maxAttempts": 2,
+     "researchShows": "Wilke notes that on a shaded map, large regions draw the eye as large amounts, even when the amount has nothing to do with area. A county's size says nothing about how many people voted there. Counting counties has the same problem: a county of a few thousand voters counts the same as a county of a million.",
+     "sources": [
+      {
+       "id": "wilke-geospatial",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 15, \"Visualizing geospatial data.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/geospatial-data.html"
+      }
+     ],
+     "moral": "Land doesn't vote.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0022c",
+     "qid": "hs-012",
+     "kind": "choice",
+     "type": "honest-scales",
+     "style": "assumption-check",
+     "label": "Honest Scales",
+     "lead": "Common belief",
+     "prompt": "Two charts placed side by side for comparison can each use their own axis range, as long as each axis is labeled.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No. Panels meant to be compared should share the same axis range; if they can't, the caption must say so, because readers compare heights across panels.",
+      "Yes, and each panel should zoom in as far as its own data allow.",
+      "Yes. Labels on each axis are enough.",
+      "No. Charts should never be placed side by side."
+     ],
+     "answer": 0,
+     "maxAttempts": 2,
+     "researchShows": "Wilke's advice for multi-panel figures is that small multiples should use the same axis ranges and scaling in every panel. Readers compare bar heights or line slopes across panels at a glance, and different ranges make equal values look different. If the panels truly can't share a range, the caption must point it out.",
+     "sources": [
+      {
+       "id": "wilke-multi-panel",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 21, \"Multi-panel figures.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/multi-panel-figures.html"
+      }
+     ],
+     "moral": "Panels to be compared share one scale.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-d-0023",
+   "serial": 23,
+   "date": "2026-12-31",
+   "difficulty": 4,
+   "capstone": false,
+   "level": 4,
+   "parts": [
+    {
+     "id": "cf-d-0023a",
+     "qid": "rt-018",
+     "kind": "choice",
+     "type": "read-the-table",
+     "style": "spot-the-flaw",
+     "label": "Read the Table",
+     "lead": "The paper",
+     "prompt": "We surveyed 200 employees about their commute. Half of them, 100 people, drive alone. A quarter, 50 people, take the bus. Another 30 percent walk or cycle.",
+     "ask": "One detail cannot be right. Which sentence holds it?",
+     "choices": [
+      "A quarter, 50 people, take the bus.",
+      "Nothing here goes beyond the evidence.",
+      "Half of them, 100 people, drive alone.",
+      "Another 30 percent walk or cycle."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Driving and the bus account for 150 of the 200 people, leaving only 50, which is 25 percent. So 30 percent can't walk or cycle: the shares would add up to more than everyone surveyed. The Corpus guide to abstracts asks for numbers a reader can check, and these can be checked against each other.",
+     "sources": [
+      {
+       "id": "corpus-abstracts",
+       "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+       "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+      }
+     ],
+     "moral": "The parts can't add up to more than the whole.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0023b",
+     "qid": "un-009",
+     "kind": "choice",
+     "type": "uncertainty",
+     "style": "spot-the-flaw",
+     "label": "Uncertainty",
+     "lead": "The figure",
+     "prompt": "A chart shows a mean of 50 with standard-error bars reaching 3 either way. A reader wants the 95 percent confidence interval.",
+     "ask": "About where does the 95 percent interval run?",
+     "choices": [
+      "From 47 to 53, the ends of the error bar.",
+      "From 50 to 56, since intervals only go up.",
+      "From 41 to 59, three standard errors either way.",
+      "From about 44 to 56: a 95 percent interval reaches about 2 standard errors either way."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "Wilke notes that a 95 percent confidence interval is about 2 standard errors either side of the estimate. Two times 3 is 6, so the interval runs from about 44 to 56. Reading the ends of standard-error bars as the 95 percent interval makes an estimate look about twice as precise as it is.",
+     "chart": {
+      "title": "Mean with standard-error bars",
+      "words": "The mean is 50, with an error bar reaching 3 either way. The axis runs from 0 to 60.",
+      "svg": "<svg class=\"cf-chart\" viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Mean with standard-error bars\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><text class=\"cf-tick\" x=\"38\" y=\"174\" text-anchor=\"end\">0</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"117.3\" y2=\"117.3\"/><text class=\"cf-tick\" x=\"38\" y=\"121.3\" text-anchor=\"end\">20</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"64.7\" y2=\"64.7\"/><text class=\"cf-tick\" x=\"38\" y=\"68.7\" text-anchor=\"end\">40</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"12\" y2=\"12\"/><text class=\"cf-tick\" x=\"38\" y=\"16\" text-anchor=\"end\">60</text><line class=\"cf-axis\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><rect class=\"cf-bar\" x=\"148\" y=\"38.3\" width=\"56\" height=\"131.7\"/><path class=\"cf-err\" d=\"M176 30.4V46.2M170 30.4h12M170 46.2h12\"/><text class=\"cf-label\" x=\"176\" y=\"186\" text-anchor=\"middle\">Mean score</text></svg>"
+     },
+     "sources": [
+      {
+       "id": "wilke-uncertainty",
+       "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 16, \"Visualizing uncertainty.\" O'Reilly Media, 2019.",
+       "url": "https://clauswilke.com/dataviz/visualizing-uncertainty.html"
+      }
+     ],
+     "moral": "A standard-error bar is about half a 95 percent interval.",
+     "review": "reviewed"
+    },
+    {
+     "id": "cf-d-0023c",
+     "qid": "mr-008",
+     "kind": "choice",
+     "type": "maps-and-rates",
+     "style": "assumption-check",
+     "label": "Maps and Rates",
+     "lead": "Common belief",
+     "prompt": "Region North reports 45 cases per 100,000 people, and Region South reports 0.6 cases per 1,000. North's rate is higher, because 45 is far bigger than 0.6.",
+     "ask": "Which statement matches what the research or standard says?",
+     "choices": [
+      "No. They can't be compared at all.",
+      "No. They are the same rate.",
+      "Yes. 45 is larger than 0.6.",
+      "No. Put both per 100,000: South's 0.6 per 1,000 is 60 per 100,000, higher than North's 45."
+     ],
+     "answer": 3,
+     "maxAttempts": 2,
+     "researchShows": "The CDC's guide to epidemiology writes a rate as a count over a population, times a power of ten: per 1,000, per 100,000, or another base. To compare, use one base. Since 100,000 is 100 times 1,000, South's 0.6 per 1,000 is 60 per 100,000, which is higher than North's 45.",
+     "sources": [
+      {
+       "id": "cdc-epi-rates",
+       "citation": "Centers for Disease Control and Prevention. Principles of Epidemiology in Public Health Practice, 3rd ed., Lesson 3, \"Measures of Risk,\" Section 1, \"Frequency Measures.\" 2012.",
+       "url": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section1.html"
+      }
+     ],
+     "moral": "Put rates on the same base before you compare.",
+     "review": "reviewed"
+    }
+   ],
+   "puzzleVersion": 1
   }
  ],
  "unlimited": [
@@ -3989,6 +5046,1099 @@ window.CHARTFABLES_BANK = {
     }
    ],
    "moral": "Short error bars can mean more data, not tighter data.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-dr-013",
+   "serial": 47,
+   "concept": "design-for-reader",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "dr-013",
+   "kind": "choice",
+   "type": "design-for-reader",
+   "style": "spot-the-flaw",
+   "label": "Design for the Reader",
+   "lead": "The figure",
+   "prompt": "A line chart shows sales in ten regions, each line in its own color, with a legend of ten color swatches beside the chart. The report's point is that one region fell behind.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "Nothing; every region deserves its own color.",
+    "Add a second legend so readers can check the colors twice.",
+    "Use brighter colors so the ten are easier to tell apart.",
+    "Ten colors are too many to match to a legend; gray out the other regions, color the one that matters, and label lines directly."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "Wilke finds that color works for about three to five categories; at eight to ten or more, readers can no longer match colors to categories reliably. He recommends labeling directly instead, and using color to highlight the one thing the figure is about.",
+   "sources": [
+    {
+     "id": "wilke-color",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 19, \"Common pitfalls of color use.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/color-pitfalls.html"
+    }
+   ],
+   "moral": "Color the point, gray the rest.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-dr-014",
+   "serial": 48,
+   "concept": "design-for-reader",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "dr-014",
+   "kind": "choice",
+   "type": "design-for-reader",
+   "style": "assumption-check",
+   "label": "Design for the Reader",
+   "lead": "Common belief",
+   "prompt": "A neutral figure title, such as \"Sales by region\", is always better than a title that states the figure's main point.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes. A title should only list what the axes show.",
+    "No. Figures don't need titles if they have axis labels.",
+    "No. A title can be a short sentence that makes a clear point, which tells readers what to look for.",
+    "Yes. Stating the point in the title is biased."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "Wilke's guidance on titles and captions: every figure needs a title, and a title can be a short sentence making a clear assertion, such as \"Sales fell in the North while every other region grew.\" Readers then know what the figure is meant to show, and can check it against the data.",
+   "sources": [
+    {
+     "id": "wilke-titles",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 22, \"Titles, captions, and tables.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/figure-titles-captions.html"
+    }
+   ],
+   "moral": "Let the title say what the figure shows.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-dr-015",
+   "serial": 49,
+   "concept": "design-for-reader",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "dr-015",
+   "kind": "choice",
+   "type": "design-for-reader",
+   "style": "assumption-check",
+   "label": "Design for the Reader",
+   "lead": "Common belief",
+   "prompt": "A legend box is always clearer than labeling each line directly on the chart.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes, as long as the legend is large.",
+    "Yes. Legends are the standard, so they are always clearer.",
+    "No. Lines should be told apart by thickness only.",
+    "No. Labels next to the lines, as here, spare readers from matching colors to a legend, and help readers who can't tell the colors apart."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "Wilke recommends labeling directly rather than relying on a legend, especially as categories multiply. A label at the end of each line reads at a glance, and it means color isn't the only clue, which matters for the many readers with some color-vision deficiency.",
+   "chart": {
+    "title": "Sales by channel (thousands of dollars)",
+    "words": "Online sales were 40, 46, 52 and 61 thousand dollars in the four quarters; in-store sales were 80, 74, 70 and 65. Each line is labeled at its end. The axis runs from 0 to 100.",
+    "svg": "<svg class=\"cf-chart\" viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Sales by channel (thousands of dollars)\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><text class=\"cf-tick\" x=\"38\" y=\"174\" text-anchor=\"end\">0</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"130.5\" y2=\"130.5\"/><text class=\"cf-tick\" x=\"38\" y=\"134.5\" text-anchor=\"end\">25</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"91\" y2=\"91\"/><text class=\"cf-tick\" x=\"38\" y=\"95\" text-anchor=\"end\">50</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"51.5\" y2=\"51.5\"/><text class=\"cf-tick\" x=\"38\" y=\"55.5\" text-anchor=\"end\">75</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"12\" y2=\"12\"/><text class=\"cf-tick\" x=\"38\" y=\"16\" text-anchor=\"end\">100</text><line class=\"cf-axis\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><text class=\"cf-label\" x=\"58\" y=\"186\" text-anchor=\"middle\">Q1</text><text class=\"cf-label\" x=\"136.7\" y=\"186\" text-anchor=\"middle\">Q2</text><text class=\"cf-label\" x=\"215.3\" y=\"186\" text-anchor=\"middle\">Q3</text><text class=\"cf-label\" x=\"294\" y=\"186\" text-anchor=\"middle\">Q4</text><polyline class=\"cf-line cf-s0\" points=\"58,106.8 136.7,97.3 215.3,87.8 294,73.6\"/><circle class=\"cf-pt cf-s0\" cx=\"58\" cy=\"106.8\" r=\"3\"/><circle class=\"cf-pt cf-s0\" cx=\"136.7\" cy=\"97.3\" r=\"3\"/><circle class=\"cf-pt cf-s0\" cx=\"215.3\" cy=\"87.8\" r=\"3\"/><circle class=\"cf-pt cf-s0\" cx=\"294\" cy=\"73.6\" r=\"3\"/><text class=\"cf-key cf-s0\" x=\"58\" y=\"98.8\" text-anchor=\"start\">Online</text><polyline class=\"cf-line cf-s1\" points=\"58,43.6 136.7,53.1 215.3,59.4 294,67.3\"/><circle class=\"cf-pt cf-s1\" cx=\"58\" cy=\"43.6\" r=\"3\"/><circle class=\"cf-pt cf-s1\" cx=\"136.7\" cy=\"53.1\" r=\"3\"/><circle class=\"cf-pt cf-s1\" cx=\"215.3\" cy=\"59.4\" r=\"3\"/><circle class=\"cf-pt cf-s1\" cx=\"294\" cy=\"67.3\" r=\"3\"/><text class=\"cf-key cf-s1\" x=\"58\" y=\"35.6\" text-anchor=\"start\">In store</text></svg>"
+   },
+   "sources": [
+    {
+     "id": "wilke-color",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 19, \"Common pitfalls of color use.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/color-pitfalls.html"
+    }
+   ],
+   "moral": "Put the label where the eye already is.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-hs-008",
+   "serial": 50,
+   "concept": "honest-scales",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "hs-008",
+   "kind": "choice",
+   "type": "honest-scales",
+   "style": "spot-the-flaw",
+   "label": "Honest Scales",
+   "lead": "The figure",
+   "prompt": "A company's report shows its share price over four months as a line with the area under it shaded, on an axis from 110 to 130.",
+   "ask": "What is the problem?",
+   "choices": [
+    "The shading starts at 110, so April's shaded height is 8.5 times January's for a price only 1.13 times as high; drop the shading or start the axis at zero.",
+    "The line should be replaced with a pie chart.",
+    "Nothing; a line chart may start wherever the data are.",
+    "The axis should start at 120, to show the April rise."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "A line alone may zoom in, but shading turns the line into an area, and an area stands for an amount. Wilke notes that filling under a line is only valid if the axis starts at zero. Here April's shaded height is 17 units against January's 2, 8.5 times as much, while 127 is 1.13 times 112.",
+   "chart": {
+    "title": "Share price (dollars)",
+    "words": "The price was 112 dollars in January, 118 in February, 121 in March and 127 in April, shaded down to an axis that starts at 110.",
+    "svg": "<svg class=\"cf-chart\" viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Share price (dollars)\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><text class=\"cf-tick\" x=\"38\" y=\"174\" text-anchor=\"end\">110</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"130.5\" y2=\"130.5\"/><text class=\"cf-tick\" x=\"38\" y=\"134.5\" text-anchor=\"end\">115</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"91\" y2=\"91\"/><text class=\"cf-tick\" x=\"38\" y=\"95\" text-anchor=\"end\">120</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"51.5\" y2=\"51.5\"/><text class=\"cf-tick\" x=\"38\" y=\"55.5\" text-anchor=\"end\">125</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"12\" y2=\"12\"/><text class=\"cf-tick\" x=\"38\" y=\"16\" text-anchor=\"end\">130</text><line class=\"cf-axis\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><text class=\"cf-label\" x=\"58\" y=\"186\" text-anchor=\"middle\">Jan</text><text class=\"cf-label\" x=\"136.7\" y=\"186\" text-anchor=\"middle\">Feb</text><text class=\"cf-label\" x=\"215.3\" y=\"186\" text-anchor=\"middle\">Mar</text><text class=\"cf-label\" x=\"294\" y=\"186\" text-anchor=\"middle\">Apr</text><polygon class=\"cf-area\" points=\"58,170 58,154.2 136.7,106.8 215.3,83.1 294,35.7 294,170\"/><polyline class=\"cf-line cf-s0\" points=\"58,154.2 136.7,106.8 215.3,83.1 294,35.7\"/><circle class=\"cf-pt cf-s0\" cx=\"58\" cy=\"154.2\" r=\"3\"/><circle class=\"cf-pt cf-s0\" cx=\"136.7\" cy=\"106.8\" r=\"3\"/><circle class=\"cf-pt cf-s0\" cx=\"215.3\" cy=\"83.1\" r=\"3\"/><circle class=\"cf-pt cf-s0\" cx=\"294\" cy=\"35.7\" r=\"3\"/></svg>"
+   },
+   "sources": [
+    {
+     "id": "wilke-time-series",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 13, \"Visualizing time series and other functions of an independent variable.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/time-series.html"
+    },
+    {
+     "id": "wilke-proportional-ink",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 17, \"The principle of proportional ink.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/proportional-ink.html"
+    }
+   ],
+   "moral": "Shade an area, and it needs zero like a bar.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-hs-009",
+   "serial": 51,
+   "concept": "honest-scales",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "hs-009",
+   "kind": "choice",
+   "type": "honest-scales",
+   "style": "scene",
+   "label": "Honest Scales",
+   "lead": "The situation",
+   "prompt": "Customer satisfaction rose from 96 percent last year to 98 percent this year. Your manager wants the change to be easy to see, and suggests bars on an axis starting at 94.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Use dots on the zoomed axis, as here: a dot shows its value by position, not length. Bars from 94 would be 2 and 4 units tall, doubling a two-point rise.",
+    "Use a 3D bar chart from 94, to add depth.",
+    "Use bars from 94, since the change matters more than the scale.",
+    "Use a pie chart for each year."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "Wilke says bars must start at zero, and that dots are the choice when an axis shouldn't. A dot shows its value by where it sits, so an axis from 94 is honest for dots. Bars from 94 would be 2 and 4 units tall, so this year's would be drawn 2 times as tall for a rise from 96 to 98.",
+   "chart": {
+    "title": "Customers satisfied (percent)",
+    "words": "Last year 96 percent, this year 98 percent, drawn as dots on an axis from 94 to 100.",
+    "svg": "<svg class=\"cf-chart\" viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Customers satisfied (percent)\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><text class=\"cf-tick\" x=\"38\" y=\"174\" text-anchor=\"end\">94</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"117.3\" y2=\"117.3\"/><text class=\"cf-tick\" x=\"38\" y=\"121.3\" text-anchor=\"end\">96</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"64.7\" y2=\"64.7\"/><text class=\"cf-tick\" x=\"38\" y=\"68.7\" text-anchor=\"end\">98</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"12\" y2=\"12\"/><text class=\"cf-tick\" x=\"38\" y=\"16\" text-anchor=\"end\">100</text><line class=\"cf-axis\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><circle class=\"cf-dot\" cx=\"110\" cy=\"117.3\" r=\"3.5\"/><text class=\"cf-label\" x=\"110\" y=\"186\" text-anchor=\"middle\">Last year</text><circle class=\"cf-dot\" cx=\"242\" cy=\"64.7\" r=\"3.5\"/><text class=\"cf-label\" x=\"242\" y=\"186\" text-anchor=\"middle\">This year</text></svg>"
+   },
+   "sources": [
+    {
+     "id": "wilke-amounts",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 6, \"Visualizing amounts.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/visualizing-amounts.html"
+    },
+    {
+     "id": "wilke-proportional-ink",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 17, \"The principle of proportional ink.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/proportional-ink.html"
+    }
+   ],
+   "moral": "To zoom in, switch from bars to dots.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-hs-010",
+   "serial": 52,
+   "concept": "honest-scales",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "hs-010",
+   "kind": "choice",
+   "type": "honest-scales",
+   "style": "spot-the-flaw",
+   "label": "Honest Scales",
+   "lead": "The figure",
+   "prompt": "Tufte's lie factor is the size of an effect shown in a graphic divided by its size in the data. This chart's bars start at 40.",
+   "ask": "What is the chart's lie factor?",
+   "choices": [
+    "9: the bars grow by 200 percent while the orders grow by about 22 percent.",
+    "1: the numbers are accurate, so the chart is.",
+    "3: the Year 2 bar is drawn 3 times as tall.",
+    "1.22: the ratio of 55 to 45."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "From the axis at 40, the bars are drawn 5 and 15 units tall: a rise of 200 percent, 3 times the height. The orders rose from 45 to 55, about 22 percent, a ratio of 1.22. Dividing the effect drawn by the effect in the data gives a lie factor of 9. Tufte treats a lie factor far from 1 as a distortion.",
+   "chart": {
+    "title": "Orders per day",
+    "words": "Year 1 averaged 45 orders a day and Year 2 averaged 55, on an axis from 40 to 60.",
+    "svg": "<svg class=\"cf-chart\" viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Orders per day\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><text class=\"cf-tick\" x=\"38\" y=\"174\" text-anchor=\"end\">40</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"130.5\" y2=\"130.5\"/><text class=\"cf-tick\" x=\"38\" y=\"134.5\" text-anchor=\"end\">45</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"91\" y2=\"91\"/><text class=\"cf-tick\" x=\"38\" y=\"95\" text-anchor=\"end\">50</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"51.5\" y2=\"51.5\"/><text class=\"cf-tick\" x=\"38\" y=\"55.5\" text-anchor=\"end\">55</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"12\" y2=\"12\"/><text class=\"cf-tick\" x=\"38\" y=\"16\" text-anchor=\"end\">60</text><line class=\"cf-axis\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><rect class=\"cf-bar\" x=\"82\" y=\"130.5\" width=\"56\" height=\"39.5\"/><text class=\"cf-label\" x=\"110\" y=\"186\" text-anchor=\"middle\">Year 1</text><rect class=\"cf-bar cf-hi\" x=\"214\" y=\"51.5\" width=\"56\" height=\"118.5\"/><text class=\"cf-label\" x=\"242\" y=\"186\" text-anchor=\"middle\">Year 2</text></svg>"
+   },
+   "sources": [
+    {
+     "id": "tufte-vdqi",
+     "citation": "Tufte, E. R. The Visual Display of Quantitative Information, 2nd ed., chapter \"Graphical Integrity.\" Graphics Press, 2001.",
+     "url": "https://www.edwardtufte.com/book/the-visual-display-of-quantitative-information/"
+    }
+   ],
+   "moral": "Compare the change drawn with the change in the data.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-hs-011",
+   "serial": 53,
+   "concept": "honest-scales",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "hs-011",
+   "kind": "choice",
+   "type": "honest-scales",
+   "style": "spot-the-flaw",
+   "label": "Honest Scales",
+   "lead": "The figure",
+   "prompt": "An infographic shows two cities' populations as squares: Eastport, 1 million people, and Westbury, 4 million. Westbury's square has twice the side of Eastport's.",
+   "ask": "Is the picture honest?",
+   "choices": [
+    "Yes: twice the side gives 4 times the area for 4 times the people, a lie factor of 1. Bars would still be easier to compare.",
+    "No: Westbury's side should be 4 times as long.",
+    "Yes, and squares are always easier to read than bars.",
+    "No: twice the side shows only twice the people."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "Readers judge a square by its area. Doubling the side multiplies the area by 4, which matches 4 times the people, so the lie factor is 1. Making the side 4 times as long would give 16 times the area. Even an honest area chart is harder to read than bars: Wilke notes that people judge areas less accurately than lengths.",
+   "chart": {
+    "title": "Population (millions)",
+    "words": "Eastport has 1 million people and Westbury 4 million. Each square's area grows with the population.",
+    "svg": "<svg class=\"cf-chart\" viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Population (millions)\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"cf-axis\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><rect class=\"cf-bar\" x=\"80.3\" y=\"110.6\" width=\"59.4\" height=\"59.4\"/><text class=\"cf-label\" x=\"110\" y=\"186\" text-anchor=\"middle\">Eastport</text><rect class=\"cf-bar\" x=\"182.6\" y=\"51.2\" width=\"118.8\" height=\"118.8\"/><text class=\"cf-label\" x=\"242\" y=\"186\" text-anchor=\"middle\">Westbury</text></svg>"
+   },
+   "sources": [
+    {
+     "id": "tufte-vdqi",
+     "citation": "Tufte, E. R. The Visual Display of Quantitative Information, 2nd ed., chapter \"Graphical Integrity.\" Graphics Press, 2001.",
+     "url": "https://www.edwardtufte.com/book/the-visual-display-of-quantitative-information/"
+    },
+    {
+     "id": "wilke-proportional-ink",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 17, \"The principle of proportional ink.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/proportional-ink.html"
+    }
+   ],
+   "moral": "Scale the area, not the side.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-hs-012",
+   "serial": 54,
+   "concept": "honest-scales",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "hs-012",
+   "kind": "choice",
+   "type": "honest-scales",
+   "style": "assumption-check",
+   "label": "Honest Scales",
+   "lead": "Common belief",
+   "prompt": "Two charts placed side by side for comparison can each use their own axis range, as long as each axis is labeled.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No. Panels meant to be compared should share the same axis range; if they can't, the caption must say so, because readers compare heights across panels.",
+    "Yes, and each panel should zoom in as far as its own data allow.",
+    "Yes. Labels on each axis are enough.",
+    "No. Charts should never be placed side by side."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "Wilke's advice for multi-panel figures is that small multiples should use the same axis ranges and scaling in every panel. Readers compare bar heights or line slopes across panels at a glance, and different ranges make equal values look different. If the panels truly can't share a range, the caption must point it out.",
+   "sources": [
+    {
+     "id": "wilke-multi-panel",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 21, \"Multi-panel figures.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/multi-panel-figures.html"
+    }
+   ],
+   "moral": "Panels to be compared share one scale.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-mr-004",
+   "serial": 55,
+   "concept": "maps-and-rates",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "mr-004",
+   "kind": "choice",
+   "type": "maps-and-rates",
+   "style": "assumption-check",
+   "label": "Maps and Rates",
+   "lead": "Common belief",
+   "prompt": "A map with a smooth, continuous color scale is always easier to read than one with a few color steps.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "Yes. A smooth scale shows every difference.",
+    "Yes, especially with a rainbow of colors.",
+    "No. Maps should use only two colors.",
+    "No. A few steps, about four to six, are often easier to read, and a smooth scale can let one extreme region wash out the differences among the rest."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "Wilke finds binned color scales, with about four to six steps, easier to read than continuous ones, because readers can match each shade to the legend. On a continuous scale, a single extreme region can stretch the scale so far that every other region looks the same.",
+   "sources": [
+    {
+     "id": "wilke-geospatial",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 15, \"Visualizing geospatial data.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/geospatial-data.html"
+    }
+   ],
+   "moral": "A few clear steps beat a smooth blur.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-mr-005",
+   "serial": 56,
+   "concept": "maps-and-rates",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "mr-005",
+   "kind": "choice",
+   "type": "maps-and-rates",
+   "style": "spot-the-flaw",
+   "label": "Maps and Rates",
+   "lead": "The figure",
+   "prompt": "This map gives every district the same size square, whatever its real area, and shades it by flu cases per 1,000 residents.",
+   "ask": "What does the equal-square layout fix, and what doesn't it?",
+   "choices": [
+    "It fixes everything: rates on equal squares make a perfect map.",
+    "It hides which district has the highest rate.",
+    "It shows each district's population by its size.",
+    "Big districts no longer dominate by sheer area, but the map still doesn't show how many people live in each district."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "Wilke describes this layout, sometimes called a cartogram heatmap: each region gets an equal square, so a huge, empty district can't fill the map just by its area. It gives every region equal visual weight, but it doesn't correct for population: Lakeside, darkest at 14 per 1,000, could be a small district or a large one.",
+   "chart": {
+    "title": "Flu cases per 1,000 residents",
+    "words": "Cases per 1,000 residents: Lakeside 14, Hilltop 9, Millbrook 7, Pinecrest 6, Riverbend 8 and Stonegate 5. Darker means a higher rate.",
+    "svg": "<svg class=\"cf-chart\" viewBox=\"0 0 320 198\" role=\"img\" aria-label=\"Flu cases per 1,000 residents\" xmlns=\"http://www.w3.org/2000/svg\"><rect class=\"cf-tile cf-b3\" x=\"42\" y=\"8\" width=\"76\" height=\"76\" rx=\"4\"/><text class=\"cf-tile-label cf-lb3\" x=\"80\" y=\"50\" text-anchor=\"middle\">Lakeside</text><rect class=\"cf-tile cf-b2\" x=\"122\" y=\"8\" width=\"76\" height=\"76\" rx=\"4\"/><text class=\"cf-tile-label cf-lb2\" x=\"160\" y=\"50\" text-anchor=\"middle\">Hilltop</text><rect class=\"cf-tile cf-b1\" x=\"202\" y=\"8\" width=\"76\" height=\"76\" rx=\"4\"/><text class=\"cf-tile-label cf-lb1\" x=\"240\" y=\"50\" text-anchor=\"middle\">Millbrook</text><rect class=\"cf-tile cf-b1\" x=\"42\" y=\"88\" width=\"76\" height=\"76\" rx=\"4\"/><text class=\"cf-tile-label cf-lb1\" x=\"80\" y=\"130\" text-anchor=\"middle\">Pinecrest</text><rect class=\"cf-tile cf-b1\" x=\"122\" y=\"88\" width=\"76\" height=\"76\" rx=\"4\"/><text class=\"cf-tile-label cf-lb1\" x=\"160\" y=\"130\" text-anchor=\"middle\">Riverbend</text><rect class=\"cf-tile cf-b0\" x=\"202\" y=\"88\" width=\"76\" height=\"76\" rx=\"4\"/><text class=\"cf-tile-label cf-lb0\" x=\"240\" y=\"130\" text-anchor=\"middle\">Stonegate</text><rect class=\"cf-tile cf-b0\" x=\"14\" y=\"178\" width=\"12\" height=\"12\" rx=\"2\"/><text class=\"cf-tick\" x=\"30\" y=\"188\">under 6</text><rect class=\"cf-tile cf-b1\" x=\"87\" y=\"178\" width=\"12\" height=\"12\" rx=\"2\"/><text class=\"cf-tick\" x=\"103\" y=\"188\">6+</text><rect class=\"cf-tile cf-b2\" x=\"160\" y=\"178\" width=\"12\" height=\"12\" rx=\"2\"/><text class=\"cf-tick\" x=\"176\" y=\"188\">9+</text><rect class=\"cf-tile cf-b3\" x=\"233\" y=\"178\" width=\"12\" height=\"12\" rx=\"2\"/><text class=\"cf-tick\" x=\"249\" y=\"188\">12+</text></svg>"
+   },
+   "sources": [
+    {
+     "id": "wilke-geospatial",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 15, \"Visualizing geospatial data.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/geospatial-data.html"
+    }
+   ],
+   "moral": "Equal squares give each region one voice, not its size.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-mr-006",
+   "serial": 57,
+   "concept": "maps-and-rates",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "mr-006",
+   "kind": "choice",
+   "type": "maps-and-rates",
+   "style": "spot-the-flaw",
+   "label": "Maps and Rates",
+   "lead": "The figure",
+   "prompt": "A news story says City A has 8 times as many bike thefts as Town B. City A has 400,000 residents; Town B has 25,000.",
+   "ask": "What does the story leave out?",
+   "choices": [
+    "That City A's count must be wrong.",
+    "Nothing; 8 times as many thefts means 8 times the risk.",
+    "That the bars should start at 150.",
+    "The size of each place: per 1,000 residents, Town B's rate of 6 is twice City A's 3."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "The counts are right: 1,200 is 8 times 150. But the CDC's guide to epidemiology explains that rates put a count in the perspective of the population's size, which is what lets places of different sizes be compared. City A's 1,200 thefts among 400,000 residents is 3 per 1,000; Town B's 150 among 25,000 is 6 per 1,000.",
+   "chart": {
+    "title": "Bike thefts last year",
+    "words": "City A had 1,200 bike thefts and Town B had 150, on an axis from 0 to 1,400.",
+    "svg": "<svg class=\"cf-chart\" viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Bike thefts last year\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><text class=\"cf-tick\" x=\"38\" y=\"174\" text-anchor=\"end\">0</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"124.9\" y2=\"124.9\"/><text class=\"cf-tick\" x=\"38\" y=\"128.9\" text-anchor=\"end\">400</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"79.7\" y2=\"79.7\"/><text class=\"cf-tick\" x=\"38\" y=\"83.7\" text-anchor=\"end\">800</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"34.6\" y2=\"34.6\"/><text class=\"cf-tick\" x=\"38\" y=\"38.6\" text-anchor=\"end\">1,200</text><line class=\"cf-axis\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><rect class=\"cf-bar\" x=\"82\" y=\"34.6\" width=\"56\" height=\"135.4\"/><text class=\"cf-label\" x=\"110\" y=\"186\" text-anchor=\"middle\">City A</text><rect class=\"cf-bar\" x=\"214\" y=\"153.1\" width=\"56\" height=\"16.9\"/><text class=\"cf-label\" x=\"242\" y=\"186\" text-anchor=\"middle\">Town B</text></svg>"
+   },
+   "sources": [
+    {
+     "id": "cdc-epi-rates",
+     "citation": "Centers for Disease Control and Prevention. Principles of Epidemiology in Public Health Practice, 3rd ed., Lesson 3, \"Measures of Risk,\" Section 1, \"Frequency Measures.\" 2012.",
+     "url": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section1.html"
+    }
+   ],
+   "moral": "Compare places by rate, not by count.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-mr-007",
+   "serial": 58,
+   "concept": "maps-and-rates",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "mr-007",
+   "kind": "choice",
+   "type": "maps-and-rates",
+   "style": "spot-the-flaw",
+   "label": "Maps and Rates",
+   "lead": "The figure",
+   "prompt": "An election map colors each county by the party that won it. Most of the map's area is one color, so a reader concludes that party won most of the votes.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "The reader should count the counties of each color instead.",
+    "Nothing; the color covering most of the map won most votes.",
+    "The map shows land, not voters: a few small, crowded counties can hold more votes than many large, empty ones.",
+    "The map needs more colors to be accurate."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "Wilke notes that on a shaded map, large regions draw the eye as large amounts, even when the amount has nothing to do with area. A county's size says nothing about how many people voted there. Counting counties has the same problem: a county of a few thousand voters counts the same as a county of a million.",
+   "sources": [
+    {
+     "id": "wilke-geospatial",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 15, \"Visualizing geospatial data.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/geospatial-data.html"
+    }
+   ],
+   "moral": "Land doesn't vote.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-mr-008",
+   "serial": 59,
+   "concept": "maps-and-rates",
+   "level": 1,
+   "difficulty": 1,
+   "qid": "mr-008",
+   "kind": "choice",
+   "type": "maps-and-rates",
+   "style": "assumption-check",
+   "label": "Maps and Rates",
+   "lead": "Common belief",
+   "prompt": "Region North reports 45 cases per 100,000 people, and Region South reports 0.6 cases per 1,000. North's rate is higher, because 45 is far bigger than 0.6.",
+   "ask": "Which statement matches what the research or standard says?",
+   "choices": [
+    "No. They can't be compared at all.",
+    "No. They are the same rate.",
+    "Yes. 45 is larger than 0.6.",
+    "No. Put both per 100,000: South's 0.6 per 1,000 is 60 per 100,000, higher than North's 45."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "The CDC's guide to epidemiology writes a rate as a count over a population, times a power of ten: per 1,000, per 100,000, or another base. To compare, use one base. Since 100,000 is 100 times 1,000, South's 0.6 per 1,000 is 60 per 100,000, which is higher than North's 45.",
+   "sources": [
+    {
+     "id": "cdc-epi-rates",
+     "citation": "Centers for Disease Control and Prevention. Principles of Epidemiology in Public Health Practice, 3rd ed., Lesson 3, \"Measures of Risk,\" Section 1, \"Frequency Measures.\" 2012.",
+     "url": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section1.html"
+    }
+   ],
+   "moral": "Put rates on the same base before you compare.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-rc-008",
+   "serial": 60,
+   "concept": "right-chart",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "rc-008",
+   "kind": "choice",
+   "type": "right-chart",
+   "style": "spot-the-flaw",
+   "label": "Right Chart",
+   "lead": "The figure",
+   "prompt": "A paper shows each group of five measurements as a violin plot: a smooth, symmetric shape that is wide where values are common and narrow where they are rare.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "Nothing; violins show more detail than points.",
+    "Five points are too few to estimate a smooth shape; show the five points themselves.",
+    "Show each group as a pie chart instead.",
+    "Replace the violins with bars of the means."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "A violin's outline is estimated from the data, and with very few points the estimate mostly reflects the smoothing method, not the data. Wilke advises checking that each group has enough points before using violins, and plotting sparse data as the raw points. Weissgerber and colleagues make the same case for small samples: show every value.",
+   "sources": [
+    {
+     "id": "wilke-distributions",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 9, \"Visualizing many distributions at once.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/boxplots-violins.html"
+    },
+    {
+     "id": "weissgerber-2015-graphs",
+     "citation": "Weissgerber, T. L., Milic, N. M., Winham, S. J., and Garovic, V. D. \"Beyond Bar and Line Graphs: Time for a New Data Presentation Paradigm.\" PLoS Biology 13(4): e1002128, 2015.",
+     "url": "https://doi.org/10.1371/journal.pbio.1002128"
+    }
+   ],
+   "moral": "A smooth shape needs enough points to be real.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-rc-009",
+   "serial": 61,
+   "concept": "right-chart",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "rc-009",
+   "kind": "choice",
+   "type": "right-chart",
+   "style": "spot-the-flaw",
+   "label": "Right Chart",
+   "lead": "The figure",
+   "prompt": "A report shows the share of sales made online over five years as five pie charts in a row, and asks readers how the share changed. Here are the same numbers as a line.",
+   "ask": "Why does the line answer the report's question better than the pies?",
+   "choices": [
+    "Readers compare heights against one axis instead of angles in five separate circles, so the steady rise from 22 to 41 percent is plain.",
+    "Only because a line can fit more years on the page.",
+    "It doesn't; pie charts are the best way to show any shares.",
+    "Because pies can't show percentages."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "The question is about change over time, a rise of 19 points. Wilke notes that pie charts work for a single whole split into simple fractions, while comparing parts is easier with lengths on a common scale. Five pies make readers compare one slice's angle across five circles.",
+   "chart": {
+    "title": "Sales made online (percent)",
+    "words": "Online sales were 22 percent of all sales in 2021, 26 in 2022, 31 in 2023, 35 in 2024 and 41 in 2025, on an axis from 0 to 50.",
+    "svg": "<svg class=\"cf-chart\" viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Sales made online (percent)\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><text class=\"cf-tick\" x=\"38\" y=\"174\" text-anchor=\"end\">0</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"138.4\" y2=\"138.4\"/><text class=\"cf-tick\" x=\"38\" y=\"142.4\" text-anchor=\"end\">10</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"106.8\" y2=\"106.8\"/><text class=\"cf-tick\" x=\"38\" y=\"110.8\" text-anchor=\"end\">20</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"75.2\" y2=\"75.2\"/><text class=\"cf-tick\" x=\"38\" y=\"79.2\" text-anchor=\"end\">30</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"43.6\" y2=\"43.6\"/><text class=\"cf-tick\" x=\"38\" y=\"47.6\" text-anchor=\"end\">40</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"12\" y2=\"12\"/><text class=\"cf-tick\" x=\"38\" y=\"16\" text-anchor=\"end\">50</text><line class=\"cf-axis\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><text class=\"cf-label\" x=\"58\" y=\"186\" text-anchor=\"middle\">2021</text><text class=\"cf-label\" x=\"117\" y=\"186\" text-anchor=\"middle\">2022</text><text class=\"cf-label\" x=\"176\" y=\"186\" text-anchor=\"middle\">2023</text><text class=\"cf-label\" x=\"235\" y=\"186\" text-anchor=\"middle\">2024</text><text class=\"cf-label\" x=\"294\" y=\"186\" text-anchor=\"middle\">2025</text><polyline class=\"cf-line cf-s0\" points=\"58,100.5 117,87.8 176,72 235,59.4 294,40.4\"/><circle class=\"cf-pt cf-s0\" cx=\"58\" cy=\"100.5\" r=\"3\"/><circle class=\"cf-pt cf-s0\" cx=\"117\" cy=\"87.8\" r=\"3\"/><circle class=\"cf-pt cf-s0\" cx=\"176\" cy=\"72\" r=\"3\"/><circle class=\"cf-pt cf-s0\" cx=\"235\" cy=\"59.4\" r=\"3\"/><circle class=\"cf-pt cf-s0\" cx=\"294\" cy=\"40.4\" r=\"3\"/></svg>"
+   },
+   "sources": [
+    {
+     "id": "wilke-proportions",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 10, \"Visualizing proportions.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/visualizing-proportions.html"
+    }
+   ],
+   "moral": "Choose the chart for the question, not the data type.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-rc-010",
+   "serial": 62,
+   "concept": "right-chart",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "rc-010",
+   "kind": "choice",
+   "type": "right-chart",
+   "style": "spot-the-flaw",
+   "label": "Right Chart",
+   "lead": "The figure",
+   "prompt": "A chart stacks five product lines in each year's bar, for ten years. The report asks readers to see how the third product, in the middle of each stack, changed.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "Middle pieces of a stack have no common baseline, so their changes are hard to read; show that product on its own, or side by side.",
+    "Nothing; stacked bars show every part and the total.",
+    "Use more colors so the middle product stands out.",
+    "Turn each year's bar into a pie chart."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "In a stacked bar, only the bottom piece sits on the axis. Every piece above it starts wherever the one below ends, so its length can't be compared by eye across years. Wilke does not recommend long sequences of stacked bars for this reason, and suggests showing each part separately when the parts themselves matter.",
+   "sources": [
+    {
+     "id": "wilke-proportions",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 10, \"Visualizing proportions.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/visualizing-proportions.html"
+    }
+   ],
+   "moral": "Only the bottom of a stack stands on the axis.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-rc-011",
+   "serial": 63,
+   "concept": "right-chart",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "rc-011",
+   "kind": "choice",
+   "type": "right-chart",
+   "style": "spot-the-flaw",
+   "label": "Right Chart",
+   "lead": "The figure",
+   "prompt": "Two groups have the same mean, 6, and a bar graph draws them as two equal bars. Here are the data as dots, with each group's mean as a short line.",
+   "ask": "What do the equal bars hide?",
+   "choices": [
+    "Group A has fewer people than Group B.",
+    "Nothing; equal means show the groups are alike.",
+    "No one in Group A scored near 6: its scores form two clusters, around 2.5 and 9.5.",
+    "Group B's mean is higher than Group A's."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "Both groups average 6, so their bars match exactly: the ratio of the means is 1. But Group A is two clusters, averaging 2.5 and 9.5, with nobody near its own mean. Weissgerber and colleagues show this case, a mean that hides two distinct groups, as a reason to plot the data, not just the summary.",
+   "chart": {
+    "title": "Scores (each dot is one person)",
+    "words": "Group A: 2, 2.5, 3, 9, 9.5 and 10. Group B: 5.5, 6, 6, 6.5, 5.5 and 6.5. The axis runs from 0 to 12.",
+    "svg": "<svg class=\"cf-chart\" viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Scores (each dot is one person)\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><text class=\"cf-tick\" x=\"38\" y=\"174\" text-anchor=\"end\">0</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"117.3\" y2=\"117.3\"/><text class=\"cf-tick\" x=\"38\" y=\"121.3\" text-anchor=\"end\">4</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"64.7\" y2=\"64.7\"/><text class=\"cf-tick\" x=\"38\" y=\"68.7\" text-anchor=\"end\">8</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"12\" y2=\"12\"/><text class=\"cf-tick\" x=\"38\" y=\"16\" text-anchor=\"end\">12</text><line class=\"cf-axis\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><circle class=\"cf-dot\" cx=\"87.5\" cy=\"143.7\" r=\"3.5\"/><circle class=\"cf-dot\" cx=\"96.5\" cy=\"137.1\" r=\"3.5\"/><circle class=\"cf-dot\" cx=\"105.5\" cy=\"130.5\" r=\"3.5\"/><circle class=\"cf-dot\" cx=\"114.5\" cy=\"51.5\" r=\"3.5\"/><circle class=\"cf-dot\" cx=\"123.5\" cy=\"44.9\" r=\"3.5\"/><circle class=\"cf-dot\" cx=\"132.5\" cy=\"38.3\" r=\"3.5\"/><line class=\"cf-mean\" x1=\"74\" x2=\"146\" y1=\"91\" y2=\"91\"/><text class=\"cf-label\" x=\"110\" y=\"186\" text-anchor=\"middle\">Group A</text><circle class=\"cf-dot\" cx=\"219.5\" cy=\"97.6\" r=\"3.5\"/><circle class=\"cf-dot\" cx=\"228.5\" cy=\"91\" r=\"3.5\"/><circle class=\"cf-dot\" cx=\"237.5\" cy=\"91\" r=\"3.5\"/><circle class=\"cf-dot\" cx=\"246.5\" cy=\"84.4\" r=\"3.5\"/><circle class=\"cf-dot\" cx=\"255.5\" cy=\"97.6\" r=\"3.5\"/><circle class=\"cf-dot\" cx=\"264.5\" cy=\"84.4\" r=\"3.5\"/><line class=\"cf-mean\" x1=\"206\" x2=\"278\" y1=\"91\" y2=\"91\"/><text class=\"cf-label\" x=\"242\" y=\"186\" text-anchor=\"middle\">Group B</text></svg>"
+   },
+   "sources": [
+    {
+     "id": "weissgerber-2015-graphs",
+     "citation": "Weissgerber, T. L., Milic, N. M., Winham, S. J., and Garovic, V. D. \"Beyond Bar and Line Graphs: Time for a New Data Presentation Paradigm.\" PLoS Biology 13(4): e1002128, 2015.",
+     "url": "https://doi.org/10.1371/journal.pbio.1002128"
+    }
+   ],
+   "moral": "A mean can sit where no one is.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-rt-014",
+   "serial": 64,
+   "concept": "read-the-table",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "rt-014",
+   "kind": "choice",
+   "type": "read-the-table",
+   "style": "spot-the-flaw",
+   "label": "Read the Table",
+   "lead": "The paper",
+   "prompt": "Table 3 shows units made and defects found at two plants in one quarter. Plant North made four times as many units as Plant South. Plant North had the higher defect rate. Plant South had fewer defects.",
+   "ask": "Which sentence does the table not support?",
+   "choices": [
+    "Plant North made four times as many units as Plant South.",
+    "Plant South had fewer defects.",
+    "Plant North had the higher defect rate.",
+    "Nothing here goes beyond the evidence."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "Plant North had more defects, 90 against 40, but it also made 4 times as many units (20,000 against 5,000). Per 1,000 units, North's rate is 4.5 and South's is 8, so South's rate is higher. The Corpus guide to abstracts asks for results stated in numbers a reader can check, which is how this one is caught.",
+   "table": {
+    "caption": "Table 3. Units made and defects found, one quarter",
+    "columns": [
+     "Plant",
+     "Units",
+     "Defects"
+    ],
+    "rows": [
+     [
+      "North",
+      "20,000",
+      "90"
+     ],
+     [
+      "South",
+      "5,000",
+      "40"
+     ]
+    ],
+    "words": "Plant North made 20,000 units with 90 defects; Plant South made 5,000 units with 40 defects."
+   },
+   "sources": [
+    {
+     "id": "corpus-abstracts",
+     "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+    }
+   ],
+   "moral": "More defects can still be a lower rate.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-rt-015",
+   "serial": 65,
+   "concept": "read-the-table",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "rt-015",
+   "kind": "choice",
+   "type": "read-the-table",
+   "style": "spot-the-flaw",
+   "label": "Read the Table",
+   "lead": "The paper",
+   "prompt": "Table 4 shows staff in three departments, 150 people in all. Engineering is half of all staff. Support is a fifth of staff. Sales is more than a third of staff.",
+   "ask": "Which sentence does the table not support?",
+   "choices": [
+    "Engineering is half of all staff.",
+    "Sales is more than a third of staff.",
+    "Support is a fifth of staff.",
+    "Nothing here goes beyond the evidence."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The three departments add up to 150. Engineering's 75 is 50 percent, half; Support's 30 is 20 percent, a fifth. Sales' 45 is 30 percent, less than a third. The Corpus guide to abstracts asks that summary words match numbers a reader can check.",
+   "table": {
+    "caption": "Table 4. Staff by department",
+    "columns": [
+     "Department",
+     "Staff"
+    ],
+    "rows": [
+     [
+      "Sales",
+      "45"
+     ],
+     [
+      "Support",
+      "30"
+     ],
+     [
+      "Engineering",
+      "75"
+     ]
+    ],
+    "words": "Sales has 45 staff, Support 30 and Engineering 75."
+   },
+   "sources": [
+    {
+     "id": "corpus-abstracts",
+     "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+    }
+   ],
+   "moral": "Turn each fraction word back into a number.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-rt-016",
+   "serial": 66,
+   "concept": "read-the-table",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "rt-016",
+   "kind": "choice",
+   "type": "read-the-table",
+   "style": "spot-the-flaw",
+   "label": "Read the Table",
+   "lead": "The paper",
+   "prompt": "Table 5 shows patients seen and median waits at two clinics. Clinic A's median wait was 12 minutes shorter than Clinic B's. The two clinics saw similar numbers of patients. The table does not show why the waits differed.",
+   "ask": "Which sentence does the table not support?",
+   "choices": [
+    "The table does not show why the waits differed.",
+    "The two clinics saw similar numbers of patients.",
+    "Nothing here goes beyond the evidence.",
+    "Clinic A's median wait was 12 minutes shorter than Clinic B's."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "Every sentence holds: 30 minus 18 is 12, and 410 and 395 patients differ by only 15. The last sentence is careful, not flawed: the table shows a difference, not its cause. Chiu and colleagues list claiming more than the design can show as a common form of spin, and this passage avoids it.",
+   "table": {
+    "caption": "Table 5. Patients seen and median wait, one month",
+    "columns": [
+     "Clinic",
+     "Patients",
+     "Median wait (minutes)"
+    ],
+    "rows": [
+     [
+      "A",
+      "410",
+      "18"
+     ],
+     [
+      "B",
+      "395",
+      "30"
+     ]
+    ],
+    "words": "Clinic A saw 410 patients with a median wait of 18 minutes; Clinic B saw 395 with a median wait of 30 minutes."
+   },
+   "sources": [
+    {
+     "id": "chiu-2017-spin",
+     "citation": "Chiu, K., Grundy, Q., and Bero, L. \"'Spin' in published biomedical literature: A methodological systematic review.\" PLoS Biology 15(9): e2002173, 2017.",
+     "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173"
+    },
+    {
+     "id": "corpus-abstracts",
+     "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+    }
+   ],
+   "moral": "Sometimes the table and the text agree.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-rt-017",
+   "serial": 67,
+   "concept": "read-the-table",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "rt-017",
+   "kind": "choice",
+   "type": "read-the-table",
+   "style": "spot-the-flaw",
+   "label": "Read the Table",
+   "lead": "The paper",
+   "prompt": "Table 6 shows test scores for students who chose to attend tutoring and students who did not. Tutored students averaged 8 points higher. Tutoring raised scores by 8 points. Fewer students chose tutoring than not.",
+   "ask": "Which sentence goes beyond the evidence?",
+   "choices": [
+    "Nothing here goes beyond the evidence.",
+    "Fewer students chose tutoring than not.",
+    "Tutored students averaged 8 points higher.",
+    "Tutoring raised scores by 8 points."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "The table supports a difference of 8 points (78 against 70) and that 60 is fewer than 140. But students chose tutoring themselves, and those who choose extra help may differ in motivation or preparation, so the table can't show that tutoring caused the gap. Chiu and colleagues name claiming cause from a design that can't show it as a common form of spin.",
+   "table": {
+    "caption": "Table 6. Mean test score by tutoring",
+    "columns": [
+     "Group",
+     "Students",
+     "Mean score"
+    ],
+    "rows": [
+     [
+      "Tutored",
+      "60",
+      "78"
+     ],
+     [
+      "Not tutored",
+      "140",
+      "70"
+     ]
+    ],
+    "words": "60 students chose tutoring and averaged 78; 140 did not and averaged 70."
+   },
+   "sources": [
+    {
+     "id": "chiu-2017-spin",
+     "citation": "Chiu, K., Grundy, Q., and Bero, L. \"'Spin' in published biomedical literature: A methodological systematic review.\" PLoS Biology 15(9): e2002173, 2017.",
+     "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173"
+    }
+   ],
+   "moral": "A gap between groups who chose is not an effect.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-rt-018",
+   "serial": 68,
+   "concept": "read-the-table",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "rt-018",
+   "kind": "choice",
+   "type": "read-the-table",
+   "style": "spot-the-flaw",
+   "label": "Read the Table",
+   "lead": "The paper",
+   "prompt": "We surveyed 200 employees about their commute. Half of them, 100 people, drive alone. A quarter, 50 people, take the bus. Another 30 percent walk or cycle.",
+   "ask": "One detail cannot be right. Which sentence holds it?",
+   "choices": [
+    "A quarter, 50 people, take the bus.",
+    "Nothing here goes beyond the evidence.",
+    "Half of them, 100 people, drive alone.",
+    "Another 30 percent walk or cycle."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "Driving and the bus account for 150 of the 200 people, leaving only 50, which is 25 percent. So 30 percent can't walk or cycle: the shares would add up to more than everyone surveyed. The Corpus guide to abstracts asks for numbers a reader can check, and these can be checked against each other.",
+   "sources": [
+    {
+     "id": "corpus-abstracts",
+     "citation": "Heroux, M. A. \"Titles and Abstracts That Work.\" Corpus, Collegeville, 2026.",
+     "url": "https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/"
+    }
+   ],
+   "moral": "The parts can't add up to more than the whole.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-un-005",
+   "serial": 69,
+   "concept": "uncertainty",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "un-005",
+   "kind": "choice",
+   "type": "uncertainty",
+   "style": "spot-the-flaw",
+   "label": "Uncertainty",
+   "lead": "The figure",
+   "prompt": "A chart shows how long callers waited on hold, as a mean with an error bar of one standard deviation either way. Most waits were short, a few were very long, and the lower end of the error bar reaches below zero minutes.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "Start the axis below zero so the whole bar fits.",
+    "Use standard-error bars instead, since they are shorter.",
+    "The waits are skewed by a few long ones, so a symmetric error bar misleads, even showing impossible negative waits; show the points or a box plot.",
+    "Nothing; a standard deviation always describes the data well."
+   ],
+   "answer": 2,
+   "maxAttempts": 2,
+   "researchShows": "A mean plus or minus a standard deviation draws the same distance above and below. Wilke warns that such symmetric error bars mislead when the data are skewed: here a few long waits stretch the bar so far that it reaches below zero, a wait no caller had. Showing the points, or a box plot, lets readers see the short typical waits and the long tail.",
+   "sources": [
+    {
+     "id": "wilke-distributions",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 9, \"Visualizing many distributions at once.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/boxplots-violins.html"
+    }
+   ],
+   "moral": "Skewed data need more than a symmetric bar.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-un-006",
+   "serial": 70,
+   "concept": "uncertainty",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "un-006",
+   "kind": "choice",
+   "type": "uncertainty",
+   "style": "spot-the-flaw",
+   "label": "Uncertainty",
+   "lead": "The figure",
+   "prompt": "Two groups' means are shown with standard-error bars. Group A has 4 people and Group B has 25, and both groups' data have a standard deviation of 10.",
+   "ask": "What does the difference in error bars show?",
+   "choices": [
+    "Group A's data are more than twice as spread out as Group B's.",
+    "Only the sample sizes: 10 divided by 2, the square root of 4, is 5, and 10 divided by 5 is 2. The data are equally spread out.",
+    "Nothing; error bars always show the spread of the data.",
+    "Group B's mean is more accurate because its bar is taller."
+   ],
+   "answer": 1,
+   "maxAttempts": 2,
+   "researchShows": "The standard error is the standard deviation divided by the square root of the sample size, so with the same spread, the smaller group gets the longer bar. Weissgerber and colleagues note that standard-error bars can mislead most when group sizes differ. The bars themselves are drawn honestly: Group B's is 1.13 times as tall as Group A's, as 34 is to 30.",
+   "chart": {
+    "title": "Mean with standard error",
+    "words": "Group A's mean is 30 with an error bar reaching 5 either way; Group B's is 34 with one reaching 2. The axis runs from 0 to 40.",
+    "svg": "<svg class=\"cf-chart\" viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Mean with standard error\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><text class=\"cf-tick\" x=\"38\" y=\"174\" text-anchor=\"end\">0</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"130.5\" y2=\"130.5\"/><text class=\"cf-tick\" x=\"38\" y=\"134.5\" text-anchor=\"end\">10</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"91\" y2=\"91\"/><text class=\"cf-tick\" x=\"38\" y=\"95\" text-anchor=\"end\">20</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"51.5\" y2=\"51.5\"/><text class=\"cf-tick\" x=\"38\" y=\"55.5\" text-anchor=\"end\">30</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"12\" y2=\"12\"/><text class=\"cf-tick\" x=\"38\" y=\"16\" text-anchor=\"end\">40</text><line class=\"cf-axis\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><rect class=\"cf-bar\" x=\"82\" y=\"51.5\" width=\"56\" height=\"118.5\"/><path class=\"cf-err\" d=\"M110 31.8V71.3M104 31.8h12M104 71.3h12\"/><text class=\"cf-label\" x=\"110\" y=\"186\" text-anchor=\"middle\">Group A</text><rect class=\"cf-bar\" x=\"214\" y=\"35.7\" width=\"56\" height=\"134.3\"/><path class=\"cf-err\" d=\"M242 27.8V43.6M236 27.8h12M236 43.6h12\"/><text class=\"cf-label\" x=\"242\" y=\"186\" text-anchor=\"middle\">Group B</text></svg>"
+   },
+   "sources": [
+    {
+     "id": "weissgerber-2015-graphs",
+     "citation": "Weissgerber, T. L., Milic, N. M., Winham, S. J., and Garovic, V. D. \"Beyond Bar and Line Graphs: Time for a New Data Presentation Paradigm.\" PLoS Biology 13(4): e1002128, 2015.",
+     "url": "https://doi.org/10.1371/journal.pbio.1002128"
+    },
+    {
+     "id": "wilke-uncertainty",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 16, \"Visualizing uncertainty.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/visualizing-uncertainty.html"
+    }
+   ],
+   "moral": "Standard errors shrink with sample size, not spread.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-un-007",
+   "serial": 71,
+   "concept": "uncertainty",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "un-007",
+   "kind": "choice",
+   "type": "uncertainty",
+   "style": "spot-the-flaw",
+   "label": "Uncertainty",
+   "lead": "The figure",
+   "prompt": "A report shows the difference between two teaching methods' mean scores: 3 points, with a 95 percent confidence interval reaching 4 points either way. The report concludes that the new method is significantly better.",
+   "ask": "What is the main flaw, or the best next step?",
+   "choices": [
+    "The conclusion holds because the interval is wider than the difference.",
+    "The conclusion holds because most of the interval is above zero.",
+    "Nothing; a positive difference is always significant.",
+    "The interval runs from -1 to 7 and includes zero, so at the 95 percent level the data are consistent with no difference at all."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "Wilke recommends judging a difference by the confidence interval for the difference itself. This one runs from 3 minus 4, which is -1, to 3 plus 4, which is 7. Because it includes 0, no difference at all is among the values the data are consistent with, so the data don't show the new method is better at the 95 percent level.",
+   "sources": [
+    {
+     "id": "wilke-uncertainty",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 16, \"Visualizing uncertainty.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/visualizing-uncertainty.html"
+    }
+   ],
+   "moral": "If the interval includes zero, so might the truth.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-un-008",
+   "serial": 72,
+   "concept": "uncertainty",
+   "level": 2,
+   "difficulty": 2,
+   "qid": "un-008",
+   "kind": "choice",
+   "type": "uncertainty",
+   "style": "scene",
+   "label": "Uncertainty",
+   "lead": "The situation",
+   "prompt": "A survey's 95 percent confidence interval is too wide for your report, and you want one half as wide.",
+   "ask": "What is the most sensible response?",
+   "choices": [
+    "Survey about 4 times as many people: the interval shrinks with the square root of the sample size, and 2 squared is 4.",
+    "Drop the most extreme answers until the interval is narrow enough.",
+    "Survey twice as many people.",
+    "Report the standard error instead, since it is shorter."
+   ],
+   "answer": 0,
+   "maxAttempts": 2,
+   "researchShows": "The standard error is the standard deviation divided by the square root of the sample size, and a 95 percent interval is about 2 standard errors either way. To halve the interval, the square root of the sample size must double, so the sample must grow 4 times. Reporting the standard error in its place only hides the uncertainty, and dropping data distorts it.",
+   "sources": [
+    {
+     "id": "weissgerber-2015-graphs",
+     "citation": "Weissgerber, T. L., Milic, N. M., Winham, S. J., and Garovic, V. D. \"Beyond Bar and Line Graphs: Time for a New Data Presentation Paradigm.\" PLoS Biology 13(4): e1002128, 2015.",
+     "url": "https://doi.org/10.1371/journal.pbio.1002128"
+    },
+    {
+     "id": "wilke-uncertainty",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 16, \"Visualizing uncertainty.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/visualizing-uncertainty.html"
+    }
+   ],
+   "moral": "Halving the uncertainty takes four times the data.",
+   "review": "reviewed",
+   "puzzleVersion": 1
+  },
+  {
+   "id": "cf-u-un-009",
+   "serial": 73,
+   "concept": "uncertainty",
+   "level": 3,
+   "difficulty": 3,
+   "qid": "un-009",
+   "kind": "choice",
+   "type": "uncertainty",
+   "style": "spot-the-flaw",
+   "label": "Uncertainty",
+   "lead": "The figure",
+   "prompt": "A chart shows a mean of 50 with standard-error bars reaching 3 either way. A reader wants the 95 percent confidence interval.",
+   "ask": "About where does the 95 percent interval run?",
+   "choices": [
+    "From 47 to 53, the ends of the error bar.",
+    "From 50 to 56, since intervals only go up.",
+    "From 41 to 59, three standard errors either way.",
+    "From about 44 to 56: a 95 percent interval reaches about 2 standard errors either way."
+   ],
+   "answer": 3,
+   "maxAttempts": 2,
+   "researchShows": "Wilke notes that a 95 percent confidence interval is about 2 standard errors either side of the estimate. Two times 3 is 6, so the interval runs from about 44 to 56. Reading the ends of standard-error bars as the 95 percent interval makes an estimate look about twice as precise as it is.",
+   "chart": {
+    "title": "Mean with standard-error bars",
+    "words": "The mean is 50, with an error bar reaching 3 either way. The axis runs from 0 to 60.",
+    "svg": "<svg class=\"cf-chart\" viewBox=\"0 0 320 200\" role=\"img\" aria-label=\"Mean with standard-error bars\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><text class=\"cf-tick\" x=\"38\" y=\"174\" text-anchor=\"end\">0</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"117.3\" y2=\"117.3\"/><text class=\"cf-tick\" x=\"38\" y=\"121.3\" text-anchor=\"end\">20</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"64.7\" y2=\"64.7\"/><text class=\"cf-tick\" x=\"38\" y=\"68.7\" text-anchor=\"end\">40</text><line class=\"cf-grid\" x1=\"44\" x2=\"308\" y1=\"12\" y2=\"12\"/><text class=\"cf-tick\" x=\"38\" y=\"16\" text-anchor=\"end\">60</text><line class=\"cf-axis\" x1=\"44\" x2=\"308\" y1=\"170\" y2=\"170\"/><rect class=\"cf-bar\" x=\"148\" y=\"38.3\" width=\"56\" height=\"131.7\"/><path class=\"cf-err\" d=\"M176 30.4V46.2M170 30.4h12M170 46.2h12\"/><text class=\"cf-label\" x=\"176\" y=\"186\" text-anchor=\"middle\">Mean score</text></svg>"
+   },
+   "sources": [
+    {
+     "id": "wilke-uncertainty",
+     "citation": "Wilke, C. O. Fundamentals of Data Visualization, chapter 16, \"Visualizing uncertainty.\" O'Reilly Media, 2019.",
+     "url": "https://clauswilke.com/dataviz/visualizing-uncertainty.html"
+    }
+   ],
+   "moral": "A standard-error bar is about half a 95 percent interval.",
    "review": "reviewed",
    "puzzleVersion": 1
   }

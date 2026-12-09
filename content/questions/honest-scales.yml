@@ -251,3 +251,194 @@
   moral: An honest chart can be undramatic.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 2 (2026-12-08): drafts for Mike's review.
+
+- id: hs-008
+  type: honest-scales
+  style: spot-the-flaw
+  prompt: >
+    A company's report shows its share price over four months as a line with the area under it
+    shaded, on an axis from 110 to 130.
+  chart:
+    kind: line
+    title: Share price (dollars)
+    labels: [Jan, Feb, Mar, Apr]
+    series:
+      - name: Price
+        values: [112, 118, 121, 127]
+    axis: [110, 130]
+    ticks: [110, 115, 120, 125, 130]
+    fill: true
+    words: "The price was 112 dollars in January, 118 in February, 121 in March and 127 in April, shaded down to an axis that starts at 110."
+  ask: What is the problem?
+  choices:
+    - text: "The shading starts at 110, so April's shaded height is 8.5 times January's for a price only 1.13 times as high; drop the shading or start the axis at zero."
+      best: true
+    - text: "Nothing; a line chart may start wherever the data are."
+    - text: "The line should be replaced with a pie chart."
+    - text: "The axis should start at 120, to show the April rise."
+  research_shows: >
+    A line alone may zoom in, but shading turns the line into an area, and an area stands for an
+    amount. Wilke notes that filling under a line is only valid if the axis starts at zero. Here
+    April's shaded height is 17 units against January's 2, 8.5 times as much, while 127 is 1.13
+    times 112.
+  chart_claims:
+    - baseline: 110
+      is: true
+    - drawn_ratio: [Apr, Jan]
+      equals: 8.5
+    - value_ratio: [Apr, Jan]
+      equals: 1.13
+  arithmetic:
+    - difference: [127, 110]
+      equals: 17
+    - difference: [112, 110]
+      equals: 2
+  sources: [wilke-time-series, wilke-proportional-ink]
+  moral: Shade an area, and it needs zero like a bar.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: hs-009
+  type: honest-scales
+  style: scene
+  prompt: >
+    Customer satisfaction rose from 96 percent last year to 98 percent this year. Your manager
+    wants the change to be easy to see, and suggests bars on an axis starting at 94.
+  chart:
+    kind: dots
+    title: Customers satisfied (percent)
+    groups:
+      - name: Last year
+        values: [96]
+      - name: This year
+        values: [98]
+    axis: [94, 100]
+    ticks: [94, 96, 98, 100]
+    words: "Last year 96 percent, this year 98 percent, drawn as dots on an axis from 94 to 100."
+  choices:
+    - text: "Use dots on the zoomed axis, as here: a dot shows its value by position, not length. Bars from 94 would be 2 and 4 units tall, doubling a two-point rise."
+      best: true
+    - text: "Use bars from 94, since the change matters more than the scale."
+    - text: "Use a 3D bar chart from 94, to add depth."
+    - text: "Use a pie chart for each year."
+  research_shows: >
+    Wilke says bars must start at zero, and that dots are the choice when an axis shouldn't. A dot
+    shows its value by where it sits, so an axis from 94 is honest for dots. Bars from 94 would be
+    2 and 4 units tall, so this year's would be drawn 2 times as tall for a rise from 96 to 98.
+  chart_claims:
+    - baseline: 94
+      is: true
+  arithmetic:
+    - ratio: [4, 2]
+      equals: 2
+    - difference: [98, 94]
+      equals: 4
+  sources: [wilke-amounts, wilke-proportional-ink]
+  moral: To zoom in, switch from bars to dots.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: hs-010
+  type: honest-scales
+  style: spot-the-flaw
+  prompt: >
+    Tufte's lie factor is the size of an effect shown in a graphic divided by its size in the
+    data. This chart's bars start at 40.
+  chart:
+    kind: bar
+    title: Orders per day
+    labels: [Year 1, Year 2]
+    values: [45, 55]
+    axis: [40, 60]
+    ticks: [40, 45, 50, 55, 60]
+    highlight: Year 2
+    words: "Year 1 averaged 45 orders a day and Year 2 averaged 55, on an axis from 40 to 60."
+  ask: What is the chart's lie factor?
+  choices:
+    - text: "9: the bars grow by 200 percent while the orders grow by about 22 percent."
+      best: true
+    - text: "1.22: the ratio of 55 to 45."
+    - text: "3: the Year 2 bar is drawn 3 times as tall."
+    - text: "1: the numbers are accurate, so the chart is."
+  research_shows: >
+    From the axis at 40, the bars are drawn 5 and 15 units tall: a rise of 200 percent, 3 times
+    the height. The orders rose from 45 to 55, about 22 percent, a ratio of 1.22. Dividing the
+    effect drawn by the effect in the data gives a lie factor of 9. Tufte treats a lie factor far
+    from 1 as a distortion.
+  chart_claims:
+    - lie_factor: [Year 1, Year 2]
+      equals: 9
+    - drawn_ratio: [Year 2, Year 1]
+      equals: 3
+    - value_ratio: [Year 2, Year 1]
+      equals: 1.22
+  arithmetic:
+    - percent_change: [5, 15]
+      equals: 200
+    - percent_change: [45, 55]
+      round: 0
+      equals: 22
+  sources: [tufte-vdqi]
+  moral: Compare the change drawn with the change in the data.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: hs-011
+  type: honest-scales
+  style: spot-the-flaw
+  prompt: >
+    An infographic shows two cities' populations as squares: Eastport, 1 million people, and
+    Westbury, 4 million. Westbury's square has twice the side of Eastport's.
+  chart:
+    kind: squares
+    title: Population (millions)
+    labels: [Eastport, Westbury]
+    values: [1, 4]
+    sized_by: area
+    words: "Eastport has 1 million people and Westbury 4 million. Each square's area grows with the population."
+  ask: Is the picture honest?
+  choices:
+    - text: "Yes: twice the side gives 4 times the area for 4 times the people, a lie factor of 1. Bars would still be easier to compare."
+      best: true
+    - text: "No: Westbury's side should be 4 times as long."
+    - text: "No: twice the side shows only twice the people."
+    - text: "Yes, and squares are always easier to read than bars."
+  research_shows: >
+    Readers judge a square by its area. Doubling the side multiplies the area by 4, which matches
+    4 times the people, so the lie factor is 1. Making the side 4 times as long would give 16
+    times the area. Even an honest area chart is harder to read than bars: Wilke notes that people
+    judge areas less accurately than lengths.
+  chart_claims:
+    - drawn_ratio: [Westbury, Eastport]
+      equals: 4
+    - lie_factor: [Eastport, Westbury]
+      equals: 1
+  arithmetic:
+    - product: [4, 4]
+      equals: 16
+  sources: [tufte-vdqi, wilke-proportional-ink]
+  moral: Scale the area, not the side.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: hs-012
+  type: honest-scales
+  style: assumption-check
+  prompt: "Two charts placed side by side for comparison can each use their own axis range, as long as each axis is labeled."
+  choices:
+    - text: "No. Panels meant to be compared should share the same axis range; if they can't, the caption must say so, because readers compare heights across panels."
+      best: true
+    - text: "Yes. Labels on each axis are enough."
+    - text: "Yes, and each panel should zoom in as far as its own data allow."
+    - text: "No. Charts should never be placed side by side."
+  research_shows: >
+    Wilke's advice for multi-panel figures is that small multiples should use the same axis ranges
+    and scaling in every panel. Readers compare bar heights or line slopes across panels at a
+    glance, and different ranges make equal values look different. If the panels truly can't
+    share a range, the caption must point it out.
+  sources: [wilke-multi-panel]
+  moral: Panels to be compared share one scale.
+  review: reviewed
+  reviewed_by: MAH

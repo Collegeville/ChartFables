@@ -711,3 +711,153 @@
   moral: The parts can't add up to more than the whole.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 3 (2026-12-08): drafts for Mike's review.
+
+- id: rt-019
+  type: read-the-table
+  kind: table
+  style: spot-the-flaw
+  prompt: >
+    Table 7 shows patients treated and recovered at two sites. Site A's recovery rate was 90
+    percent. Site B's recovery rate was 40 percent. Overall, 65 percent of patients recovered.
+  table:
+    caption: "Table 7. Patients treated and recovered"
+    columns: [Site, Treated, Recovered]
+    rows:
+      - [A, 200, 180]
+      - [B, 50, 20]
+    words: "Site A treated 200 patients and 180 recovered; Site B treated 50 and 20 recovered."
+  ask: Which sentence does the table not support?
+  choices:
+    - text: "Overall, 65 percent of patients recovered."
+      best: true
+    - text: "Site A's recovery rate was 90 percent."
+    - text: "Site B's recovery rate was 40 percent."
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    The site rates hold: 180 of 200 is 90 percent and 20 of 50 is 40 percent. But 65 percent is
+    the plain average of the two rates, which treats a site of 50 patients like a site of 200.
+    Overall, 200 of the 250 patients recovered: 80 percent. The Corpus guide to abstracts asks for
+    numbers a reader can check, and the table lets you check this one.
+  arithmetic:
+    - percent: [180, 200]
+      equals: 90
+    - percent: [20, 50]
+      equals: 40
+    - mean: [90, 40]
+      equals: 65
+    - sum: [180, 20]
+      equals: 200
+    - sum: [200, 50]
+      equals: 250
+    - percent: [200, 250]
+      equals: 80
+  sources: [corpus-abstracts]
+  moral: Don't average rates from groups of different sizes.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: rt-020
+  type: read-the-table
+  kind: table
+  style: spot-the-flaw
+  prompt: >
+    Table 8 shows sales and costs in two years, in thousands of dollars. Sales rose by 25 percent.
+    Costs fell by 25 percent. Sales in 2025 equaled costs in 2024.
+  table:
+    caption: "Table 8. Sales and costs (thousands of dollars)"
+    columns: [Year, Sales, Costs]
+    rows:
+      - [2024, 80, 100]
+      - [2025, 100, 80]
+    words: "In 2024, sales were 80 and costs 100; in 2025, sales were 100 and costs 80, in thousands of dollars."
+  ask: Which sentence does the table not support?
+  choices:
+    - text: "Costs fell by 25 percent."
+      best: true
+    - text: "Sales rose by 25 percent."
+    - text: "Sales in 2025 equaled costs in 2024."
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    Both changes are 20 thousand dollars, but a percent change is measured from the starting
+    value. Sales rose 20 from 80, which is 25 percent. Costs fell 20 from 100, which is 20 percent.
+    The same amount is a bigger percentage of a smaller base.
+  arithmetic:
+    - percent_change: [80, 100]
+      equals: 25
+    - difference: [100, 80]
+      equals: 20
+    - percent: [20, 100]
+      equals: 20
+  sources: [corpus-abstracts]
+  moral: A percent change depends on where you start.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: rt-021
+  type: read-the-table
+  kind: sound
+  style: spot-the-flaw
+  prompt: >
+    Table 9 shows surveys sent and returned in three regions. North returned the most surveys. West
+    had the highest response rate. South's response rate was 50 percent.
+  table:
+    caption: "Table 9. Surveys sent and returned"
+    columns: [Region, Sent, Returned]
+    rows:
+      - [North, 500, 200]
+      - [South, 300, 150]
+      - [West, 100, 70]
+    words: "North sent 500 surveys and got 200 back; South sent 300 and got 150; West sent 100 and got 70."
+  ask: Which sentence does the table not support?
+  choices:
+    - text: "Nothing here goes beyond the evidence."
+      best: true
+    - text: "North returned the most surveys."
+    - text: "West had the highest response rate."
+    - text: "South's response rate was 50 percent."
+  research_shows: >
+    Every sentence holds. North returned 200, the most. The response rates are 40 percent for
+    North, 50 for South and 70 for West, so West's is highest. This passage keeps counts and rates
+    apart, as the Corpus guide to abstracts asks: results in numbers a reader can check.
+  arithmetic:
+    - percent: [200, 500]
+      equals: 40
+    - percent: [150, 300]
+      equals: 50
+    - percent: [70, 100]
+      equals: 70
+    - greater: [200, 150]
+      is: true
+  sources: [corpus-abstracts]
+  moral: Counts and rates can both be right at once.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: rt-022
+  type: read-the-table
+  kind: too-smooth
+  style: spot-the-flaw
+  prompt: >
+    We studied 40 volunteers aged 22 to 41. Their median age was 45. Half of them were women. All
+    of them completed the study.
+  ask: One detail cannot be right. Which sentence holds it?
+  choices:
+    - text: "Their median age was 45."
+      best: true
+    - text: "Half of them were women."
+    - text: "All of them completed the study."
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    A median is the middle value, so it must lie within the range of the data. With ages from 22
+    to 41, a median of 45 is impossible. The Corpus guide to abstracts asks for numbers a reader
+    can check, and these can be checked against each other.
+  arithmetic:
+    - contains: [22, 41]
+      value: 45
+      is: false
+  sources: [corpus-abstracts]
+  moral: The middle can't lie outside the range.
+  review: reviewed
+  reviewed_by: MAH

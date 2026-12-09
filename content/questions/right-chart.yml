@@ -343,3 +343,148 @@
   moral: A mean can sit where no one is.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 3 (2026-12-08): drafts for Mike's review.
+
+- id: rc-012
+  type: right-chart
+  style: spot-the-flaw
+  prompt: >
+    A report shows how long 8 visitors stayed on a web page as a smooth density curve. The curve
+    reaches below zero seconds.
+  choices:
+    - text: "With only 8 visits, the smooth curve mostly shows the smoothing method, down to impossible negative times; show the 8 values themselves."
+      best: true
+    - text: "Nothing; density curves always show the true distribution."
+    - text: "Only that the curve should be drawn in a brighter color."
+    - text: "Start the axis at the lowest point of the curve."
+  research_shows: >
+    Wilke warns that density estimates can mislead for datasets of only a few points, and that
+    they can show data where none can exist, such as negative ages or negative times. His rule is
+    to check that a density estimate doesn't predict impossible values. With 8 values, a strip of
+    dots shows everything there is.
+  sources: [wilke-histograms]
+  moral: A smooth curve can invent data.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: rc-013
+  type: right-chart
+  style: spot-the-flaw
+  prompt: >
+    Two histograms of the same 500 ages look different: one shows a dip near age 10, the other
+    doesn't. Their only difference is the width of the bars.
+  choices:
+    - text: "Bin width changes the picture; try several widths before deciding what the data show."
+      best: true
+    - text: "One of the two must have used the wrong data."
+    - text: "Always use the narrowest bins, since they show the most detail."
+    - text: "Always use the widest bins, since they are the most stable."
+  research_shows: >
+    Wilke shows that a histogram depends heavily on its bin width: bins too narrow make a busy,
+    peaky picture that hides the pattern, and bins too wide erase real features, such as a dip.
+    His rule: when making a histogram, always explore several bin widths.
+  sources: [wilke-histograms]
+  moral: A histogram is one view; try a few.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: rc-014
+  type: right-chart
+  style: scene
+  prompt: >
+    You are reviewing a chart of how staff get to work. The bars appear in the order the survey
+    listed them.
+  chart:
+    kind: bar
+    title: How staff get to work (percent)
+    labels: [Bus, Car, Bike, Train, Walk]
+    values: [18, 42, 9, 21, 10]
+    axis: [0, 50]
+    ticks: [0, 10, 20, 30, 40, 50]
+    words: "Bus 18 percent, car 42, bike 9, train 21 and walk 10, on an axis from 0 to 50."
+  ask: What would make it easier to read?
+  choices:
+    - text: "Sort the bars from largest to smallest; these categories have no natural order, so sorting makes the ranking plain."
+      best: true
+    - text: "Sort them alphabetically."
+    - text: "Give each bar a different bright color."
+    - text: "Connect the tops of the bars with a line."
+  research_shows: >
+    Wilke advises ordering bars by value when the categories have no natural order, so readers can
+    see the ranking at once: car, train, bus, walk, bike. When categories do have an order, such as
+    age groups or months, keep it. The five shares add up to 100, and the bars start at zero.
+  chart_claims:
+    - baseline: 0
+      is: true
+  arithmetic:
+    - sum: [18, 42, 9, 21, 10]
+      equals: 100
+  sources: [wilke-amounts]
+  moral: Sort categories with no order of their own.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: rc-015
+  type: right-chart
+  style: spot-the-flaw
+  prompt: >
+    A bar chart compares ten university departments with long names, printed on a slant under the
+    bars so that they fit.
+  choices:
+    - text: "Turn the chart sideways: horizontal bars leave room for the names to be read normally."
+      best: true
+    - text: "Nothing; slanted labels are the standard fix."
+    - text: "Shorten each name to its first three letters."
+    - text: "Use a pie chart, which has room for labels."
+  research_shows: >
+    Wilke prefers swapping the axes so the bars run horizontally when category names are long,
+    rather than rotating the labels, which are hard to read. Horizontal bars give each name a full
+    line.
+  sources: [wilke-amounts]
+  moral: Long names? Lay the bars down.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: rc-016
+  type: right-chart
+  style: spot-the-flaw
+  prompt: >
+    For each of five cities, a chart stacks the median income of women and the median income of men
+    into one bar.
+  choices:
+    - text: "Stacking makes sense only when the total means something; two medians don't add up to anything, so show them side by side."
+      best: true
+    - text: "Nothing; a stacked bar shows both medians and their total."
+    - text: "The bars should be sorted alphabetically by city."
+    - text: "Show each city as a pie chart of the two medians."
+  research_shows: >
+    Wilke's rule for stacked bars: stack only when the sum of the pieces is itself meaningful, such
+    as counts of women and men that add up to everyone. A median income for women plus a median
+    income for men is not anyone's income, so the height of the stack means nothing.
+  sources: [wilke-amounts]
+  moral: Stack only what adds up.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: rc-017
+  type: right-chart
+  style: scene
+  prompt: >
+    You want to show how a city's population and its average rent changed over the same ten years.
+    One is in thousands of people, the other in dollars a month.
+  choices:
+    - text: "Two line charts stacked one above the other, sharing the same years along the bottom, or one chart plotting rent against population year by year."
+      best: true
+    - text: "Both lines on one axis, with people and dollars on the same scale."
+    - text: "A pie chart for each year."
+    - text: "One line showing population plus rent."
+  research_shows: >
+    Wilke shows two ways to present two quantities over time: separate line charts stacked so
+    they share the time axis, or a connected scatter plot of one quantity against the other, with
+    the points joined in time order. Putting people and dollars on one axis makes no sense, and
+    adding them makes even less.
+  sources: [wilke-time-series]
+  moral: Different units, different axes.
+  review: reviewed
+  reviewed_by: MAH

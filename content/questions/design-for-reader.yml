@@ -340,3 +340,136 @@
   moral: Put the label where the eye already is.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 3 (2026-12-08): drafts for Mike's review.
+
+- id: dr-016
+  type: design-for-reader
+  style: spot-the-flaw
+  prompt: >
+    A scatter plot shows three groups of plants, told apart only by color: small orange, blue and
+    green dots.
+  choices:
+    - text: "Color is the only clue; give each group its own shape too, or label the groups directly, so the plot works in gray and for every reader."
+      best: true
+    - text: "Nothing; three colors are easy to tell apart."
+    - text: "Make the dots larger and add a fourth color."
+    - text: "Connect each group's dots with a line."
+  research_shows: >
+    Wilke calls this redundant coding: show the same grouping in more than one way, such as color
+    and shape, so the figure doesn't depend on color alone. Small colored dots are hard to tell
+    apart, and readers with color-vision deficiency, or anyone with a gray printout, lose the
+    groups entirely.
+  sources: [wilke-redundant]
+  moral: Say it with color and something else.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: dr-017
+  type: design-for-reader
+  style: spot-the-flaw
+  prompt: >
+    Three lines end, from top to bottom, as North, West and East. The legend lists them
+    alphabetically: East, North, West.
+  choices:
+    - text: "Put the legend in the same order as the lines, or better, label the lines directly and drop the legend."
+      best: true
+    - text: "Nothing; alphabetical order is the standard."
+    - text: "Reorder the data so the lines end alphabetically."
+    - text: "Move the legend below the chart."
+  research_shows: >
+    Wilke notes that software often sorts a legend alphabetically, which can clash with the order
+    readers see in the chart. If the data have a clear visual order, match it in the legend. His
+    stronger advice: design figures so they don't need a legend at all.
+  sources: [wilke-redundant]
+  moral: A legend should follow the picture.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: dr-018
+  type: design-for-reader
+  style: spot-the-flaw
+  prompt: >
+    A results table has a line between every row and every column, and its numbers are centered,
+    some with one decimal place and some with three.
+  choices:
+    - text: "Drop the vertical lines and the lines between rows, right-align the numbers, and give each column the same number of decimal places."
+      best: true
+    - text: "Nothing; lines everywhere help readers follow the rows."
+    - text: "Add color to every other column."
+    - text: "Center the column headings and left-align the numbers."
+  research_shows: >
+    Wilke's rules for tables: no vertical lines, no lines between data rows (lines under the
+    header and around the table are fine), text columns left-aligned, number columns right-aligned
+    with the same number of decimal digits throughout. Right-aligned numbers with equal decimals
+    line up their digits, so values can be compared down a column.
+  sources: [wilke-titles]
+  moral: Let the numbers line up, not the lines.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: dr-019
+  type: design-for-reader
+  style: spot-the-flaw
+  prompt: >
+    A chart has a thick frame, a dark background, and a dense grid in both directions, all as
+    heavy as the line of data.
+  choices:
+    - text: "The frame and grid compete with the data; remove the frame and keep a few light gray grid lines, those that help read the key values."
+      best: true
+    - text: "Nothing; more grid lines make values easier to read."
+    - text: "Remove every axis, label and grid line."
+    - text: "Make the data line thinner so it matches the grid."
+  research_shows: >
+    Wilke's chapter on balancing data and context warns that heavy frames and grids draw attention
+    away from the data, and recommends light gray major grid lines, chosen to help read the key
+    variable. He also warns against the opposite: with no context at all, data seem to float in
+    space.
+  sources: [wilke-balance]
+  moral: Context should whisper; data should speak.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: dr-020
+  type: design-for-reader
+  style: scene
+  prompt: >
+    Your figure looks fine on your large monitor, but it will appear in a report about three
+    inches wide.
+  choices:
+    - text: "Look at it at the size it will be seen, and enlarge the axis titles and tick labels until they read easily."
+      best: true
+    - text: "Keep the labels as they are; readers can zoom in."
+    - text: "Remove the axis labels to save space."
+    - text: "Make the data lines thinner to match the smaller size."
+  research_shows: >
+    Wilke observes that the default text in most charting programs is too small, and that labels
+    shrink further when a figure is reduced. His advice is to check the figure at a realistic size,
+    such as three to five inches wide, and to make the axis titles and tick labels large enough
+    there.
+  sources: [wilke-axis-labels]
+  moral: Check the figure at the size it will be read.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: dr-021
+  type: design-for-reader
+  style: spot-the-flaw
+  prompt: >
+    A scatter plot of 50,000 customers' ages and spending is one solid blob in the middle; nobody
+    can tell where most customers are.
+  choices:
+    - text: "Too many points overlap; make them partly transparent, or bin them into a grid shaded by count, so dense areas show."
+      best: true
+    - text: "Nothing; every customer is plotted."
+    - text: "Make the points larger so each one is visible."
+    - text: "Jitter every point far from its true position until none overlap."
+  research_shows: >
+    Wilke's chapter on overlapping points suggests partial transparency, a little jitter, or, for
+    very many points, a 2D histogram: the plane is divided into small squares or hexagons, each
+    shaded by how many points fall in it. He warns that too much jitter puts points where the data
+    aren't, which misleads.
+  sources: [wilke-overlap]
+  moral: When points pile up, count them.
+  review: reviewed
+  reviewed_by: MAH

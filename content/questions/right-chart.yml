@@ -135,8 +135,8 @@
       equals: 100
   sources: [wilke-proportions]
   moral: To compare parts, line them up as bars.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rc-006
   type: right-chart
@@ -168,8 +168,8 @@
       equals: 25
   sources: [wilke-proportions]
   moral: No chart type is always wrong; fit it to the job.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rc-007
   type: right-chart
@@ -212,5 +212,5 @@
       equals: 4.15
   sources: [weissgerber-2015-graphs]
   moral: One point can make a mean; the dots show which.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

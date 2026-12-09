@@ -64,8 +64,8 @@
       equals: 6
   sources: [wilke-proportional-ink, tufte-vdqi]
   moral: Bars start at zero, or they lie about size.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: hs-003
   type: honest-scales
@@ -97,8 +97,8 @@
       is: true
   sources: [wilke-proportional-ink]
   moral: Bars need zero; lines need a sensible range.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: hs-004
   type: honest-scales
@@ -142,8 +142,8 @@
       equals: 100
   sources: [tufte-vdqi, wilke-proportional-ink]
   moral: Double the side and you quadruple the ink.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: hs-005
   type: honest-scales
@@ -188,8 +188,8 @@
       equals: 8
   sources: [tufte-vdqi, wilke-proportional-ink]
   moral: Ask what happened before the chart begins.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: hs-006
   type: honest-scales
@@ -208,8 +208,8 @@
     look shorter than their true heights.
   sources: [wilke-no-3d]
   moral: A third dimension that carries no data only distorts.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: hs-007
   type: honest-scales
@@ -249,5 +249,5 @@
       equals: 3
   sources: [wilke-proportional-ink, tufte-vdqi]
   moral: An honest chart can be undramatic.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

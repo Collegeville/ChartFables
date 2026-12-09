@@ -221,8 +221,8 @@
       is: true
   sources: [wilke-titles]
   moral: A number without a unit says nothing.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: dr-011
   type: design-for-reader
@@ -241,8 +241,8 @@
     and labeling lines directly so color isn't the only clue.
   sources: [wilke-color]
   moral: Don't make color the only clue.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: dr-012
   type: design-for-reader
@@ -261,5 +261,5 @@
     keeps more and less in order.
   sources: [wilke-color]
   moral: Let darker mean more.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

@@ -62,7 +62,7 @@ test('the shared rules: a source, one best answer, a known type, a reviewer, ver
   assert.ok(withEdit('honest-scales.yml', 'hs-006', (b) => b.replace('sources: [wilke-no-3d]', 'sources: [nowhere-2020]')).some((e) => /unknown source/.test(e)));
   assert.ok(withEdit('honest-scales.yml', 'hs-006', (b) => b.replace('    - text: "Yes. The slices', '    - best: true\n      text: "Yes. The slices')).some((e) => /exactly one choice/.test(e)));
   assert.ok(withEdit('honest-scales.yml', 'hs-006', (b) => b.replace('type: honest-scales', 'type: astrology')).some((e) => /unknown type/.test(e)));
-  assert.ok(withEdit('honest-scales.yml', 'hs-006', (b) => b.replace('review: draft', 'review: reviewed')).some((e) => /needs reviewed_by/.test(e)));
+  assert.ok(withEdit('honest-scales.yml', 'hs-006', (b) => b.replace('reviewed_by: MAH', 'reviewed_by: ""')).some((e) => /needs reviewed_by/.test(e)));
 });
 
 test('chart rules catch a claim the drawing does not bear out', () => {

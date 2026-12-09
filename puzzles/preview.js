@@ -277,7 +277,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Map the rate, or you map the population.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0002c",
@@ -316,10 +316,10 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Bars start at zero, or they lie about size.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0003",
@@ -452,10 +452,10 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "An unlabeled error bar is a guess.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0004",
@@ -522,7 +522,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Divide by the people before you color the map.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0004c",
@@ -556,10 +556,10 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Bars need zero; lines need a sensible range.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0005",
@@ -687,10 +687,10 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Overlapping intervals can still hide a real difference.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0006",
@@ -762,7 +762,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Know whether a map shows how many or how likely.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0006c",
@@ -801,10 +801,10 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Double the side and you quadruple the ink.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0007",
@@ -937,10 +937,10 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Short error bars can mean more data, not tighter data.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0008",
@@ -1017,7 +1017,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Ask what happened before the chart begins.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0008c",
@@ -1051,10 +1051,10 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "To compare parts, line them up as bars.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0009",
@@ -1177,10 +1177,10 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "A third dimension that carries no data only distorts.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0010",
@@ -1222,7 +1222,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "No chart type is always wrong; fit it to the job.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0010b",
@@ -1307,7 +1307,7 @@ window.CHARTFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0011",
@@ -1354,7 +1354,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "An honest chart can be undramatic.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0011b",
@@ -1388,7 +1388,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "One point can make a mean; the dots show which.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0011c",
@@ -1442,7 +1442,7 @@ window.CHARTFABLES_PREVIEW = {
      "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0012",
@@ -1751,7 +1751,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "A number without a unit says nothing.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0014b",
@@ -1836,10 +1836,10 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Don't make color the only clue.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0015",
@@ -1902,7 +1902,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "The biggest count isn't always the biggest rate.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0015b",
@@ -1931,7 +1931,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Let darker mean more.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0015c",
@@ -1986,10 +1986,10 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "A careful sentence is not a flaw.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   }
  ],
  "unlimited": [
@@ -2344,8 +2344,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "A number without a unit says nothing.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-dr-011",
@@ -2378,8 +2378,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Don't make color the only clue.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-dr-012",
@@ -2412,8 +2412,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Let darker mean more.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-hs-001",
@@ -2491,8 +2491,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Bars start at zero, or they lie about size.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-hs-003",
@@ -2530,8 +2530,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Bars need zero; lines need a sensible range.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-hs-004",
@@ -2574,8 +2574,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Double the side and you quadruple the ink.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-hs-005",
@@ -2618,8 +2618,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Ask what happened before the chart begins.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-hs-006",
@@ -2652,8 +2652,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "A third dimension that carries no data only distorts.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-hs-007",
@@ -2696,8 +2696,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "An honest chart can be undramatic.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-mr-001",
@@ -2735,8 +2735,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Map the rate, or you map the population.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-mr-002",
@@ -2769,8 +2769,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Divide by the people before you color the map.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-mr-003",
@@ -2808,8 +2808,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Know whether a map shows how many or how likely.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-rc-001",
@@ -2987,8 +2987,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "To compare parts, line them up as bars.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-rc-006",
@@ -3026,8 +3026,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "No chart type is always wrong; fit it to the job.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-rc-007",
@@ -3065,8 +3065,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "One point can make a mean; the dots show which.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-rt-001",
@@ -3778,8 +3778,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "The biggest count isn't always the biggest rate.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-rt-013",
@@ -3838,8 +3838,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "A careful sentence is not a flaw.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-un-001",
@@ -3917,8 +3917,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "An unlabeled error bar is a guess.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-un-003",
@@ -3956,8 +3956,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Overlapping intervals can still hide a real difference.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-un-004",
@@ -4000,8 +4000,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Short error bars can mean more data, not tighter data.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   }
  ]
 };

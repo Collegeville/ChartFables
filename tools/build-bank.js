@@ -19,7 +19,7 @@ const Fables = require('../fables-core/fables.js');
 const { loadContent, ROOT } = require('./content.js');
 const { renderChart, checkQuestion } = require('./chart.js');
 
-const LAUNCH_DAY = null; // set to the Monday the game goes live (see the README); never change it after
+const LAUNCH_DAY = '2026-12-09'; // the day the game went live (a Wednesday, Mike's choice); never change it
 const PREVIEW_DAY = '2026-12-14'; // the preview's first day; afterwards the core replays the set
 const TIME_ZONE = 'America/Chicago';
 const SEED = 'chartfables';

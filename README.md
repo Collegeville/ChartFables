@@ -6,9 +6,9 @@ Is the picture telling the truth about the numbers? A daily puzzle on reading ch
 
 Charts, figures and tables are how most of us meet numbers at work: in reports, slides, papers and the news. A chart made from accurate numbers can still mislead, and reading one well is a professional skill, whether or not you do research. ChartFables is for practice and fun, never for grading.
 
-## Status: in review, not yet live
+## Status: live
 
-ChartFables was built on 2026-12-08 from 26 questions Mike had already reviewed in ResearchFables (moved out in [ResearchFables #20](https://github.com/Collegeville/ResearchFables/pull/20)), plus 20 new questions with drawn charts, as drafts. `LAUNCH_DAY` is not set, so nothing is published yet (see Launching, below).
+ChartFables went live on 2026-12-09 with the 26 questions Mike had already reviewed in ResearchFables (moved out in [ResearchFables #20](https://github.com/Collegeville/ResearchFables/pull/20)): eight days of daily puzzles, after which FablesCore replays the collection until new reviewed questions add days. The 20 new questions with drawn charts are drafts, published once reviewed. Mike agreed to launch below the family standard (13 weeks and 100 Unlimited), so the weekly Family check will list ChartFables until the bank grows.
 
 ## How it plays
 
@@ -48,7 +48,7 @@ Chart kinds: bar (with error bars), line, dots, pie, squares (sized by side or b
 ## Launching
 
 1. **Enough reviewed questions.** A daily puzzle takes three or four questions. The family standard is 13 weeks of daily puzzles built ahead (about 273 questions at three a day) and 100 Unlimited puzzles; a smaller start works, as ResearchFables did, if Mike agrees.
-2. **`LAUNCH_DAY`** in `tools/build-bank.js`: set it to the Monday the game goes live, then rebuild. Never change it after.
+2. **`LAUNCH_DAY`** in `tools/build-bank.js` is 2026-12-09, the day the game went live. Never change it.
 3. **One-time GitHub settings,** on the GitHub website:
    - **Settings > Pages > Build and deployment > Source:** choose **GitHub Actions**.
    - **Settings > Actions > General > Workflow permissions:** tick **Allow GitHub Actions to create and approve pull requests**, so the FablesCore update workflow can open pull requests.

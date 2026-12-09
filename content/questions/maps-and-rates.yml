@@ -62,8 +62,8 @@
       equals: 12
   sources: [wilke-geospatial]
   moral: Map the rate, or you map the population.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: mr-002
   type: maps-and-rates
@@ -84,8 +84,8 @@
     size.
   sources: [wilke-geospatial]
   moral: Divide by the people before you color the map.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: mr-003
   type: maps-and-rates
@@ -137,5 +137,5 @@
       is: true
   sources: [wilke-geospatial]
   moral: Know whether a map shows how many or how likely.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

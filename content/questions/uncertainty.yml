@@ -65,8 +65,8 @@
       equals: 8
   sources: [wilke-uncertainty, weissgerber-2015-graphs]
   moral: An unlabeled error bar is a guess.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: un-003
   type: uncertainty
@@ -113,8 +113,8 @@
       is: false
   sources: [wilke-uncertainty]
   moral: Overlapping intervals can still hide a real difference.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: un-004
   type: uncertainty
@@ -151,5 +151,5 @@
       equals: 1
   sources: [weissgerber-2015-graphs, wilke-uncertainty]
   moral: Short error bars can mean more data, not tighter data.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

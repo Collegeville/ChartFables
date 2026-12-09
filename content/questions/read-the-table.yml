@@ -479,8 +479,8 @@
       is: true
   sources: [corpus-abstracts]
   moral: The biggest count isn't always the biggest rate.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rt-013
   type: read-the-table
@@ -516,5 +516,5 @@
       equals: 5
   sources: [chiu-2017-spin, corpus-abstracts]
   moral: A careful sentence is not a flaw.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

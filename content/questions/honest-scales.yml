@@ -297,8 +297,8 @@
       equals: 2
   sources: [wilke-time-series, wilke-proportional-ink]
   moral: Shade an area, and it needs zero like a bar.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: hs-009
   type: honest-scales
@@ -337,8 +337,8 @@
       equals: 4
   sources: [wilke-amounts, wilke-proportional-ink]
   moral: To zoom in, switch from bars to dots.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: hs-010
   type: honest-scales
@@ -382,8 +382,8 @@
       equals: 22
   sources: [tufte-vdqi]
   moral: Compare the change drawn with the change in the data.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: hs-011
   type: honest-scales
@@ -420,8 +420,8 @@
       equals: 16
   sources: [tufte-vdqi, wilke-proportional-ink]
   moral: Scale the area, not the side.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: hs-012
   type: honest-scales
@@ -440,5 +440,5 @@
     share a range, the caption must point it out.
   sources: [wilke-multi-panel]
   moral: Panels to be compared share one scale.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

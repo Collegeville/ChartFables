@@ -176,8 +176,8 @@
     or a box plot, lets readers see the short typical waits and the long tail.
   sources: [wilke-distributions]
   moral: Skewed data need more than a symmetric bar.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: un-006
   type: uncertainty
@@ -216,8 +216,8 @@
       equals: 2
   sources: [weissgerber-2015-graphs, wilke-uncertainty]
   moral: Standard errors shrink with sample size, not spread.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: un-007
   type: uncertainty
@@ -247,8 +247,8 @@
       is: true
   sources: [wilke-uncertainty]
   moral: If the interval includes zero, so might the truth.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: un-008
   type: uncertainty
@@ -272,8 +272,8 @@
       equals: 4
   sources: [weissgerber-2015-graphs, wilke-uncertainty]
   moral: Halving the uncertainty takes four times the data.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: un-009
   type: uncertainty
@@ -314,5 +314,5 @@
       equals: 56
   sources: [wilke-uncertainty]
   moral: A standard-error bar is about half a 95 percent interval.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

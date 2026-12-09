@@ -561,8 +561,8 @@
       is: true
   sources: [corpus-abstracts]
   moral: More defects can still be a lower rate.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rt-015
   type: read-the-table
@@ -601,8 +601,8 @@
       equals: 30
   sources: [corpus-abstracts]
   moral: Turn each fraction word back into a number.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rt-016
   type: read-the-table
@@ -638,8 +638,8 @@
       equals: 15
   sources: [chiu-2017-spin, corpus-abstracts]
   moral: Sometimes the table and the text agree.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rt-017
   type: read-the-table
@@ -675,8 +675,8 @@
       is: true
   sources: [chiu-2017-spin]
   moral: A gap between groups who chose is not an effect.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rt-018
   type: read-the-table
@@ -709,5 +709,5 @@
       flaw: true
   sources: [corpus-abstracts]
   moral: The parts can't add up to more than the whole.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

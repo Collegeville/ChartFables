@@ -158,8 +158,8 @@
     extreme region can stretch the scale so far that every other region looks the same.
   sources: [wilke-geospatial]
   moral: A few clear steps beat a smooth blur.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: mr-005
   type: maps-and-rates
@@ -214,8 +214,8 @@
       is: true
   sources: [wilke-geospatial]
   moral: Equal squares give each region one voice, not its size.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: mr-006
   type: maps-and-rates
@@ -257,8 +257,8 @@
       equals: 6
   sources: [cdc-epi-rates]
   moral: Compare places by rate, not by count.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: mr-007
   type: maps-and-rates
@@ -279,8 +279,8 @@
     same as a county of a million.
   sources: [wilke-geospatial]
   moral: Land doesn't vote.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: mr-008
   type: maps-and-rates
@@ -305,5 +305,5 @@
       is: true
   sources: [cdc-epi-rates]
   moral: Put rates on the same base before you compare.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

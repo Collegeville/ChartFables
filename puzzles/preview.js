@@ -2036,7 +2036,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Shade an area, and it needs zero like a bar.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0016b",
@@ -2070,7 +2070,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "A smooth shape needs enough points to be real.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0016c",
@@ -2109,10 +2109,10 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "To zoom in, switch from bars to dots.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0017",
@@ -2154,7 +2154,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Choose the chart for the question, not the data type.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0017b",
@@ -2188,7 +2188,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Compare the change drawn with the change in the data.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0017c",
@@ -2217,10 +2217,10 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Only the bottom of a stack stands on the axis.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0018",
@@ -2267,7 +2267,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Scale the area, not the side.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0018b",
@@ -2301,7 +2301,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "A mean can sit where no one is.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0018c",
@@ -2330,10 +2330,10 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Panels to be compared share one scale.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0019",
@@ -2370,7 +2370,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Skewed data need more than a symmetric bar.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0019b",
@@ -2399,7 +2399,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "A few clear steps beat a smooth blur.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0019c",
@@ -2438,7 +2438,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Standard errors shrink with sample size, not spread.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0019d",
@@ -2472,10 +2472,10 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Equal squares give each region one voice, not its size.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0020",
@@ -2512,7 +2512,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "If the interval includes zero, so might the truth.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0020b",
@@ -2546,7 +2546,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Compare places by rate, not by count.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0020c",
@@ -2580,10 +2580,10 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Halving the uncertainty takes four times the data.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   },
   {
    "id": "cf-d-0021",
@@ -2620,7 +2620,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Land doesn't vote.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0021b",
@@ -2654,7 +2654,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "A standard-error bar is about half a 95 percent interval.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0021c",
@@ -2683,10 +2683,10 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Put rates on the same base before you compare.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0022",
@@ -2744,7 +2744,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "More defects can still be a lower rate.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0022b",
@@ -2773,7 +2773,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Color the point, gray the rest.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0022c",
@@ -2824,7 +2824,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Turn each fraction word back into a number.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0022d",
@@ -2853,10 +2853,10 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Let the title say what the figure shows.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 1
+   "puzzleVersion": 2
   },
   {
    "id": "cf-d-0023",
@@ -2919,7 +2919,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Sometimes the table and the text agree.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0023b",
@@ -2953,7 +2953,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "Put the label where the eye already is.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0023c",
@@ -3003,7 +3003,7 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "A gap between groups who chose is not an effect.",
-     "review": "draft"
+     "review": "reviewed"
     },
     {
      "id": "cf-d-0023d",
@@ -3032,10 +3032,10 @@ window.CHARTFABLES_PREVIEW = {
       }
      ],
      "moral": "The parts can't add up to more than the whole.",
-     "review": "draft"
+     "review": "reviewed"
     }
    ],
-   "puzzleVersion": 2
+   "puzzleVersion": 3
   }
  ],
  "unlimited": [
@@ -5090,8 +5090,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Shade an area, and it needs zero like a bar.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-hs-009",
@@ -5134,8 +5134,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "To zoom in, switch from bars to dots.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-hs-010",
@@ -5173,8 +5173,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Compare the change drawn with the change in the data.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-hs-011",
@@ -5217,8 +5217,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Scale the area, not the side.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-hs-012",
@@ -5251,8 +5251,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Panels to be compared share one scale.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-rc-008",
@@ -5290,8 +5290,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "A smooth shape needs enough points to be real.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-rc-009",
@@ -5329,8 +5329,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Choose the chart for the question, not the data type.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-rc-010",
@@ -5363,8 +5363,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Only the bottom of a stack stands on the axis.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-rc-011",
@@ -5402,8 +5402,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "A mean can sit where no one is.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-mr-004",
@@ -5436,8 +5436,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "A few clear steps beat a smooth blur.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-mr-005",
@@ -5475,8 +5475,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Equal squares give each region one voice, not its size.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-mr-006",
@@ -5514,8 +5514,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Compare places by rate, not by count.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-mr-007",
@@ -5548,8 +5548,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Land doesn't vote.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-mr-008",
@@ -5582,8 +5582,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Put rates on the same base before you compare.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-un-005",
@@ -5616,8 +5616,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Skewed data need more than a symmetric bar.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-un-006",
@@ -5660,8 +5660,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Standard errors shrink with sample size, not spread.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-un-007",
@@ -5694,8 +5694,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "If the interval includes zero, so might the truth.",
-   "review": "draft",
-   "puzzleVersion": 2
+   "review": "reviewed",
+   "puzzleVersion": 3
   },
   {
    "id": "cf-u-un-008",
@@ -5733,8 +5733,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Halving the uncertainty takes four times the data.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-un-009",
@@ -5772,8 +5772,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "A standard-error bar is about half a 95 percent interval.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-dr-013",
@@ -5806,8 +5806,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Color the point, gray the rest.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-dr-014",
@@ -5840,8 +5840,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Let the title say what the figure shows.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-dr-015",
@@ -5879,8 +5879,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Put the label where the eye already is.",
-   "review": "draft",
-   "puzzleVersion": 2
+   "review": "reviewed",
+   "puzzleVersion": 3
   },
   {
    "id": "cf-u-rt-014",
@@ -5934,8 +5934,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "More defects can still be a lower rate.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-rt-015",
@@ -5990,8 +5990,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Turn each fraction word back into a number.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-rt-016",
@@ -6050,8 +6050,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "Sometimes the table and the text agree.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-rt-017",
@@ -6105,8 +6105,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "A gap between groups who chose is not an effect.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   },
   {
    "id": "cf-u-rt-018",
@@ -6139,8 +6139,8 @@ window.CHARTFABLES_PREVIEW = {
     }
    ],
    "moral": "The parts can't add up to more than the whole.",
-   "review": "draft",
-   "puzzleVersion": 1
+   "review": "reviewed",
+   "puzzleVersion": 2
   }
  ]
 };

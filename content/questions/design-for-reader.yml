@@ -284,8 +284,8 @@
     instead, and using color to highlight the one thing the figure is about.
   sources: [wilke-color]
   moral: Color the point, gray the rest.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: dr-014
   type: design-for-reader
@@ -304,8 +304,8 @@
     the data.
   sources: [wilke-titles]
   moral: Let the title say what the figure shows.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: dr-015
   type: design-for-reader
@@ -338,5 +338,5 @@
       is: true
   sources: [wilke-color]
   moral: Put the label where the eye already is.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

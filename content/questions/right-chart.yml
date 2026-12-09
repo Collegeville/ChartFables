@@ -236,8 +236,8 @@
     and colleagues make the same case for small samples: show every value.
   sources: [wilke-distributions, weissgerber-2015-graphs]
   moral: A smooth shape needs enough points to be real.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rc-009
   type: right-chart
@@ -274,8 +274,8 @@
       equals: 19
   sources: [wilke-proportions]
   moral: Choose the chart for the question, not the data type.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rc-010
   type: right-chart
@@ -296,8 +296,8 @@
     separately when the parts themselves matter.
   sources: [wilke-proportions]
   moral: Only the bottom of a stack stands on the axis.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH
 
 - id: rc-011
   type: right-chart
@@ -341,5 +341,5 @@
       equals: 9.5
   sources: [weissgerber-2015-graphs]
   moral: A mean can sit where no one is.
-  review: draft
-  reviewed_by: ""
+  review: reviewed
+  reviewed_by: MAH

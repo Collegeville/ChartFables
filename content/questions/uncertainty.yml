@@ -1,0 +1,155 @@
+# uncertainty: seeded from ResearchFables on 2026-12-08 (questions Mike had already reviewed there; wording,
+# sources and morals unchanged; `origin` names the old id). New questions follow the seeds.
+
+- id: un-001
+  origin: ResearchFables/stat-059
+  type: uncertainty
+  style: assumption-check
+  prompt: >
+    Error bars showing the standard error and error bars showing the standard deviation give
+    the same picture of how spread out the data are.
+  choices:
+    - text: "No. The standard deviation describes the spread of the data; the standard error describes how precisely the mean is estimated, and is smaller, so it makes groups look more different."
+      best: true
+    - text: "Yes, they are two names for the same quantity."
+    - text: "Yes, as long as the groups are the same size."
+    - text: "No, the standard error is always the larger of the two."
+  research_shows: >
+    Weissgerber and colleagues explain that the standard deviation measures variation in the
+    sample, while the standard error measures the accuracy of the mean and equals the
+    standard deviation divided by the square root of the sample size. Showing the standard
+    error instead of the standard deviation magnifies the apparent visual differences
+    between groups, especially when group sizes differ. Most bar graphs in the papers they
+    reviewed showed the standard error.
+  sources: [weissgerber-2015-graphs]
+  moral: "Know which spread your error bars show."
+  review: reviewed
+  reviewed_by: MAH
+
+# New for ChartFables (2026-12-08): drafts for Mike's review.
+
+- id: un-002
+  type: uncertainty
+  style: spot-the-flaw
+  prompt: >
+    A report shows two groups' mean scores, each with an error bar. The caption reads only
+    "Mean score by group, with error bars."
+  chart:
+    kind: bar
+    title: Mean score by group
+    labels: [Group A, Group B]
+    values: [20, 24]
+    errors: [2, 2]
+    axis: [0, 30]
+    ticks: [0, 10, 20, 30]
+    words: "Group A's mean is 20 and Group B's 24, each with an error bar reaching 2 either way. The axis runs from 0 to 30."
+  ask: What does the caption need to say?
+  choices:
+    - text: "What the error bars show: a standard deviation, a standard error and a confidence interval from the same data can be very different lengths."
+      best: true
+    - text: "Nothing more; error bars always show the same thing."
+    - text: "Only the colors of the bars."
+    - text: "That the axis starts at zero."
+  research_shows: >
+    Wilke shows that error bars can stand for the standard deviation, the standard error or a
+    confidence interval, and says a figure must state which. They differ: the standard error is
+    the standard deviation divided by the square root of the sample size. If each group had 16
+    people, an error bar of 2 that shows the standard error means a standard deviation of 8, 2
+    times the square root of 16, which is 4. The bars themselves are drawn honestly: Group B's
+    is 1.2 times as tall as Group A's, as 24 is to 20.
+  chart_claims:
+    - drawn_ratio: [Group B, Group A]
+      equals: 1.2
+  arithmetic:
+    - product: [2, 4]
+      equals: 8
+  sources: [wilke-uncertainty, weissgerber-2015-graphs]
+  moral: An unlabeled error bar is a guess.
+  review: draft
+  reviewed_by: ""
+
+- id: un-003
+  type: uncertainty
+  style: spot-the-flaw
+  prompt: >
+    Two independent groups' means are shown with 95 percent confidence intervals of the same
+    width. A reader says: "The intervals overlap, so the difference can't be significant."
+  chart:
+    kind: bar
+    title: Mean with 95% confidence interval
+    labels: [Old method, New method]
+    values: [50, 56]
+    errors: [4, 4]
+    axis: [0, 70]
+    ticks: [0, 20, 40, 60]
+    words: "The old method's mean is 50 and the new method's 56, each with a 95 percent interval reaching 4 either way, so the intervals overlap from 52 to 54. The axis runs from 0 to 70."
+  ask: What is wrong with the reader's conclusion?
+  choices:
+    - text: "Overlap doesn't settle it: the interval for the difference itself runs from about 0.34 to 11.66, which leaves out zero."
+      best: true
+    - text: "Nothing; overlapping intervals always mean no significant difference."
+    - text: "The intervals should not overlap at all, so the chart must be wrong."
+    - text: "The difference is significant only if the bars differ by more than 8."
+  research_shows: >
+    Wilke warns that rules of thumb based on whether error bars overlap are not reliable;
+    compute the interval for the difference instead. With two independent intervals of the same
+    width, the difference's interval reaches about 1.414 times as far: 4 times 1.414 is 5.66
+    either side of the difference of 6, from 0.34 to 11.66. That interval leaves out zero, so the
+    difference is significant at the 95 percent level, even though the two intervals overlap.
+  chart_claims:
+    - baseline: 0
+      is: true
+  arithmetic:
+    - difference: [56, 50]
+      equals: 6
+    - product: [4, 1.414]
+      equals: 5.66
+    - difference: [6, 5.66]
+      equals: 0.34
+    - sum: [6, 5.66]
+      equals: 11.66
+    - contains: [0.34, 11.66]
+      value: 0
+      is: false
+  sources: [wilke-uncertainty]
+  moral: Overlapping intervals can still hide a real difference.
+  review: draft
+  reviewed_by: ""
+
+- id: un-004
+  type: uncertainty
+  style: assumption-check
+  prompt: "When one study's error bars are shorter than another's, its data must be less spread out."
+  chart:
+    kind: bar
+    title: Mean with standard error, two studies
+    labels: [Small study, Large study]
+    values: [40, 40]
+    errors: [2, 1]
+    axis: [0, 50]
+    ticks: [0, 10, 20, 30, 40, 50]
+    words: "Both studies have a mean of 40. The small study's error bar reaches 2 either way and the large study's 1. The axis runs from 0 to 50."
+  choices:
+    - text: "Not if the bars show the standard error: it shrinks as the sample grows, even when the data are just as spread out."
+      best: true
+    - text: "Yes. A shorter error bar always means less variable data."
+    - text: "Yes, as long as the means are the same."
+    - text: "No. Error bars have nothing to do with the data."
+  research_shows: >
+    The standard error is the standard deviation divided by the square root of the sample size.
+    If both studies have a standard deviation of 10, a study of 25 people has a standard error of
+    2 (10 divided by 5) and a study of 100 people a standard error of 1 (10 divided by 10). The
+    data are equally spread out; the larger study only pins down the mean better. Both means are
+    drawn the same height: the ratio is 1.
+  chart_claims:
+    - drawn_ratio: [Large study, Small study]
+      equals: 1
+  arithmetic:
+    - ratio: [10, 5]
+      equals: 2
+    - ratio: [10, 10]
+      equals: 1
+  sources: [weissgerber-2015-graphs, wilke-uncertainty]
+  moral: Short error bars can mean more data, not tighter data.
+  review: draft
+  reviewed_by: ""

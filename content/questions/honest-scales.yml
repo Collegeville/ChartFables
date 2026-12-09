@@ -1,0 +1,253 @@
+# honest-scales: seeded from ResearchFables on 2026-12-08 (questions Mike had already reviewed there; wording,
+# sources and morals unchanged; `origin` names the old id). New questions follow the seeds.
+
+- id: hs-001
+  origin: ResearchFables/stat-007
+  type: honest-scales
+  style: assumption-check
+  prompt: "A chart made from accurate numbers can't be misleading."
+  choices:
+    - text: "It can. How the numbers are drawn can make an effect look much bigger or smaller than it is in the data."
+      best: true
+    - text: "True. If the data are right, the chart is right."
+    - text: "True, as long as the chart has a title."
+    - text: "It can, but only if the chart uses color."
+  research_shows: >
+    A chart can distort accurate data through scale, area or perspective. Edward Tufte's "lie
+    factor" compares the size of an effect as drawn with its size in the data; anything far from
+    one means the picture is telling a different story from the numbers.
+  sources: [tufte-vdqi]
+  moral: Check the drawing against the data, not just the data.
+  review: reviewed
+  reviewed_by: MAH
+
+# New for ChartFables (2026-12-08): drafts for Mike's review. Each chart is drawn from the data
+# in the question, and the build checks every chart claim against the drawing.
+
+- id: hs-002
+  type: honest-scales
+  style: spot-the-flaw
+  prompt: >
+    A team's slide shows weekly sign-ups before and after a website redesign, under the headline
+    "Sign-ups quadrupled."
+  chart:
+    kind: bar
+    title: Weekly sign-ups
+    labels: [Before, After]
+    values: [102, 108]
+    axis: [100, 110]
+    ticks: [100, 105, 110]
+    highlight: After
+    words: "Before the redesign, 102 sign-ups a week; after it, 108. The axis runs from 100 to 110."
+  ask: What is wrong with the headline?
+  choices:
+    - text: "The bars start at 100, so the After bar is drawn 4 times as tall, but sign-ups rose only from 102 to 108, about 6 percent."
+      best: true
+    - text: "Nothing; the After bar is plainly four times as tall."
+    - text: "Sign-ups did quadruple, but a line chart would show it better."
+    - text: "The axis should start at 105, to make the change easier to see."
+  research_shows: >
+    A bar's length stands for its amount, so bars must start at zero. Here the axis starts at 100,
+    so the drawn bars are 2 and 8 units tall: the After bar is drawn 4 times as tall as the Before
+    bar, while 108 is only 1.06 times 102. Wilke calls bars with a raised baseline misleading, and
+    Tufte's lie factor measures exactly this gap between the drawing and the data.
+  chart_claims:
+    - baseline: 100
+      is: true
+    - drawn_ratio: [After, Before]
+      equals: 4
+    - value_ratio: [After, Before]
+      equals: 1.06
+  arithmetic:
+    - percent_change: [102, 108]
+      round: 0
+      equals: 6
+  sources: [wilke-proportional-ink, tufte-vdqi]
+  moral: Bars start at zero, or they lie about size.
+  review: draft
+  reviewed_by: ""
+
+- id: hs-003
+  type: honest-scales
+  style: assumption-check
+  prompt: "Every chart's vertical axis must start at zero, or the chart is misleading."
+  chart:
+    kind: line
+    title: A patient's temperature (°C) through one day
+    labels: [6 am, 12 pm, 6 pm, 12 am]
+    series:
+      - name: Temperature
+        values: [36.8, 37.4, 38.1, 37.6]
+    axis: [36, 39]
+    ticks: [36, 37, 38, 39]
+    words: "The temperature was 36.8 at 6 am, 37.4 at noon, 38.1 at 6 pm and 37.6 at midnight. The axis runs from 36 to 39."
+  choices:
+    - text: "No. Bars and shaded areas must start at zero, because their length or area stands for the amount; a line or dot chart may zoom in, as this one does from 36."
+      best: true
+    - text: "Yes. Any axis that doesn't start at zero exaggerates the change."
+    - text: "Yes, unless the chart has a caption explaining it."
+    - text: "No. No chart ever needs to start at zero."
+  research_shows: >
+    Wilke's principle of proportional ink applies to marks whose length or area shows the
+    amount: bars and shaded areas must start at zero. A line or a dot shows a value by its
+    position, so the axis can start where the data are, here at 36 degrees, where a change of
+    one degree matters. Starting this chart at zero would flatten a fever into a straight line.
+  chart_claims:
+    - baseline: 36
+      is: true
+  sources: [wilke-proportional-ink]
+  moral: Bars need zero; lines need a sensible range.
+  review: draft
+  reviewed_by: ""
+
+- id: hs-004
+  type: honest-scales
+  style: spot-the-flaw
+  prompt: >
+    An infographic shows a company's yearly revenue as two squares: 2 million dollars in 2020
+    and 4 million in 2025. The designer doubled the side of the square to show the doubling.
+  chart:
+    kind: squares
+    title: Revenue (millions of dollars)
+    labels: [2020, 2025]
+    values: [2, 4]
+    sized_by: side
+    highlight: 2025
+    words: "Revenue was 2 million dollars in 2020 and 4 million in 2025. Each is drawn as a square whose side grows with the revenue."
+  ask: What does the picture get wrong?
+  choices:
+    - text: "Doubling the side makes the area 4 times as large, so the picture shows revenue quadrupling when it doubled."
+      best: true
+    - text: "Nothing; the side doubled, just as the revenue did."
+    - text: "Squares are fine, but the 2025 square should be 2 times as wide and the same height."
+    - text: "The squares should be drawn in 3D, to show volume."
+  research_shows: >
+    Readers judge a square by its area. Doubling the side multiplies the area by 4, so the 2025
+    square has 4 times the ink of the 2020 square for 2 times the money (sides of 2 and 4 give
+    areas of 4 and 16). Tufte's lie factor
+    compares the change drawn with the change in the data: here the area grew by 300 percent for
+    a 100 percent rise, a lie factor of 3. Wilke notes that area is judged less accurately than
+    length, which is one more reason to use bars.
+  chart_claims:
+    - drawn_ratio: [2025, 2020]
+      equals: 4
+    - value_ratio: [2025, 2020]
+      equals: 2
+    - lie_factor: [2020, 2025]
+      equals: 3
+  arithmetic:
+    - percent_change: [4, 16]
+      equals: 300
+    - percent_change: [2, 4]
+      equals: 100
+  sources: [tufte-vdqi, wilke-proportional-ink]
+  moral: Double the side and you quadruple the ink.
+  review: draft
+  reviewed_by: ""
+
+- id: hs-005
+  type: honest-scales
+  style: spot-the-flaw
+  prompt: >
+    A club's newsletter shows its membership over two years and says, "Membership is climbing:
+    up 8 percent since March."
+  chart:
+    kind: line
+    title: Members at the end of each quarter
+    labels: ["Mar 24", "Jun 24", "Sep 24", "Dec 24", "Mar 25", "Jun 25", "Sep 25", "Dec 25"]
+    series:
+      - name: Members
+        values: [520, 540, 505, 470, 455, 470, 490, 480]
+    axis: [400, 560]
+    ticks: [400, 450, 500, 550]
+    words: "Members: 520 in March 2024, 540 in June, 505 in September, 470 in December; 455 in March 2025, 470 in June, 490 in September and 480 in December. The axis runs from 400 to 560."
+  ask: What is the main problem with the newsletter's claim?
+  choices:
+    - text: "It picks its starting point: from March 2025 membership rose about 8 percent, but over the two years it fell about 8 percent."
+      best: true
+    - text: "The axis starts at 400 instead of zero, so the chart is misleading."
+    - text: "Nothing; the last point is higher than the March point."
+    - text: "The rise should be measured from June 2024, the high point."
+  research_shows: >
+    From 455 in March 2025 to 490 in September is a rise of about 8 percent, so the sentence is
+    true of the months it chose. But the full chart starts at 520 and ends at 480, a fall of 40
+    members, about 8 percent. Tufte's principles of graphical integrity include showing data in context:
+    a range chosen to tell one story can tell the opposite of the whole. The axis starting at
+    400 is not the problem: a line chart may zoom in, as long as it is labeled.
+  chart_claims:
+    - baseline: 400
+      is: true
+  arithmetic:
+    - percent_change: [455, 490]
+      round: 0
+      equals: 8
+    - difference: [520, 480]
+      equals: 40
+    - percent: [40, 520]
+      round: 0
+      equals: 8
+  sources: [tufte-vdqi, wilke-proportional-ink]
+  moral: Ask what happened before the chart begins.
+  review: draft
+  reviewed_by: ""
+
+- id: hs-006
+  type: honest-scales
+  style: assumption-check
+  prompt: "Tilting a pie chart into 3D makes it look better without changing what it shows."
+  choices:
+    - text: "No. In a tilted pie, slices at the front look bigger and slices at the back look smaller than they are, so the 3D changes what readers see."
+      best: true
+    - text: "Yes. The slices keep their angles, so the data are the same."
+    - text: "Yes, as long as each slice is labeled with its percentage."
+    - text: "No. Pie charts should never be used for any data."
+  research_shows: >
+    Wilke calls decorative 3D "unequivocally bad". Tilting a pie puts some slices nearer the
+    reader, where they look larger, and others farther away, where they look smaller, so a
+    quarter of the pie can look like more than a quarter. 3D bars have a similar problem: they
+    look shorter than their true heights.
+  sources: [wilke-no-3d]
+  moral: A third dimension that carries no data only distorts.
+  review: draft
+  reviewed_by: ""
+
+- id: hs-007
+  type: honest-scales
+  style: scene
+  prompt: >
+    A news graphic shows that the average price of a dozen eggs rose from 3.20 dollars last year
+    to 3.60 dollars this year. A reader writes in to complain that the change looks too small.
+  chart:
+    kind: bar
+    title: Average price of a dozen eggs (dollars)
+    labels: [Last year, This year]
+    values: [3.2, 3.6]
+    axis: [0, 4]
+    ticks: [0, 1, 2, 3, 4]
+    words: "Last year, 3.20 dollars; this year, 3.60 dollars. The axis runs from 0 to 4."
+  ask: How should the editors respond?
+  choices:
+    - text: "Keep it: the bars start at zero, so this year's bar is drawn 1.13 times as tall as last year's, just as 3.60 is 1.13 times 3.20."
+      best: true
+    - text: "Start the axis at 3, so readers can see the change."
+    - text: "Redraw the bars in 3D for emphasis."
+    - text: "Make this year's bar twice as tall, since prices went up a lot."
+  research_shows: >
+    The chart is honest. With bars that start at zero, the drawn heights have the same ratio as
+    the prices: 1.13 to 1. A rise from 3.20 to 3.60 is real but modest, and an honest chart shows
+    it as modest. Starting the axis at 3 would leave bars 0.2 and 0.6 tall, drawing this year's 3
+    times as tall as last year's. If the change itself is the story, chart the change.
+  chart_claims:
+    - baseline: 0
+      is: true
+    - drawn_ratio: ["This year", "Last year"]
+      equals: 1.13
+    - value_ratio: ["This year", "Last year"]
+      equals: 1.13
+  arithmetic:
+    - ratio: [0.6, 0.2]
+      equals: 3
+  sources: [wilke-proportional-ink, tufte-vdqi]
+  moral: An honest chart can be undramatic.
+  review: draft
+  reviewed_by: ""

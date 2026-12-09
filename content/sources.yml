@@ -297,3 +297,16 @@
   checked: 2026-12-08
   verified: yes
   notes: Default axis and tick labels are usually too small; check the figure at the size it will be seen.
+
+# Batch 4, read on 2026-12-08.
+- id: wilke-associations
+  kind: textbook
+  citation: Wilke, C. O. Fundamentals of Data Visualization, chapter 12, "Visualizing associations among two or more quantitative variables." O'Reilly Media, 2019.
+  url: https://clauswilke.com/dataviz/visualizing-associations.html
+  checked: 2026-12-08
+  verified: yes
+  notes: >
+    The correlation coefficient runs from -1 to 1 and is unchanged by shifting or rescaling the
+    data. Correlograms are abstract and can mislead; showing raw data is better than derived
+    quantities. Bubble size is harder to judge than position. For paired data, a scatter plot
+    with an x = y diagonal, or a slopegraph for a few cases.

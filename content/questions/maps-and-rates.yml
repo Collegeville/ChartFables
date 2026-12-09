@@ -518,3 +518,101 @@
   moral: Rates matter when the sizes differ.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 4 (2026-12-08): drafts for Mike's review.
+
+- id: mr-014
+  type: maps-and-rates
+  style: assumption-check
+  prompt: >
+    Of 200 staff, 50 cycle to work. One report says 25 percent of staff cycle; another says the
+    ratio of cyclists to other staff is 1 to 3. One of them must be wrong.
+  choices:
+    - text: "No. Both are right: 50 of 200 is a proportion of 25 percent, and 50 cyclists to 150 others is a ratio of 1 to 3."
+      best: true
+    - text: "Yes. The ratio should be 1 to 4."
+    - text: "Yes. The proportion should be 33 percent."
+    - text: "Yes. A ratio and a proportion must always be the same number."
+  research_shows: >
+    The CDC's guide to epidemiology distinguishes a proportion, a part divided by the whole it
+    belongs to, often given per 100 as a percentage, from a ratio, one quantity divided by another.
+    The proportion is 50 out of 200, 25 percent. The ratio compares 50 cyclists with the 150 who
+    don't cycle: 1 to 3.
+  arithmetic:
+    - percent: [50, 200]
+      equals: 25
+    - difference: [200, 50]
+      equals: 150
+    - ratio: [150, 50]
+      equals: 3
+  sources: [cdc-epi-rates]
+  moral: Know whether the bottom is the whole or the rest.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: mr-015
+  type: maps-and-rates
+  style: assumption-check
+  prompt: >
+    Town A reports a rate of 0.5 percent; Town B reports 4 per 1,000. Town B's rate is higher,
+    because 4 is bigger than 0.5.
+  choices:
+    - text: "No. A percent is per 100; multiply by 10 to get per 1,000. Town A's 0.5 percent is 5 per 1,000, higher than Town B's 4."
+      best: true
+    - text: "Yes. 4 is bigger than 0.5."
+    - text: "No. They are equal."
+    - text: "Rates in different forms can never be compared."
+  research_shows: >
+    The CDC's guide writes rates and proportions as a count over a population, times a power of 10:
+    per 100 for a percentage, or per 1,000 or 100,000. To compare, put both on one base. Since
+    1,000 is 10 times 100, 0.5 per 100 is 5 per 1,000, which is more than 4.
+  arithmetic:
+    - product: [0.5, 10]
+      equals: 5
+    - greater: [5, 4]
+      is: true
+  sources: [cdc-epi-rates]
+  moral: Same base before you compare.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: mr-016
+  type: maps-and-rates
+  style: spot-the-flaw
+  prompt: >
+    A news story says road crashes in a growing town rose from 400 to 480 over five years, a
+    sign the roads got more dangerous. The town grew from 50,000 to 80,000 people.
+  chart:
+    kind: bar
+    title: Road crashes per year
+    labels: ["2020", "2025"]
+    values: [400, 480]
+    axis: [0, 600]
+    ticks: [0, 200, 400, 600]
+    words: "There were 400 crashes in 2020 and 480 in 2025, on an axis from 0 to 600."
+  ask: What does the story leave out?
+  choices:
+    - text: "The growth in population: per 1,000 residents, crashes fell from 8 to 6."
+      best: true
+    - text: "Nothing; more crashes means more danger."
+    - text: "That the bars should start at 400."
+    - text: "That crashes should be shown as a pie chart."
+  research_shows: >
+    The counts are right, but the CDC's guide explains that rates put counts in the perspective of
+    the population's size. In 2020, 400 crashes among 50,000 people was 8 per 1,000; in 2025, 480
+    among 80,000 was 6 per 1,000. More crashes happened because more people lived there, and each
+    resident's risk fell.
+  chart_claims:
+    - baseline: 0
+      is: true
+  arithmetic:
+    - ratio: [400, 50000]
+      scale: 1000
+      equals: 8
+    - ratio: [480, 80000]
+      scale: 1000
+      equals: 6
+  sources: [cdc-epi-rates]
+  moral: A growing count can hide a falling rate.
+  review: reviewed
+  reviewed_by: MAH

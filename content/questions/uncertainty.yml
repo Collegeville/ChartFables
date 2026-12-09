@@ -423,3 +423,90 @@
   moral: A smooth line is a choice, not a fact.
   review: reviewed
   reviewed_by: MAH
+
+# Batch 4 (2026-12-08): drafts for Mike's review.
+
+- id: un-014
+  type: uncertainty
+  style: spot-the-flaw
+  prompt: >
+    A dashboard plots each 7-day average of daily cases at the last day of its week. When cases
+    start falling, the average line keeps rising for several more days, and a reader concludes
+    the fall hasn't begun.
+  choices:
+    - text: "An average plotted at the end of its window lags behind the data; center it on its window, or remember that it trails the daily numbers."
+      best: true
+    - text: "Nothing; a moving average always shows turning points first."
+    - text: "The reader is right; the daily numbers are just noise."
+    - text: "Use a 30-day average instead, which turns sooner."
+  research_shows: >
+    Wilke shows that a moving average drawn at the end of its window lags behind the data, while
+    one drawn at the center of its window lines up with it. A 7-day average plotted at day 7
+    still includes the high days before the turn. Longer windows smooth more and lag more.
+  sources: [wilke-trends]
+  moral: A trailing average turns late.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: un-015
+  type: uncertainty
+  style: assumption-check
+  prompt: "If a 100-day moving average shows no dip, the data had no sharp drop."
+  choices:
+    - text: "No. A long window smooths away short drops, even large ones; check the raw data or a shorter window."
+      best: true
+    - text: "Yes. A moving average shows every important change."
+    - text: "Yes, if the window is longer than 30 days."
+    - text: "No. Moving averages make drops look larger than they were."
+  research_shows: >
+    Wilke shows that the longer a moving average's window, the more it removes, and that a
+    100-day average can hide a short but large drop that is plain in the daily data. A smoothed
+    line answers a question about the long run, not about what happened in a given week.
+  sources: [wilke-trends]
+  moral: Smoothing can erase a crash.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: un-016
+  type: uncertainty
+  style: scene
+  prompt: >
+    Your data look like exponential growth, and you want a fitted curve. Your software offers to
+    fit an exponential curve directly to the raw values.
+  choices:
+    - text: "Fit a straight line to the logarithm of the values instead; a direct fit lets the largest values dominate and can miss the small ones."
+      best: true
+    - text: "Fit the exponential directly; it is always the most accurate."
+    - text: "Fit a straight line to the raw values."
+    - text: "Skip the fit and connect the points with a smooth curve."
+  research_shows: >
+    Wilke advises against fitting exponential curves to raw data by least squares, because the
+    largest values dominate the squared errors, so the curve can overshoot or undershoot the small
+    ones. Taking logs turns exponential growth into a straight line, and fitting a line to the
+    transformed data is usually better.
+  sources: [wilke-trends]
+  moral: Straighten the data, then fit the line.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: un-017
+  type: uncertainty
+  style: spot-the-flaw
+  prompt: >
+    A figure shows four groups' means with standard-error bars, but neither the figure nor its
+    caption says how many measurements are behind each mean.
+  choices:
+    - text: "A standard error depends on the sample size, so readers can't tell the spread of the data from these bars; give each group's size, or better, show the points."
+      best: true
+    - text: "Nothing; standard-error bars carry all the needed information."
+    - text: "Only that the bars should be in color."
+    - text: "Replace the standard errors with the sample sizes."
+  research_shows: >
+    The standard error is the standard deviation divided by the square root of the sample size, so
+    the same bar can come from tightly packed data in a small group or widely spread data in a
+    large one. Weissgerber and colleagues recommend showing every data point for small samples,
+    which shows the sample size and the spread at once.
+  sources: [weissgerber-2015-graphs, wilke-uncertainty]
+  moral: An error bar without its n is half a story.
+  review: reviewed
+  reviewed_by: MAH

@@ -1,0 +1,265 @@
+# design-for-reader: seeded from ResearchFables on 2026-12-08 (questions Mike had already reviewed there; wording,
+# sources and morals unchanged; `origin` names the old id). New questions follow the seeds.
+
+- id: dr-001
+  origin: ResearchFables/stat-030
+  type: design-for-reader
+  style: assumption-check
+  prompt: "The default settings in charting software are a safe choice for a figure in a paper."
+  choices:
+    - text: "No. Defaults are made for no one in particular; adjust each figure so it shows its message clearly to its audience."
+      best: true
+    - text: "Yes. Software makers choose the best settings."
+    - text: "Yes, as long as the data are correct."
+    - text: "No. Charting software should never be used for papers."
+  research_shows: >
+    Rougier and colleagues' "Ten Simple Rules for Better Figures" includes not trusting the
+    defaults: default settings are a compromise for every possible use, so a good figure usually
+    needs its scales, labels, line widths and colors chosen for its own purpose.
+  sources: [rougier-2014-figures]
+  moral: Defaults fit everyone a little and your figure not at all.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: dr-002
+  origin: ResearchFables/stat-031
+  type: design-for-reader
+  style: scene
+  prompt: >
+    You are preparing a figure for a report. It looks clear to you, and you plan to put it in
+    without a caption to save space.
+  choices:
+    - text: "Write a caption that explains what the figure shows and how to read it; readers often look at figures before, or instead of, the text."
+      best: true
+    - text: "Leave it without a caption, since the figure is clear."
+    - text: "Put the explanation only in the main text."
+    - text: "Add a title with the figure's file name."
+  research_shows: >
+    One of Rougier and colleagues' rules for better figures is that captions are not optional. The
+    caption is where readers learn what they are looking at and how to read the figure.
+  sources: [rougier-2014-figures]
+  moral: A figure without a caption leaves readers guessing.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: dr-003
+  origin: ResearchFables/stat-032
+  type: design-for-reader
+  style: spot-the-flaw
+  prompt: >
+    A bar chart compares four numbers. To look impressive, it adds 3D bars, a shaded background,
+    gridlines in bright colors, and a picture behind the bars.
+  choices:
+    - text: "The decoration distracts from the four numbers and can distort them; remove anything that doesn't help the reader understand the data."
+      best: true
+    - text: "Nothing: decoration makes readers pay attention."
+    - text: "It needs more colors to tell the bars apart."
+    - text: "It should be a pie chart instead."
+  research_shows: >
+    Rougier and colleagues' rules for better figures include avoiding chartjunk: decoration that
+    adds nothing to the data. Their rule against misleading the reader also warns against 3D
+    charts for comparing quantities, since they make values harder to read accurately.
+  sources: [rougier-2014-figures]
+  moral: Every mark on a chart should help show the data.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: dr-004
+  origin: ResearchFables/stat-033
+  type: design-for-reader
+  style: assumption-check
+  prompt: "Using as many different colors as possible makes a figure easier to read."
+  choices:
+    - text: "No. Color works best when it is used on purpose, to separate or highlight what matters; too many colors make a figure harder to read."
+      best: true
+    - text: "Yes. More colors give the reader more information."
+    - text: "Yes, especially bright ones."
+    - text: "No. Scientific figures should never use color."
+  research_shows: >
+    Rougier and colleagues' rules for better figures include using color effectively: color should
+    carry meaning, such as marking groups or drawing the eye to the main result. Colors chosen only
+    for variety compete for attention and hide the message.
+  sources: [rougier-2014-figures]
+  moral: Use color to say something.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: dr-005
+  origin: ResearchFables/stat-038
+  type: design-for-reader
+  style: scene
+  prompt: >
+    You are making a figure for a talk to first-year students. You start from the detailed figure
+    you made for a specialist journal.
+  choices:
+    - text: "Redesign it for this audience: fewer details, larger text, and only the point the students need to see."
+      best: true
+    - text: "Use the journal figure as it is, since it is accurate."
+    - text: "Add more detail, so the students learn everything."
+    - text: "Leave out the figure, since students can't read charts."
+  research_shows: >
+    The first of Rougier and colleagues' rules for better figures is to know your audience. A
+    figure for specialists, for students or for the public should differ, because each group
+    brings different background to it.
+  sources: [rougier-2014-figures]
+  moral: Design a figure for the people who will read it.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: dr-006
+  origin: ResearchFables/stat-039
+  type: design-for-reader
+  style: assumption-check
+  prompt: "A good figure shows as much of the data as possible and lets readers find the message themselves."
+  choices:
+    - text: "No. Decide what the figure should say first, then design it so that message is easy to see."
+      best: true
+    - text: "Yes. Choosing a message would bias the figure."
+    - text: "Yes, as long as the axes are labeled."
+    - text: "No. A figure should show only one number."
+  research_shows: >
+    Rougier and colleagues' rules for better figures include identifying your message: each figure
+    should have a clear purpose, and its design should serve that purpose. A figure that tries to
+    show everything often shows nothing clearly.
+  sources: [rougier-2014-figures]
+  moral: Know what your figure is for before you draw it.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: dr-007
+  origin: ResearchFables/stat-040
+  type: design-for-reader
+  style: scene
+  prompt: >
+    You are moving a figure from your paper onto a poster that people will read from a few steps
+    away.
+  choices:
+    - text: "Adapt it to the poster: larger text and thicker lines, and simpler, so it reads at a distance."
+      best: true
+    - text: "Paste it in at the same size, since it worked in the paper."
+    - text: "Shrink it to fit more figures on the poster."
+    - text: "Replace it with a table of the numbers."
+  research_shows: >
+    Rougier and colleagues' rules for better figures include adapting the figure to its medium. A
+    figure on a poster or a slide is seen differently from one on a printed page, so its sizes and
+    level of detail should change.
+  sources: [rougier-2014-figures]
+  moral: The same figure needs a different design on a poster.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: dr-008
+  origin: ResearchFables/stat-041
+  type: design-for-reader
+  style: assumption-check
+  prompt: "When a figure has to choose between looking beautiful and showing its message clearly, beauty should win."
+  choices:
+    - text: "No. A figure exists to communicate; clarity of the message comes first, and style should support it."
+      best: true
+    - text: "Yes. Readers remember beautiful figures."
+    - text: "Yes, in a talk, but not in a paper."
+    - text: "No. Figures should be as plain as possible, with no design at all."
+  research_shows: >
+    One of Rougier and colleagues' rules for better figures is that message trumps beauty. A
+    striking design that hides or distorts the message makes a worse scientific figure than a
+    plain one that shows it clearly.
+  sources: [rougier-2014-figures]
+  moral: A figure is for understanding first.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: dr-009
+  origin: ResearchFables/stat-042
+  type: design-for-reader
+  style: assumption-check
+  prompt: "Any program that can draw a chart is good enough for any figure."
+  choices:
+    - text: "No. Different tools suit different jobs; choose one that can make the figure you need, rather than settling for what one tool does easily."
+      best: true
+    - text: "Yes. All charting programs make the same figures."
+    - text: "Yes, if it is the program you know best."
+    - text: "No. Figures should only be drawn by hand."
+  research_shows: >
+    The last of Rougier and colleagues' rules for better figures is to get the right tool. The
+    tool shapes what is easy to draw, so a figure can end up showing what the software makes
+    convenient instead of what the message needs.
+  sources: [rougier-2014-figures]
+  moral: Pick the tool for the figure, not the figure for the tool.
+  review: reviewed
+  reviewed_by: MAH
+
+# New for ChartFables (2026-12-08): drafts for Mike's review.
+
+- id: dr-010
+  type: design-for-reader
+  style: spot-the-flaw
+  prompt: >
+    A figure in a report compares two regions. Its vertical axis has numbers but no title or
+    unit, and the caption says only "North and South."
+  chart:
+    kind: bar
+    title: North and South
+    labels: [North, South]
+    values: [12, 18]
+    axis: [0, 20]
+    ticks: [0, 5, 10, 15, 20]
+    words: "North is 12 and South is 18, on an axis from 0 to 20 with no title or unit."
+  ask: What is the main flaw?
+  choices:
+    - text: "Readers can't tell what 12 and 18 measure; the axis needs a title naming the variable and its unit."
+      best: true
+    - text: "The bars should start at 10 to show the difference."
+    - text: "The two bars should be different colors."
+    - text: "Nothing; the numbers speak for themselves."
+  research_shows: >
+    Wilke's guidance on titles and captions: every figure needs a title, and an axis title names
+    the variable and, for numbers, its units. Only self-explanatory labels, such as years, may be
+    left off. Twelve what? Percent, millions of dollars, degrees? The bars are drawn honestly
+    from zero; it is the reader who is left guessing.
+  chart_claims:
+    - baseline: 0
+      is: true
+  sources: [wilke-titles]
+  moral: A number without a unit says nothing.
+  review: draft
+  reviewed_by: ""
+
+- id: dr-011
+  type: design-for-reader
+  style: assumption-check
+  prompt: "Using red and green to tell two lines apart works for every reader."
+  choices:
+    - text: "No. About 8 percent of men and 0.5 percent of women have some color-vision deficiency, and red-green contrasts are a common problem; choose a safe palette and label the lines directly."
+      best: true
+    - text: "Yes. Red and green are opposite colors, so they are the easiest to tell apart."
+    - text: "Yes, as long as the colors are bright."
+    - text: "No. Charts should only ever be printed in black and white."
+  research_shows: >
+    Wilke notes that about 8 percent of men and 0.5 percent of women have some form of
+    color-vision deficiency, and that red-green contrasts are not safe for them. He recommends
+    palettes designed to stay distinct, such as Okabe-Ito, testing figures with a simulator,
+    and labeling lines directly so color isn't the only clue.
+  sources: [wilke-color]
+  moral: Don't make color the only clue.
+  review: draft
+  reviewed_by: ""
+
+- id: dr-012
+  type: design-for-reader
+  style: assumption-check
+  prompt: "A rainbow color scale is a good default for showing a continuous quantity, such as temperature, on a map."
+  choices:
+    - text: "No. The rainbow doesn't run steadily from light to dark, so it invents sharp boundaries and hides gradual changes; a scale from light to dark is easier to read."
+      best: true
+    - text: "Yes. More colors show more detail."
+    - text: "Yes, because everyone knows the order of the rainbow."
+    - text: "No. Maps should never use color."
+  research_shows: >
+    Wilke calls the rainbow scale highly non-monotonic: its brightness rises and falls along the
+    scale, so some stretches of the data look like sharp jumps and others look flat. Converting
+    such a figure to grayscale makes the problem plain. A sequential scale, from light to dark,
+    keeps more and less in order.
+  sources: [wilke-color]
+  moral: Let darker mean more.
+  review: draft
+  reviewed_by: ""

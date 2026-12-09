@@ -1,0 +1,81 @@
+/* ChartFables: the question card, choices, and "How to read it". Colors come from
+   FablesCore's shared variables, so light and dark themes both work. */
+.cf-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin: 0 0 8px; color: var(--muted); font-size: 0.9rem; }
+.cf-badge { font-size: 1.1rem; }
+.cf-draft { padding: 1px 8px; border: 1px dashed var(--muted); border-radius: 999px; font-size: 0.8rem; }
+
+.cf-card { margin: 0 0 10px; padding: 12px 14px; border-left: 4px solid var(--accent); border-radius: 6px; background: var(--surface, var(--paper)); }
+.cf-lead { margin: 0 0 4px; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
+.cf-prompt { margin: 0; line-height: 1.5; }
+.cf-assumption-check .cf-prompt { font-style: italic; }
+.cf-ask { margin: 0 0 4px; font-weight: 700; }
+
+.cf-choices { display: grid; gap: 8px; margin: 8px 0 0; padding: 0; list-style: none; }
+.cf-choice {
+  display: flex; gap: 10px; align-items: flex-start; width: 100%; padding: 10px 12px;
+  border: 1px solid var(--line); border-radius: 8px; background: var(--paper); color: var(--ink);
+  font: inherit; line-height: 1.45; text-align: left; cursor: pointer;
+}
+.cf-choice:hover:not(:disabled) { border-color: var(--accent); }
+.cf-choice:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.cf-choice:disabled { cursor: default; }
+.cf-choice.tried { color: var(--muted); }
+.cf-choice.tried > span:last-child { text-decoration: line-through; }
+.cf-choice.is-answer { border: 2px solid var(--good); background: var(--good-soft); color: var(--ink); }
+.cf-letter { flex: none; min-width: 1.2em; font-weight: 700; color: var(--muted); }
+
+.cf-shows { margin: 10px 0; text-align: left; }
+.cf-shows h3 { margin: 0 0 6px; font-size: 1rem; }
+.cf-shows p { margin: 0 0 8px; line-height: 1.5; }
+.cf-note { font-size: 0.9rem; }
+.cf-sources { margin: 0; padding-left: 18px; font-size: 0.85rem; line-height: 1.45; }
+.cf-sources a { color: inherit; font-weight: 700; }
+.cf-checked { color: var(--muted); }
+
+/* Reading Papers: a table or figure the passage describes, with the same numbers in words. */
+.cf-table { margin: 10px 0 0; }
+.cf-table-scroll { overflow-x: auto; }
+.cf-table table { border-collapse: collapse; font-size: 0.92rem; }
+.cf-table caption { caption-side: top; text-align: left; font-weight: 700; padding: 0 0 4px; white-space: nowrap; }
+.cf-table th, .cf-table td { padding: 4px 10px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+.cf-table thead th { color: var(--muted); font-weight: 600; }
+.cf-table tbody th, .cf-table thead th:first-child { text-align: left; }
+.cf-table tbody th { font-weight: 600; }
+.cf-table-words { margin: 6px 0 0; color: var(--muted); font-size: 0.85rem; line-height: 1.45; }
+.cf-table-words span { font-weight: 700; }
+
+/* Charts: drawn by tools/chart.js from the question's data. Colors follow the theme. */
+.cf-figure { margin: 10px 0 0; }
+.cf-chart-title { margin: 0 0 4px; font-weight: 700; font-size: 0.92rem; }
+.cf-chart-box { max-width: 420px; }
+.cf-chart { display: block; width: 100%; height: auto; color: var(--ink); font: 11px system-ui, sans-serif; }
+.cf-chart { --cf-bar: #8a7360; --cf-hi: #0891b2; --cf-c0: #0e7490; --cf-c1: #c2410c; --cf-c2: #6d28d9; --cf-c3: #15803d; --cf-c4: #b45309; --cf-c5: #be185d;
+  --cf-t0: #f3e8dc; --cf-t1: #dcbfa0; --cf-t2: #a8774d; --cf-t3: #6b4423; }
+:root[data-theme="dark"] .cf-chart { --cf-bar: #b8a594; --cf-hi: #22d3ee; --cf-c0: #22d3ee; --cf-c1: #fb923c; --cf-c2: #a78bfa; --cf-c3: #4ade80; --cf-c4: #fbbf24; --cf-c5: #f472b6; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .cf-chart { --cf-bar: #b8a594; --cf-hi: #22d3ee; --cf-c0: #22d3ee; --cf-c1: #fb923c; --cf-c2: #a78bfa; --cf-c3: #4ade80; --cf-c4: #fbbf24; --cf-c5: #f472b6; }
+}
+.cf-chart text { fill: currentColor; }
+.cf-tick, .cf-label, .cf-key { font-size: 10px; }
+.cf-tick { fill: var(--muted) !important; }
+.cf-grid { stroke: var(--line); stroke-width: 0.6; }
+.cf-axis { stroke: currentColor; stroke-width: 1; }
+.cf-bar { fill: var(--cf-bar); }
+.cf-bar.cf-hi { fill: var(--cf-hi); }
+.cf-err { stroke: currentColor; stroke-width: 1.4; fill: none; }
+.cf-line { fill: none; stroke-width: 2.2; stroke-linejoin: round; }
+.cf-line.cf-s0, .cf-pt.cf-s0 { stroke: var(--cf-c0); }
+.cf-line.cf-s1, .cf-pt.cf-s1 { stroke: var(--cf-c1); }
+.cf-pt { fill: var(--paper); stroke-width: 2; }
+.cf-key.cf-s0 { fill: var(--cf-c0); } .cf-key.cf-s1 { fill: var(--cf-c1); }
+.cf-dot { fill: var(--cf-c0); fill-opacity: 0.8; }
+.cf-mean { stroke: currentColor; stroke-width: 2; }
+.cf-slice { stroke: var(--paper); stroke-width: 1.5; }
+.cf-slice.cf-s0 { fill: var(--cf-c0); } .cf-slice.cf-s1 { fill: var(--cf-c1); } .cf-slice.cf-s2 { fill: var(--cf-c2); }
+.cf-slice.cf-s3 { fill: var(--cf-c3); } .cf-slice.cf-s4 { fill: var(--cf-c4); } .cf-slice.cf-s5 { fill: var(--cf-c5); }
+.cf-tile { stroke: var(--line); stroke-width: 1; }
+.cf-tile.cf-b0 { fill: var(--cf-t0); } .cf-tile.cf-b1 { fill: var(--cf-t1); } .cf-tile.cf-b2 { fill: var(--cf-t2); } .cf-tile.cf-b3 { fill: var(--cf-t3); }
+.cf-tile-label { font-size: 10px; }
+.cf-chart .cf-lb0, .cf-chart .cf-lb1 { fill: #2b1d12; }
+.cf-chart .cf-lb2, .cf-chart .cf-lb3 { fill: #fff; }
+/* The map scale stays the same in both themes, so darker always means more. */

@@ -1,0 +1,1 @@
+ChartFables icon: a small bar chart on a baseline, with one bar in the accent color

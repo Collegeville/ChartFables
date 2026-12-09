@@ -1,0 +1,216 @@
+# right-chart: seeded from ResearchFables on 2026-12-08 (questions Mike had already reviewed there; wording,
+# sources and morals unchanged; `origin` names the old id). New questions follow the seeds.
+
+- id: rc-001
+  origin: ResearchFables/stat-057
+  type: right-chart
+  style: assumption-check
+  prompt: >
+    A bar graph of each group's mean, with error bars, shows readers what they need to know
+    about continuous data.
+  choices:
+    - text: "No. Many different sets of data can produce the same bar graph, and the full data may point to different conclusions than the summary does."
+      best: true
+    - text: "Yes, the mean and error bar summarize the data completely."
+    - text: "Yes, as long as the error bars show the standard deviation."
+    - text: "No, continuous data should only be shown in tables."
+  research_shows: >
+    Weissgerber and colleagues explain that bar graphs are designed for categorical
+    variables, yet are widely used for continuous data. Many different distributions can
+    lead to the same bar graph, and the full data may suggest different conclusions: in
+    their examples, an apparent difference is driven by one outlier, or hides two distinct
+    clusters. Summaries also lead readers to assume the data are normally distributed with
+    no outliers.
+  sources: [weissgerber-2015-graphs]
+  moral: "Show the data, not just the mean."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: rc-002
+  origin: ResearchFables/stat-058
+  type: right-chart
+  style: assumption-check
+  prompt: >
+    With only four measurements in each group, a box plot is the best way to show how the
+    data are distributed.
+  choices:
+    - text: "No. With so few values, show every point, for example in a dot plot; box plots and histograms are hard to interpret with this little data."
+      best: true
+    - text: "Yes, box plots show the median and the spread at a glance."
+    - text: "No, a histogram is better for small groups."
+    - text: "No, a bar graph of the mean is clearer for small groups."
+  research_shows: >
+    Weissgerber and colleagues found that in physiology papers the median of the smallest
+    group size in a figure was four. They write that summary statistics are only meaningful
+    when there are enough data to summarize, and recommend univariate scatterplots (dot
+    plots of every value) for such small samples, since box plots and histograms would be
+    difficult to interpret.
+  sources: [weissgerber-2015-graphs]
+  moral: "Too few points to summarize? Show them all."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: rc-003
+  origin: ResearchFables/stat-060
+  type: right-chart
+  style: spot-the-flaw
+  prompt: >
+    Each participant is measured under two conditions. The paper shows the results as two
+    bars, one per condition, each with its mean and an error bar.
+  choices:
+    - text: "The bars hide the pairing: readers can't see whether each person changed in the same direction. Show each participant's two values linked, or the differences."
+      best: true
+    - text: "Nothing; two bars are the standard way to show two conditions."
+    - text: "Only that the error bars should show the standard deviation."
+    - text: "Only that the bars should be in different colors."
+  research_shows: >
+    Weissgerber and colleagues note that bar graphs of paired data wrongly suggest the
+    groups are independent, and give no information about whether changes are consistent
+    across individuals. In their examples, data with nearly identical means and error bars
+    show every person improving, no consistent change, or separate responders and
+    non-responders. Scatterplots that link each person's values, or plot the differences,
+    reveal these patterns.
+  sources: [weissgerber-2015-graphs]
+  moral: "Paired data deserve a paired picture."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: rc-004
+  origin: ResearchFables/rev-030
+  type: right-chart
+  style: scene
+  prompt: >
+    You are reviewing a paper whose groups have three to six animals each. All of its
+    figures are bar graphs of means and standard errors.
+  choices:
+    - text: "Ask the authors to show the individual data points, for example in dot plots, so readers can see the distributions, outliers and sample sizes."
+      best: true
+    - text: "Accept them; bar graphs are standard in the field."
+    - text: "Ask for the standard deviation instead, and nothing more."
+    - text: "Ask the authors to drop the figures and use tables."
+  research_shows: >
+    Weissgerber and colleagues recommend that journals change their editorial policies and
+    peer review practices to discourage bar graphs of continuous data and encourage
+    univariate scatterplots, box plots and histograms. For small samples, showing every data
+    point lets readers detect violations of statistical assumptions and judge whether other
+    analyses would have given different results.
+  sources: [weissgerber-2015-graphs]
+  moral: "Ask to see the data behind the bars."
+  review: reviewed
+  reviewed_by: MAH
+
+# New for ChartFables (2026-12-08): drafts for Mike's review.
+
+- id: rc-005
+  type: right-chart
+  style: spot-the-flaw
+  prompt: >
+    A survey asked staff which of six snacks to stock. The report shows the answers as a pie
+    chart and asks readers to decide which snack won.
+  chart:
+    kind: pie
+    title: Favorite snack (percent of staff)
+    labels: [Apples, Pretzels, Yogurt, Nuts, Crackers, Granola]
+    values: [18, 17, 16, 17, 16, 16]
+    words: "Apples 18 percent, Pretzels 17, Yogurt 16, Nuts 17, Crackers 16 and Granola 16."
+  ask: What is the problem with this chart for this question?
+  choices:
+    - text: "Six slices this close are very hard to rank by eye; a bar chart sorted by size would show that Apples won, narrowly."
+      best: true
+    - text: "Nothing; the largest slice is easy to spot."
+    - text: "The pie should be drawn in 3D so the slices stand out."
+    - text: "The percentages should add up to more than 100."
+  research_shows: >
+    Apples take 18 percent of the circle and Pretzels and Nuts 17 percent each: differences of
+    one point are nearly invisible as angles. Wilke notes that pie charts work well for simple
+    fractions such as a half or a quarter, while side-by-side bars are better for comparing
+    the individual parts directly, because lengths are easier to compare than angles.
+  chart_claims:
+    - slice_percent: Apples
+      equals: 18
+    - slice_percent: Nuts
+      equals: 17
+  arithmetic:
+    - sum: [18, 17, 16, 17, 16, 16]
+      equals: 100
+  sources: [wilke-proportions]
+  moral: To compare parts, line them up as bars.
+  review: draft
+  reviewed_by: ""
+
+- id: rc-006
+  type: right-chart
+  style: scene
+  prompt: >
+    A colleague redrawing your budget figure says pie charts are always wrong and should be
+    replaced with bars. Your figure shows how one grant is split.
+  chart:
+    kind: pie
+    title: How the grant is spent (percent)
+    labels: [Salaries, Equipment, Travel]
+    values: [50, 25, 25]
+    words: "Salaries take 50 percent of the grant, equipment 25 and travel 25."
+  choices:
+    - text: "Keep the pie: it shows simple fractions of a single whole, a half and two quarters, which is what pies show well."
+      best: true
+    - text: "Agree, and switch to bars; pies are never a good choice."
+    - text: "Switch to a 3D pie, which is easier to read."
+    - text: "Replace it with a line chart."
+  research_shows: >
+    Wilke defends pie charts in some cases: they work well for simple fractions such as a half,
+    a third or a quarter, and for small datasets that make up one whole. Here salaries take 50
+    percent and the other two 25 percent each, which a reader sees at a glance. Bars are better
+    when readers must compare many similar parts.
+  chart_claims:
+    - slice_percent: Salaries
+      equals: 50
+    - slice_percent: Travel
+      equals: 25
+  sources: [wilke-proportions]
+  moral: No chart type is always wrong; fit it to the job.
+  review: draft
+  reviewed_by: ""
+
+- id: rc-007
+  type: right-chart
+  style: spot-the-flaw
+  prompt: >
+    A paper's bar graph showed the Treated group's mean far above the Control group's. Here are
+    the same four values per group, drawn as dots, with each group's mean as a short line.
+  chart:
+    kind: dots
+    title: Score in each group (each dot is one sample)
+    groups:
+      - name: Control
+        values: [4.1, 4.3, 4.0, 4.2]
+      - name: Treated
+        values: [3.9, 4.0, 4.1, 9.6]
+    mean: true
+    axis: [0, 10]
+    ticks: [0, 2, 4, 6, 8, 10]
+    words: "Control: 4.1, 4.3, 4.0 and 4.2. Treated: 3.9, 4.0, 4.1 and 9.6. The axis runs from 0 to 10."
+  ask: What do the dots show that the bars hid?
+  choices:
+    - text: "One Treated value, 9.6, pulls its mean up; the other three sit right among the Control values."
+      best: true
+    - text: "The Treated group is higher across the board, as the bars said."
+    - text: "The Control group is more spread out than the Treated group."
+    - text: "Nothing; dots and bars of the means always tell the same story."
+  research_shows: >
+    The Treated mean is 5.4 and the Control mean 4.15, so Treated comes out 1.3 times as high:
+    a bar graph of the means shows a clear difference. The dots show where it comes from: one
+    value of 9.6. Weissgerber and colleagues give this very example, a difference driven by a
+    single outlier, as a reason to show every point when samples are small.
+  chart_claims:
+    - value_ratio: [Treated, Control]
+      round: 1
+      equals: 1.3
+  arithmetic:
+    - mean: [3.9, 4.0, 4.1, 9.6]
+      equals: 5.4
+    - mean: [4.1, 4.3, 4.0, 4.2]
+      equals: 4.15
+  sources: [weissgerber-2015-graphs]
+  moral: One point can make a mean; the dots show which.
+  review: draft
+  reviewed_by: ""

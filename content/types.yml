@@ -1,0 +1,32 @@
+# The puzzle types. A new type is one entry here plus a file in questions/ (and a label for
+# Skills comes from `name`). Keep `id` fixed once questions use it.
+#
+#   passages: true  the Reading Papers rules (shared with ResearchFables, in tools/content.js): the
+#                   choices are a short passage's own sentences, with its table and arithmetic.
+#   lead:           replaces the style's lead for this type.
+- id: honest-scales
+  name: Honest Scales
+  badge: "📏"
+  about: Is the picture drawn to the same scale as the numbers?
+- id: right-chart
+  name: Right Chart
+  badge: "📊"
+  about: Does the kind of chart fit the data and the question?
+- id: read-the-table
+  name: Read the Table
+  badge: "🧾"
+  about: Does the text say only what its table or figure shows?
+  passages: true
+  lead: The paper
+- id: uncertainty
+  name: Uncertainty
+  badge: "🎯"
+  about: Error bars, intervals, and how sure a picture really is.
+- id: design-for-reader
+  name: Design for the Reader
+  badge: "✏️"
+  about: Captions, audience, color and clutter.
+- id: maps-and-rates
+  name: Maps and Rates
+  badge: "🗺️"
+  about: Counts or rates, and maps that only show where people live.

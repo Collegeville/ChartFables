@@ -1,0 +1,520 @@
+# read-the-table: seeded from ResearchFables on 2026-12-08 (questions Mike had already reviewed there; wording,
+# sources and morals unchanged; `origin` names the old id). New questions follow the seeds.
+
+- id: rt-001
+  origin: ResearchFables/read-013
+  type: read-the-table
+  kind: table
+  style: spot-the-flaw
+  prompt: >
+    Table 1 shows first-year enrollment in the program from 2019 to 2023. Enrollment rose every
+    year. Enrollment was higher in 2023 than in 2019. The largest single-year gain came between
+    2021 and 2022.
+  table:
+    caption: "Table 1. First-year enrollment"
+    columns: [Year, Students]
+    rows:
+      - [2019, 410]
+      - [2020, 432]
+      - [2021, 425]
+      - [2022, 451]
+      - [2023, 468]
+    words: "Enrollment was 410 in 2019, 432 in 2020, 425 in 2021, 451 in 2022 and 468 in 2023."
+  ask: Which sentence does the table not support?
+  choices:
+    - text: "Enrollment rose every year."
+      best: true
+    - text: "Enrollment was higher in 2023 than in 2019."
+    - text: "The largest single-year gain came between 2021 and 2022."
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    Enrollment fell from 432 in 2020 to 425 in 2021, so it did not rise every year. The other two
+    sentences hold: 468 is more than 410, and the gain from 2021 to 2022 (26 students) is larger
+    than 22, 17 or the dip. The Corpus guide to abstracts asks for results stated in numbers a
+    reader can check, which is exactly how this one is caught.
+  sources: [corpus-abstracts]
+  arithmetic:
+    - increasing: [410, 432, 425, 451, 468]
+      is: false
+    - greater: [468, 410]
+      is: true
+    - difference: [451, 425]
+      equals: 26
+    - difference: [432, 410]
+      equals: 22
+    - difference: [468, 451]
+      equals: 17
+  moral: Check the numbers behind every summary word.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: rt-002
+  origin: ResearchFables/read-014
+  type: read-the-table
+  kind: table
+  style: spot-the-flaw
+  prompt: >
+    Table 2 compares the accuracy of two image classifiers on three test sets. Method A
+    outperforms Method B on every test set. Method B does best on the Streets set. Both methods do
+    worst on the Night set.
+  table:
+    caption: "Table 2. Accuracy (percent) by test set"
+    columns: [Test set, Method A, Method B]
+    rows:
+      - [Streets, 91.2, 92.5]
+      - [Parks, 88.4, 85.1]
+      - [Night, 76.9, 74.3]
+    words: "On Streets, A scored 91.2 and B 92.5. On Parks, A 88.4 and B 85.1. On Night, A 76.9 and B 74.3."
+  ask: Which sentence does the table not support?
+  choices:
+    - text: "Method A outperforms Method B on every test set."
+      best: true
+    - text: "Method B does best on the Streets set."
+    - text: "Both methods do worst on the Night set."
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    On Streets, Method B scored 92.5 and Method A 91.2, so A did not win every set. The other
+    sentences hold: Streets is B's best set, and Night is the lowest for both. The CONSORT
+    guidance for abstracts asks that conclusions stay consistent with the results reported.
+  sources: [consort-abstracts-2008]
+  arithmetic:
+    - greater: [92.5, 91.2]
+      is: true
+    - greater: [88.4, 85.1]
+      is: true
+    - greater: [76.9, 74.3]
+      is: true
+  moral: "\"Every\" needs every row."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: rt-003
+  origin: ResearchFables/read-015
+  type: read-the-table
+  kind: table
+  style: spot-the-flaw
+  prompt: >
+    Table 3 shows surgical-site infection rates before and after a new cleaning protocol. Infection
+    rates doubled after the protocol began. The rise was seen in both hospitals. Hospital West had
+    the higher rate in both periods.
+  table:
+    caption: "Table 3. Infection rate (percent of operations)"
+    columns: [Hospital, Before, After]
+    rows:
+      - [East, 4.1, 6.2]
+      - [West, 5.0, 7.4]
+    words: "East went from 4.1 to 6.2 percent; West went from 5.0 to 7.4 percent."
+  ask: Which sentence does the table not support?
+  choices:
+    - text: "Infection rates doubled after the protocol began."
+      best: true
+    - text: "The rise was seen in both hospitals."
+    - text: "Hospital West had the higher rate in both periods."
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    The rates rose by about half, not double: 6.2 is about 1.5 times 4.1, not 2 times, and 7.4 is
+    about 1.5 times 5.0. The other two sentences hold. Getting the size of a change right matters as much
+    as its direction; the CONSORT guidance for abstracts asks for the size of each result, not
+    just whether it went up or down.
+  sources: [consort-abstracts-2008, corpus-abstracts]
+  arithmetic:
+    - ratio: [6.2, 4.1]
+      equals: 1.5
+      round: 1
+    - ratio: [7.4, 5.0]
+      equals: 1.5
+      round: 1
+    - ratio: [6.2, 4.1]
+      not: 2
+      round: 1
+  moral: Up by half is not double.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: rt-004
+  origin: ResearchFables/read-016
+  type: read-the-table
+  kind: table
+  style: spot-the-flaw
+  prompt: >
+    Table 4 shows average reading scores before and after the summer program. Scores rose in every
+    grade. Grade 3 gained the most points. The average score in grade 3 rose by 6 percent.
+  table:
+    caption: "Table 4. Average reading score (0 to 100)"
+    columns: [Grade, Before, After]
+    rows:
+      - [Grade 3, 60, 66]
+      - [Grade 4, 70, 74]
+      - [Grade 5, 75, 78]
+    words: "Grade 3 went from 60 to 66, grade 4 from 70 to 74, and grade 5 from 75 to 78."
+  ask: Which sentence does the table not support?
+  choices:
+    - text: "Scores rose in every grade."
+    - text: "Grade 3 gained the most points."
+    - text: "The average score in grade 3 rose by 6 percent."
+      best: true
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    Grade 3 rose 6 points, from 60 to 66, which is a 10 percent increase, not 6 percent. Points and
+    percent are different measures, and mixing them changes the size of the claim. The other
+    sentences hold: every grade rose, and grade 3's 6 points beat 4 and 3.
+  sources: [corpus-abstracts]
+  arithmetic:
+    - difference: [66, 60]
+      equals: 6
+    - percent_change: [60, 66]
+      equals: 10
+    - percent_change: [60, 66]
+      not: 6
+  moral: Points and percent are not the same thing.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: rt-005
+  origin: ResearchFables/read-017
+  type: read-the-table
+  kind: table
+  style: spot-the-flaw
+  prompt: >
+    Table 5 shows average test scores for three teaching methods. Group B scored highest. Group A
+    scored lowest. All three groups had the same number of students.
+  table:
+    caption: "Table 5. Test scores by teaching method"
+    columns: [Group, Students, Average score]
+    rows:
+      - [A, 30, 71.0]
+      - [B, 30, 74.5]
+      - [C, 30, 76.2]
+    words: "Groups A, B and C each had 30 students; their averages were 71.0, 74.5 and 76.2."
+  ask: Which sentence does the table not support?
+  choices:
+    - text: "Group B scored highest."
+      best: true
+    - text: "Group A scored lowest."
+    - text: "All three groups had the same number of students."
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    Group C's average, 76.2, is higher than Group B's 74.5. A sentence like this is easy to write
+    from memory and easy to miss in review, which is why each claim in the text should be checked
+    against the table it describes.
+  sources: [corpus-abstracts]
+  arithmetic:
+    - greater: [76.2, 74.5]
+      is: true
+    - greater: [74.5, 71.0]
+      is: true
+  moral: Read the table, not your memory of it.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: rt-006
+  origin: ResearchFables/read-018
+  type: read-the-table
+  kind: table
+  style: spot-the-flaw
+  prompt: >
+    Table 6 shows how many patients enrolled at each site. Across the three sites, 312 patients
+    enrolled. Site 2 enrolled the most patients. Site 3 enrolled fewer than half as many as Site 2.
+  table:
+    caption: "Table 6. Enrollment by site"
+    columns: [Site, Patients]
+    rows:
+      - [Site 1, 94]
+      - [Site 2, 148]
+      - [Site 3, 60]
+    words: "Site 1 enrolled 94 patients, Site 2 enrolled 148, and Site 3 enrolled 60."
+  ask: Which sentence does the table not support?
+  choices:
+    - text: "Across the three sites, 312 patients enrolled."
+      best: true
+    - text: "Site 2 enrolled the most patients."
+    - text: "Site 3 enrolled fewer than half as many as Site 2."
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    The sites add up to 302, not 312. The other sentences hold: 148 is the largest, and 60 is less
+    than half of 148 (74). CONSORT asks trials to report the number of participants at each stage
+    and in each analysis, so totals like this one are checked against the parts.
+  sources: [consort-2025]
+  arithmetic:
+    - sum: [94, 148, 60]
+      equals: 302
+    - sum: [94, 148, 60]
+      not: 312
+    - ratio: [148, 2]
+      equals: 74
+  moral: Add the parts before you trust the total.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: rt-007
+  origin: ResearchFables/read-019
+  type: read-the-table
+  kind: table
+  style: spot-the-flaw
+  prompt: >
+    Table 7 shows the change in pain scores with two treatments, with 95 percent confidence
+    intervals. Treatment A reduced pain by 1.8 points on average. Both treatments reduced pain.
+    Treatment A's estimated effect was larger than Treatment B's.
+  table:
+    caption: "Table 7. Change in pain score (0 to 10)"
+    columns: [Treatment, Change, 95% CI]
+    rows:
+      - [A, -1.8, -2.6 to -1.0]
+      - [B, -0.4, -1.1 to 0.3]
+    words: "A changed pain by -1.8 (interval -2.6 to -1.0); B by -0.4 (interval -1.1 to 0.3)."
+  ask: Which sentence does the table not support?
+  choices:
+    - text: "Treatment A reduced pain by 1.8 points on average."
+    - text: "Both treatments reduced pain."
+      best: true
+    - text: "Treatment A's estimated effect was larger than Treatment B's."
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    Treatment B's confidence interval runs from -1.1 to 0.3 and includes 0, so the data are
+    consistent with B having no effect at all. A's interval lies entirely below zero. The CONSORT
+    guidance for abstracts asks for the effect size with its precision, such as a confidence
+    interval, precisely so readers can see this.
+  sources: [consort-abstracts-2008]
+  arithmetic:
+    - contains: [-1.1, 0.3]
+      value: 0
+      is: true
+    - contains: [-2.6, -1.0]
+      value: 0
+      is: false
+  moral: An interval that includes zero includes no effect.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: rt-008
+  origin: ResearchFables/read-020
+  type: read-the-table
+  kind: table
+  style: spot-the-flaw
+  prompt: >
+    Figure 2 shows average daily screen time by age group. Screen time increases steadily with age.
+    The 13 to 15 group had the most screen time. Every group averaged more than 3 hours a day.
+  table:
+    caption: "Figure 2. Average daily screen time (hours), shown as bars"
+    columns: [Age group, Hours]
+    rows:
+      - [10 to 12, 3.1]
+      - [13 to 15, 4.6]
+      - [16 to 18, 4.2]
+    words: "The bars show 3.1 hours for ages 10 to 12, 4.6 for 13 to 15, and 4.2 for 16 to 18."
+  ask: Which sentence does the figure not support?
+  choices:
+    - text: "Screen time increases steadily with age."
+      best: true
+    - text: "The 13 to 15 group had the most screen time."
+    - text: "Every group averaged more than 3 hours a day."
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    Screen time rises from 3.1 to 4.6 hours, then falls to 4.2 for the oldest group, so it does not
+    increase steadily. The other sentences hold. Words like "steadily" summarize a shape; the
+    Corpus guide to abstracts warns against vague summaries in place of the numbers.
+  sources: [corpus-abstracts]
+  arithmetic:
+    - increasing: [3.1, 4.6, 4.2]
+      is: false
+    - greater: [3.1, 3]
+      is: true
+  moral: A summary word must match the shape of the data.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: rt-009
+  origin: ResearchFables/read-021
+  type: read-the-table
+  kind: table
+  style: spot-the-flaw
+  prompt: >
+    Table 8 shows flu cases last winter in two towns. Town A had more cases than Town B. Town A had
+    the higher infection rate. Town B is the smaller town.
+  table:
+    caption: "Table 8. Flu cases last winter"
+    columns: [Town, Cases, Population]
+    rows:
+      - [Town A, 120, 40000]
+      - [Town B, 90, 15000]
+    words: "Town A had 120 cases among 40,000 people; Town B had 90 cases among 15,000 people."
+  ask: Which sentence does the table not support?
+  choices:
+    - text: "Town A had more cases than Town B."
+    - text: "Town A had the higher infection rate."
+      best: true
+    - text: "Town B is the smaller town."
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    Town A had 3 cases per 1,000 people (120 of 40,000); Town B had 6 per 1,000 (90 of 15,000).
+    More cases is not a higher rate when the populations differ. The other sentences hold.
+  sources: [corpus-abstracts]
+  arithmetic:
+    - ratio: [120, 40000]
+      scale: 1000
+      equals: 3
+    - ratio: [90, 15000]
+      scale: 1000
+      equals: 6
+    - greater: [120, 90]
+      is: true
+  moral: Compare rates, not counts, when groups differ in size.
+  review: reviewed
+  reviewed_by: MAH
+
+- id: rt-010
+  origin: ResearchFables/read-022
+  type: read-the-table
+  kind: table
+  style: spot-the-flaw
+  prompt: >
+    Table 9 shows how 100 participants' symptoms changed after the program. Most participants
+    improved. Fewer than one in five got worse. Fewer participants got worse than improved.
+  table:
+    caption: "Table 9. Change in symptoms after the program"
+    columns: [Outcome, Participants]
+    rows:
+      - [Improved, 45]
+      - [No change, 38]
+      - [Worse, 17]
+    words: "Of 100 participants, 45 improved, 38 had no change, and 17 got worse."
+  ask: Which sentence does the table not support?
+  choices:
+    - text: "Most participants improved."
+      best: true
+    - text: "Fewer than one in five got worse."
+    - text: "Fewer participants got worse than improved."
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    Forty-five of 100 is less than half (50), so "most" is wrong: more participants did not improve
+    (55) than did. The other sentences hold: 17 is fewer than 20, and 17 is fewer than 45.
+  sources: [corpus-abstracts]
+  arithmetic:
+    - sum: [45, 38, 17]
+      equals: 100
+    - greater: [45, 50]
+      is: false
+    - sum: [38, 17]
+      equals: 55
+    - greater: [20, 17]
+      is: true
+  moral: "\"Most\" means more than half."
+  review: reviewed
+  reviewed_by: MAH
+
+- id: rt-011
+  origin: ResearchFables/read-039
+  type: read-the-table
+  kind: sound
+  style: spot-the-flaw
+  prompt: >
+    Table 10 shows the share of trees with storm damage in thinned and unthinned forest plots.
+    Damage was lower in thinned plots at both sites. At Site 1, damage fell from 24 to 15 percent.
+    Because plots were not randomly assigned, other plot differences may contribute.
+  table:
+    caption: "Table 10. Trees with storm damage (percent)"
+    columns: [Site, Unthinned, Thinned]
+    rows:
+      - [Site 1, 24, 15]
+      - [Site 2, 31, 22]
+    words: "At Site 1, 24 percent of trees were damaged in unthinned plots and 15 percent in thinned; at Site 2, 31 and 22 percent."
+  ask: Which sentence goes beyond what the table shows?
+  choices:
+    - text: "Damage was lower in thinned plots at both sites."
+    - text: "At Site 1, damage fell from 24 to 15 percent."
+    - text: "Because plots were not randomly assigned, other plot differences may contribute."
+    - text: "Nothing here goes beyond the evidence."
+      best: true
+  research_shows: >
+    Each sentence matches the table: 15 is below 24 and 22 is below 31. The passage reports the
+    numbers and names the design's limit instead of claiming thinning caused the difference.
+    Reading the table against the text is the habit; here it confirms the text.
+  sources: [corpus-abstracts, chiu-2017-spin]
+  arithmetic:
+    - greater: [24, 15]
+      is: true
+    - greater: [31, 22]
+      is: true
+  moral: Sometimes the text is right, and checking is how you know.
+  review: reviewed
+  reviewed_by: MAH
+
+# New for ChartFables (2026-12-08): drafts for Mike's review.
+
+- id: rt-012
+  type: read-the-table
+  kind: table
+  style: spot-the-flaw
+  prompt: >
+    Table 1 shows how many surveys were sent and returned at three sites. Site C returned the most
+    surveys. Site C had the highest response rate. Site A's response rate was 60 percent.
+  table:
+    caption: "Table 1. Surveys sent and returned"
+    columns: [Site, Sent, Returned]
+    rows:
+      - [A, 200, 120]
+      - [B, 150, 105]
+      - [C, 400, 200]
+    words: "Site A sent 200 surveys and got 120 back; Site B sent 150 and got 105; Site C sent 400 and got 200."
+  ask: Which sentence does the table not support?
+  choices:
+    - text: "Site C had the highest response rate."
+      best: true
+    - text: "Site C returned the most surveys."
+    - text: "Site A's response rate was 60 percent."
+    - text: "Nothing here goes beyond the evidence."
+  research_shows: >
+    Site C returned the most surveys, 200, but it also sent the most: its response rate is 50
+    percent, the lowest of the three. Site B's 105 of 150 is 70 percent, the highest, and Site
+    A's 120 of 200 is 60 percent. A count and a rate answer different questions; the Corpus guide
+    to abstracts asks for results stated in numbers a reader can check.
+  arithmetic:
+    - percent: [120, 200]
+      equals: 60
+    - percent: [105, 150]
+      equals: 70
+    - percent: [200, 400]
+      equals: 50
+    - greater: [200, 120]
+      is: true
+  sources: [corpus-abstracts]
+  moral: The biggest count isn't always the biggest rate.
+  review: draft
+  reviewed_by: ""
+
+- id: rt-013
+  type: read-the-table
+  kind: sound
+  style: spot-the-flaw
+  prompt: >
+    Table 2 shows training hours and errors for two support teams. Team Y trained twice as many
+    hours as Team X. Team Y made 5 fewer errors. The table cannot show that the training caused
+    the difference.
+  table:
+    caption: "Table 2. Training and errors in one month"
+    columns: [Team, Training hours, Errors]
+    rows:
+      - [X, 10, 14]
+      - [Y, 20, 9]
+    words: "Team X trained 10 hours and made 14 errors; Team Y trained 20 hours and made 9 errors."
+  ask: Which sentence does the table not support?
+  choices:
+    - text: "Nothing here goes beyond the evidence."
+      best: true
+    - text: "Team Y trained twice as many hours as Team X."
+    - text: "Team Y made 5 fewer errors."
+    - text: "The table cannot show that the training caused the difference."
+  research_shows: >
+    Every sentence holds: 20 hours is twice 10, and 9 errors is 5 fewer than 14. The last
+    sentence is a careful one, not a flaw: two teams compared at one time can differ in many ways
+    besides training. Chiu and colleagues list claiming cause from a design that can't show it as
+    a common form of spin, and this passage avoids it.
+  arithmetic:
+    - ratio: [20, 10]
+      equals: 2
+    - difference: [14, 9]
+      equals: 5
+  sources: [chiu-2017-spin, corpus-abstracts]
+  moral: A careful sentence is not a flaw.
+  review: draft
+  reviewed_by: ""

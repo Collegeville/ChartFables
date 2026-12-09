@@ -1,0 +1,141 @@
+# maps-and-rates: new for ChartFables (2026-12-08). The maps are tile maps of invented districts,
+# drawn from the data in the question; the build checks which district is drawn darkest.
+
+- id: mr-001
+  type: maps-and-rates
+  style: spot-the-flaw
+  prompt: >
+    A city map shades each district by its number of flu cases this month. Northgate is the
+    darkest, and a reporter calls it the worst-hit district. Northgate has 150,000 residents;
+    Eastfield has 20,000.
+  chart:
+    kind: tiles
+    title: Flu cases this month, by district
+    regions:
+      - name: Northgate
+        value: 900
+        row: 0
+        col: 0
+      - name: Hillcrest
+        value: 310
+        row: 0
+        col: 1
+      - name: Riverside
+        value: 420
+        row: 0
+        col: 2
+      - name: Eastfield
+        value: 240
+        row: 1
+        col: 0
+      - name: Oakdale
+        value: 180
+        row: 1
+        col: 1
+      - name: Southport
+        value: 560
+        row: 1
+        col: 2
+    bins: [200, 400, 600]
+    words: "Cases: Northgate 900, Hillcrest 310, Riverside 420, Eastfield 240, Oakdale 180 and Southport 560. Darker means more cases."
+  ask: What is wrong with the reporter's reading?
+  choices:
+    - text: "The map shows counts, and Northgate has the most people: per 1,000 residents, Eastfield's rate of 12 is twice Northgate's 6."
+      best: true
+    - text: "Nothing; the darkest district is the worst hit."
+    - text: "The map should use a rainbow of colors to show more detail."
+    - text: "Eastfield should be darkest because it is the smallest."
+  research_shows: >
+    A map shaded by counts mostly shows where people live. Northgate's 900 cases among 150,000
+    residents is 6 per 1,000; Eastfield's 240 among 20,000 is 12 per 1,000. Wilke advises that
+    shaded maps show densities or rates, such as cases per 1,000 residents, unless every region
+    is about the same size.
+  chart_claims:
+    - darkest: Northgate
+      is: true
+  arithmetic:
+    - ratio: [900, 150000]
+      scale: 1000
+      equals: 6
+    - ratio: [240, 20000]
+      scale: 1000
+      equals: 12
+  sources: [wilke-geospatial]
+  moral: Map the rate, or you map the population.
+  review: draft
+  reviewed_by: ""
+
+- id: mr-002
+  type: maps-and-rates
+  style: scene
+  prompt: >
+    You are asked to make a map showing where households lack broadband, county by county. The
+    counties differ a lot in size and population.
+  choices:
+    - text: "Shade each county by the share of its households without broadband, so big counties don't look worst just because more people live there."
+      best: true
+    - text: "Shade each county by the number of households without broadband."
+    - text: "Shade each county by its land area."
+    - text: "Use a rainbow color scale so every county gets its own color."
+  research_shows: >
+    Wilke explains that shaded maps work best for densities or rates: an amount divided by area
+    or by population. A map of raw counts mostly repeats where people live, and large regions
+    draw the eye as large amounts. Totals are acceptable only when the regions are about the same
+    size.
+  sources: [wilke-geospatial]
+  moral: Divide by the people before you color the map.
+  review: draft
+  reviewed_by: ""
+
+- id: mr-003
+  type: maps-and-rates
+  style: assumption-check
+  prompt: "A district shaded lightly on a map of flu rates must have had few cases."
+  chart:
+    kind: tiles
+    title: Flu cases per 1,000 residents, by district
+    regions:
+      - name: Northgate
+        value: 6
+        row: 0
+        col: 0
+      - name: Hillcrest
+        value: 7
+        row: 0
+        col: 1
+      - name: Riverside
+        value: 8
+        row: 0
+        col: 2
+      - name: Eastfield
+        value: 12
+        row: 1
+        col: 0
+      - name: Oakdale
+        value: 5
+        row: 1
+        col: 1
+      - name: Southport
+        value: 7
+        row: 1
+        col: 2
+    bins: [6, 9, 11]
+    words: "Cases per 1,000 residents: Northgate 6, Hillcrest 7, Riverside 8, Eastfield 12, Oakdale 5 and Southport 7. Darker means a higher rate."
+  choices:
+    - text: "No. A rate map shows cases per resident: a large district can have many cases and still a low rate, as Northgate's 900 cases make 6 per 1,000."
+      best: true
+    - text: "Yes. A light shade always means few cases."
+    - text: "Yes, because rates and counts are the same thing."
+    - text: "No. Rate maps are always shaded backward."
+  research_shows: >
+    This map shades by rate, so Eastfield, at 12 per 1,000, is darkest, and Northgate, at 6,
+    is light. Northgate still had the most cases, 900, because it has the most people. A rate
+    map answers "how likely?" and a count map answers "how many?"; Wilke advises rates for
+    shaded maps, but a reader needs to know which one a map shows.
+  chart_claims:
+    - darkest: Eastfield
+      is: true
+  sources: [wilke-geospatial]
+  moral: Know whether a map shows how many or how likely.
+  review: draft
+  reviewed_by: ""

@@ -1,0 +1,178 @@
+# Every source a question may cite. A question names sources by `id`.
+#
+#   kind:      statement, guideline, consensus, policy, study, textbook, or course (Mike's own
+#              course material in Corpus)
+#   checked:   the date the link and the claims were last checked (required for policies)
+#   verified:  yes (link works and the claims were read), partial, or no. A reviewed question
+#              cannot cite a source marked no.
+# The first seven came with the questions seeded from ResearchFables; keep both games' entries in
+# step. Recheck every source at least twice a year.
+
+- id: tufte-vdqi
+  kind: textbook
+  citation: Tufte, E. R. The Visual Display of Quantitative Information, 2nd ed., chapter "Graphical Integrity." Graphics Press, 2001.
+  url: https://www.edwardtufte.com/book/the-visual-display-of-quantitative-information/
+  checked: 2026-11-30
+  verified: partial
+  notes: >
+    Not free. The publisher's page lists the detection of graphical deception; the "lie factor"
+    (the size of an effect shown in the graphic divided by its size in the data) was confirmed
+    through library contents and course notes, not the book itself. Mike: check against your copy.
+
+- id: rougier-2014-figures
+  kind: guideline
+  citation: >
+    Rougier, N. P., Droettboom, M., and Bourne, P. E. "Ten Simple Rules for Better Figures."
+    PLoS Computational Biology 10(9): e1003833, 2014.
+  url: https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003833
+  doi: 10.1371/journal.pcbi.1003833
+  checked: 2026-12-01
+  verified: yes
+  notes: Know your audience, identify your message, captions, don't trust defaults, color, don't mislead, avoid chartjunk.
+
+- id: weissgerber-2015-graphs
+  kind: study
+  citation: >
+    Weissgerber, T. L., Milic, N. M., Winham, S. J., and Garovic, V. D. "Beyond Bar and Line
+    Graphs: Time for a New Data Presentation Paradigm." PLoS Biology 13(4): e1002128, 2015.
+  url: https://doi.org/10.1371/journal.pbio.1002128
+  checked: 2026-12-07
+  verified: yes
+
+- id: corpus-abstracts
+  kind: course
+  citation: Heroux, M. A. "Titles and Abstracts That Work." Corpus, Collegeville, 2026.
+  url: https://collegeville.github.io/Corpus/human-skills/titles-and-abstracts-that-work/
+  checked: 2026-11-30
+  verified: yes
+
+- id: consort-abstracts-2008
+  kind: guideline
+  citation: >
+    Hopewell, S., Clarke, M., Moher, D., Wager, E., Middleton, P., Altman, D. G., Schulz, K. F.,
+    and the CONSORT Group. "CONSORT for Reporting Randomized Controlled Trials in Journal and
+    Conference Abstracts: Explanation and Elaboration." PLoS Medicine 5(1): e20, 2008.
+  url: https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0050020
+  doi: 10.1371/journal.pmed.0050020
+  checked: 2026-12-04
+  verified: yes
+  notes: >
+    Read in the open-access PLOS Medicine page. Items used: for the primary outcome, a result
+    for each group with the estimated effect size and its precision (confidence intervals);
+    conclusions as a general interpretation consistent with the results, avoiding
+    over-generalisation, balancing benefits and harms, and saying where more studies are needed;
+    and important adverse events (harms). The checklist itself is an image on the page; the item
+    wording was read in the explanation text.
+
+- id: consort-2025
+  kind: guideline
+  citation: >
+    Hopewell, S., Chan, A.-W., Collins, G. S., et al. "CONSORT 2025 statement: Updated guideline
+    for reporting randomised trials." PLOS Medicine 22(4): e1004587, 2025. Also published in
+    BMJ 389: e081123.
+  url: https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1004587
+  doi: 10.1371/journal.pmed.1004587
+  checked: 2026-11-30
+  verified: yes
+  notes: >
+    Read in the open-access PLOS Medicine version: a 30-item checklist of essential items, and
+    incomplete reporting "may be associated with biased estimates of intervention effects".
+    The BMJ page (doi 10.1136/bmj-2024-081123) blocks automated reading and was not checked.
+
+- id: chiu-2017-spin
+  kind: study
+  citation: >
+    Chiu, K., Grundy, Q., and Bero, L. "'Spin' in published biomedical literature: A
+    methodological systematic review." PLoS Biology 15(9): e2002173, 2017.
+  url: https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.2002173
+  doi: 10.1371/journal.pbio.2002173
+  checked: 2026-12-04
+  verified: yes
+  notes: >
+    Read in the open-access PLOS Biology page. Spin is reporting that distorts the interpretation
+    of results. Forms it names: attributing causality when the design does not allow it;
+    overinterpretation or inappropriate extrapolation; clinical recommendations the results do
+    not support; selective reporting (significant secondary outcomes, subgroups); describing
+    nonsignificant results as trends; and interpreting nonsignificant results as equal efficacy.
+    Spin is prevalent, with the highest rates found in clinical trials. Use it for the forms,
+    not for rates.
+
+# Wilke, Fundamentals of Data Visualization: free online (CC BY-NC-ND 4.0), one entry per chapter
+# cited. Read on 2026-12-08; paraphrase only.
+- id: wilke-proportional-ink
+  kind: textbook
+  citation: Wilke, C. O. Fundamentals of Data Visualization, chapter 17, "The principle of proportional ink." O'Reilly Media, 2019.
+  url: https://clauswilke.com/dataviz/proportional-ink.html
+  checked: 2026-12-08
+  verified: yes
+  notes: >
+    Bars on a linear scale should always start at zero, and so should shaded areas; a bar chart
+    with a raised baseline is called misleading. Chapter 6 adds that dots are the choice when an
+    axis shouldn't start at zero, and line graphs need no zero baseline (chapter 13: shading under
+    a line needs one). Area is judged less accurately than length.
+
+- id: wilke-proportions
+  kind: textbook
+  citation: Wilke, C. O. Fundamentals of Data Visualization, chapter 10, "Visualizing proportions." O'Reilly Media, 2019.
+  url: https://clauswilke.com/dataviz/visualizing-proportions.html
+  checked: 2026-12-08
+  verified: yes
+  notes: >
+    Pie charts work well for simple fractions (a half, a third, a quarter) and small datasets;
+    side-by-side bars are better for comparing the individual parts directly. No one form is
+    always best.
+
+- id: wilke-uncertainty
+  kind: textbook
+  citation: Wilke, C. O. Fundamentals of Data Visualization, chapter 16, "Visualizing uncertainty." O'Reilly Media, 2019.
+  url: https://clauswilke.com/dataviz/visualizing-uncertainty.html
+  checked: 2026-12-08
+  verified: yes
+  notes: >
+    Error bars can show the standard deviation, the standard error, or a confidence interval, and
+    the figure must say which (and at what confidence level). The standard error is the standard
+    deviation of the estimate; a 95% interval is about two standard errors either way. Rules of
+    thumb based on whether error bars overlap are not reliable: compute the interval for the
+    difference, and see whether it excludes zero.
+
+- id: wilke-geospatial
+  kind: textbook
+  citation: Wilke, C. O. Fundamentals of Data Visualization, chapter 15, "Visualizing geospatial data." O'Reilly Media, 2019.
+  url: https://clauswilke.com/dataviz/geospatial-data.html
+  checked: 2026-12-08
+  verified: yes
+  notes: >
+    Choropleth maps work best for densities (an amount divided by area or population); totals
+    are acceptable only when regions are about the same size. Large regions otherwise draw the
+    eye as large amounts.
+
+- id: wilke-no-3d
+  kind: textbook
+  citation: Wilke, C. O. Fundamentals of Data Visualization, chapter 26, "Don't go 3D." O'Reilly Media, 2019.
+  url: https://clauswilke.com/dataviz/no-3d.html
+  checked: 2026-12-08
+  verified: yes
+  notes: >
+    Decorative 3D on pies, bars or lines is "unequivocally bad": in a tilted pie, front slices
+    look bigger and back slices smaller; 3D bars look shorter than they are.
+
+- id: wilke-titles
+  kind: textbook
+  citation: Wilke, C. O. Fundamentals of Data Visualization, chapter 22, "Titles, captions, and tables." O'Reilly Media, 2019.
+  url: https://clauswilke.com/dataviz/figure-titles-captions.html
+  checked: 2026-12-08
+  verified: yes
+  notes: >
+    Every figure needs a title; axis titles name the variable and, for numbers, its units.
+    Leaving axis titles off is called bad, unless they are self-explanatory (such as years).
+
+- id: wilke-color
+  kind: textbook
+  citation: Wilke, C. O. Fundamentals of Data Visualization, chapter 19, "Common pitfalls of color use." O'Reilly Media, 2019.
+  url: https://clauswilke.com/dataviz/color-pitfalls.html
+  checked: 2026-12-08
+  verified: yes
+  notes: >
+    Qualitative color works for about three to five categories; beyond that, label directly. The
+    rainbow scale is highly non-monotonic and unsuited to continuous data. About 8 percent of men
+    and 0.5 percent of women have some color-vision deficiency; red-green contrasts are not safe.

@@ -8,7 +8,7 @@ Charts, figures and tables are how most of us meet numbers at work: in reports, 
 
 ## Status: live
 
-ChartFables went live on 2026-12-09 with the 26 questions Mike had already reviewed in ResearchFables (moved out in [ResearchFables #20](https://github.com/Collegeville/ResearchFables/pull/20)): eight days of daily puzzles, after which FablesCore replays the collection until new reviewed questions add days. The 20 new questions with drawn charts are drafts, published once reviewed. Mike agreed to launch below the family standard (13 weeks and 100 Unlimited), so the weekly Family check will list ChartFables until the bank grows.
+ChartFables went live on 2026-12-09 with the 26 questions Mike had already reviewed in ResearchFables (moved out in [ResearchFables #20](https://github.com/Collegeville/ResearchFables/pull/20)). As of 2026-12-30 it has **133 reviewed questions** and no drafts waiting: 42 days of daily puzzles, through 2027-01-19, and 133 Unlimited puzzles. When the daily puzzles run out, FablesCore replays the collection until new reviewed questions add days. Unlimited meets the family standard of 100; the daily puzzles are still short of 13 weeks ahead, so the weekly Family check will list ChartFables until more are added.
 
 ## How it plays
 
